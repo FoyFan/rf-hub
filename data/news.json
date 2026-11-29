@@ -1,5 +1,14 @@
 [
   {
+    "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+    "source": "IEEE Spectrum",
+    "snippet": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers t",
+    "published": "2026-11-28T14:00:01+00:00",
+    "authors": "Danica Radovanović",
+    "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+    "category": "IEEE 综合新闻"
+  },
+  {
     "title": "GTA: Grand Three Assumptions",
     "source": "EE Times",
     "snippet": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times .",
@@ -627,15 +636,6 @@
     "published": "2026-11-01T14:00:01+00:00",
     "authors": "Harry Goldstein",
     "link": "https://spectrum.ieee.org/ai-slop-trust-science",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "When Electric Cars Were for Women",
-    "source": "IEEE Spectrum",
-    "snippet": "At the turn of the last century, the automobile industry was still new and evolving rapidly. In 1898, there were about 50 carmakers in the United States. A decade later, that number had increased fivefold. In 1901, the companies produced 7,000 vehicles. By 1910, production had reached 181,000. For s",
-    "published": "2026-10-31T13:00:02+00:00",
-    "authors": "Allison Marsh",
-    "link": "https://spectrum.ieee.org/early-electric-vehicles",
     "category": "IEEE 综合新闻"
   },
   {
