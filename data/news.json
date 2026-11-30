@@ -1,5 +1,86 @@
 [
   {
+    "title": "Scaling Physical AI Requires More Memory Bandwidth",
+    "source": "EE Times",
+    "snippet": "Physical AI is memory-bound: Why AVs and robots need LPDDR6 and 1–2 TB/s. The post Scaling Physical AI Requires More Memory Bandwidth appeared first on EE Times .",
+    "published": "2026-11-30T19:44:05+00:00",
+    "authors": "Soham Mondal",
+    "link": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Smart home and smart city design: connectivity, power, and security",
+    "source": "EDN",
+    "snippet": "Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .",
+    "published": "2026-11-30T15:30:56+00:00",
+    "authors": "Gina Roos",
+    "link": "https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "UL-217 Smoke Detector Module with Nuisance Detection",
+    "source": "EE Times",
+    "snippet": "Modern smoke alarms must detect multiple fire types quickly while avoiding false alarms caused by everyday activities such as cooking. This paper explains a practical photoelectric reference design that uses dual-wavelength optical sensing and a tested detection algorithm to distinguish smoke and fi",
+    "published": "2026-11-30T15:00:00+00:00",
+    "authors": "Analog Devices, Inc.",
+    "link": "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
+    "source": "EE Times",
+    "snippet": "AI is bringing custom chips closer to the user, Heronic CEO Alex Montgomerie-Corcoran told EE Times. The post Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes appeared first on EE Times .",
+    "published": "2026-11-30T13:05:00+00:00",
+    "authors": "Sally Ward-Foxton",
+    "link": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "What’s inside this user-friendly MoCA 2.5 adapter?",
+    "source": "EDN",
+    "snippet": "Cost-effective? Check. Name brand, both innately and via acquisition? Check. Easy to use? Check. Well reviewed? Check(-ish). Flexible? Well… The post What’s inside this user-friendly MoCA 2.5 adapter? appeared first on EDN .",
+    "published": "2026-11-30T13:00:43+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/whats-inside-this-user-friendly-moca-2-5-adapter/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
+    "source": "EE Times",
+    "snippet": "Actions Technology set an industry benchmark as the first company to bring CIM technology to commercial deployment. The post CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI appeared first on EE Times .",
+    "published": "2026-11-30T10:06:06+00:00",
+    "authors": "Jimmy Zhang",
+    "link": "https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Solar systems: Grounding truths in lightning and surge protection",
+    "source": "EDN",
+    "snippet": "Every PV project should integrate lightning and surge protection systems as standard practice, not optional add ons. The post Solar systems: Grounding truths in lightning and surge protection appeared first on EDN .",
+    "published": "2026-11-30T08:37:38+00:00",
+    "authors": "T.K. Hareendran",
+    "link": "https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT",
+    "source": "EE Times",
+    "snippet": "With 150 million connected devices, LoRaWAN is expanding across cities seeking low-cost IoT networks and greater data sovereignty. The post LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT appeared first on EE Times .",
+    "published": "2026-11-30T08:30:00+00:00",
+    "authors": "Pablo Valerio",
+    "link": "https://www.eetimes.com/lorawan-reaches-150-million-connected-devices-with-low-power-iot/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+    "source": "IEEE Spectrum",
+    "snippet": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum . Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics software and pulled out the top 25 perc",
+    "published": "2026-11-29T14:00:01+00:00",
+    "authors": "Stephen Cass",
+    "link": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+    "category": "IEEE 综合新闻"
+  },
+  {
     "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
     "source": "IEEE Spectrum",
     "snippet": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers t",
@@ -90,15 +171,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Siemens Adds SoC Verification and Software Debug with Two Planned Deals",
-    "source": "EE Times",
-    "snippet": "The planned Breker and Lauterbach acquisitions would expand Siemens’s development tools, but an analyst expects integration benefits to take time. The post Siemens Adds SoC Verification and Software Debug with Two Planned Deals appeared first on EE Times .",
-    "published": "2026-11-26T18:00:00+00:00",
-    "authors": "Pat Brans",
-    "link": "https://www.eetimes.com/siemens-adds-soc-verification-and-software-debug-with-two-planned-deals/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
     "source": "IEEE Spectrum",
     "snippet": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell o",
@@ -108,15 +180,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "Bridging the Research-to-Manufacturing Gap in Canada’s Semiconductor Industry",
-    "source": "EE Times",
-    "snippet": "Quantum computing, sovereign AI, ocean electronics, and advanced materials: six stories on how Canada is connecting its technology strengths—and confronting the challenge of scale. The post Bridging the Research-to-Manufacturing Gap in Canada’s Semiconductor Industry appeared first on EE Times .",
-    "published": "2026-11-26T14:00:00+00:00",
-    "authors": "Gary Hilson",
-    "link": "https://www.eetimes.com/bridging-the-research-to-manufacturing-gap-in-canadas-semiconductor-industry/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "DisplayLink and InstantView: Multi-display kludge, or breakthrough?",
     "source": "EDN",
     "snippet": "If your system’s graphics doesn’t natively support enough outputs for your needs, additional display hardware might help. But nothing’s free. The post DisplayLink and InstantView: Multi-display kludge, or breakthrough? appeared first on EDN .",
@@ -124,24 +187,6 @@
     "authors": "Brian Dipert",
     "link": "https://www.edn.com/displaylink-and-instantview-multi-display-kludge-or-breakthrough/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "EU Rules Bring New Safety Requirements for Farm Robots",
-    "source": "EE Times",
-    "snippet": "New EU regulations will tighten safety and compliance requirements for farms deploying AI-powered robots and autonomous machinery. The post EU Rules Bring New Safety Requirements for Farm Robots appeared first on EE Times .",
-    "published": "2026-11-26T08:55:48+00:00",
-    "authors": "Liam Critchley",
-    "link": "https://www.eetimes.com/eu-rules-bring-new-safety-requirements-for-farm-robots/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Unikey Electronics Named RECOM Global Authorized Distributor at electronica 2026",
-    "source": "EE Times",
-    "snippet": "Unikey signs a distribution agreement with RECOM, launching an online sourcing platform, and starting an industry interview series. The post Unikey Electronics Named RECOM Global Authorized Distributor at electronica 2026 appeared first on EE Times .",
-    "published": "2026-11-26T08:31:51+00:00",
-    "authors": "Unikey Electronics Pte. Ltd.",
-    "link": "https://www.eetimes.com/unikey-electronics-named-recom-global-authorized-distributor-at-electronica-2026/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Miniature ToF sensor reaches beyond 8 meters",
@@ -168,42 +213,6 @@
     "published": "2026-11-25T23:14:56+00:00",
     "authors": "Susan Nordyk",
     "link": "https://www.edn.com/aptiv-bridges-adas-and-ai-powered-autonomy/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Totem-pole PFC controller cuts power losses",
-    "source": "EDN",
-    "snippet": "Rohm’s BM85060FV totem-pole power factor correction (TP-PFC) controller supports high-frequency switching GaN HEMTs in AC/DC power supplies. The post Totem-pole PFC controller cuts power losses appeared first on EDN .",
-    "published": "2026-11-25T23:14:33+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/totem-pole-pfc-controller-cuts-power-losses/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Processing IP series targets smart glasses",
-    "source": "EDN",
-    "snippet": "VeriSilicon has introduced the Nano-XR series of four low-power processing IP blocks for AI and augmented reality (AR) glasses. The post Processing IP series targets smart glasses appeared first on EDN .",
-    "published": "2026-11-25T23:14:01+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/processing-ip-series-targets-smart-glasses/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Infineon CoolSET™ SiP Enables Efficient, ‘First-Time-Right’ Auxiliary Power Designs",
-    "source": "EE Times",
-    "snippet": "Auxiliary supply is indispensable, and designers need to facilitate high-efficiency solutions across a wide range of loads, in a limited PCB area, and deliver first-time-right designs. The post Infineon CoolSET™ SiP Enables Efficient, ‘First-Time-Right’ Auxiliary Power Designs appeared first on EE T",
-    "published": "2026-11-25T22:02:21+00:00",
-    "authors": "Hubert Baierl, marketing director, Infineon Technologies AG",
-    "link": "https://www.eetimes.com/infineon-coolset-sip-enables-efficient-first-time-right-auxiliary-power-designs/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "How ripple effect works on a large or small design",
-    "source": "EDN",
-    "snippet": "The “ripple effect” impact of a small change in an electronic design is often larger and more painful than anticipated. The post How ripple effect works on a large or small design appeared first on EDN .",
-    "published": "2026-11-25T15:28:12+00:00",
-    "authors": "C aliou cisse",
-    "link": "https://www.edn.com/how-ripple-effect-works-on-a-large-or-small-design/",
     "category": "EDN 电子设计新闻"
   },
   {
@@ -538,15 +547,6 @@
     "authors": "Dina Genkina",
     "link": "https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Guarding the Gates of Knowledge",
-    "source": "IEEE Spectrum",
-    "snippet": "A recent scroll through social media got me thinking about trust. About half my feed was filled with AI slop that astute users would call out as being machine-generated, often to the embarrassment of the rube who unknowingly spread it and sometimes to the delight of the poster who shared it delibera",
-    "published": "2026-11-01T14:00:01+00:00",
-    "authors": "Harry Goldstein",
-    "link": "https://spectrum.ieee.org/ai-slop-trust-science",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "Multiphysics Modeling for Next-Generation Electromagnetic Manufacturing Technologies",

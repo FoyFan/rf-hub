@@ -382,6 +382,33 @@
   ],
   "news": [
     {
+      "title": "Smart home and smart city design: connectivity, power, and security",
+      "source": "EDN",
+      "snippet": "Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .",
+      "published": "2026-11-30T15:30:56+00:00",
+      "authors": "Gina Roos",
+      "link": "https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "What’s inside this user-friendly MoCA 2.5 adapter?",
+      "source": "EDN",
+      "snippet": "Cost-effective? Check. Name brand, both innately and via acquisition? Check. Easy to use? Check. Well reviewed? Check(-ish). Flexible? Well… The post What’s inside this user-friendly MoCA 2.5 adapter? appeared first on EDN .",
+      "published": "2026-11-30T13:00:43+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/whats-inside-this-user-friendly-moca-2-5-adapter/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Solar systems: Grounding truths in lightning and surge protection",
+      "source": "EDN",
+      "snippet": "Every PV project should integrate lightning and surge protection systems as standard practice, not optional add ons. The post Solar systems: Grounding truths in lightning and surge protection appeared first on EDN .",
+      "published": "2026-11-30T08:37:38+00:00",
+      "authors": "T.K. Hareendran",
+      "link": "https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Passive components deliver higher performance",
       "source": "EDN",
       "snippet": "Passive component manufacturers prioritize performance upgrades for automotive and industrial applications, driving advances across capacitors, resistors, and inductors. The post Passive components deliver higher performance appeared first on EDN .",
@@ -442,33 +469,6 @@
       "published": "2026-11-25T23:14:56+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/aptiv-bridges-adas-and-ai-powered-autonomy/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Totem-pole PFC controller cuts power losses",
-      "source": "EDN",
-      "snippet": "Rohm’s BM85060FV totem-pole power factor correction (TP-PFC) controller supports high-frequency switching GaN HEMTs in AC/DC power supplies. The post Totem-pole PFC controller cuts power losses appeared first on EDN .",
-      "published": "2026-11-25T23:14:33+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/totem-pole-pfc-controller-cuts-power-losses/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Processing IP series targets smart glasses",
-      "source": "EDN",
-      "snippet": "VeriSilicon has introduced the Nano-XR series of four low-power processing IP blocks for AI and augmented reality (AR) glasses. The post Processing IP series targets smart glasses appeared first on EDN .",
-      "published": "2026-11-25T23:14:01+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/processing-ip-series-targets-smart-glasses/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "How ripple effect works on a large or small design",
-      "source": "EDN",
-      "snippet": "The “ripple effect” impact of a small change in an electronic design is often larger and more painful than anticipated. The post How ripple effect works on a large or small design appeared first on EDN .",
-      "published": "2026-11-25T15:28:12+00:00",
-      "authors": "C aliou cisse",
-      "link": "https://www.edn.com/how-ripple-effect-works-on-a-large-or-small-design/",
       "category": "EDN 电子设计新闻"
     }
   ]
