@@ -382,6 +382,15 @@
   ],
   "news": [
     {
+      "title": "The power map of an AI package is no longer static",
+      "source": "EDN",
+      "snippet": "Here is why workload-dependent current distribution, transient voltage droop, and electrothermal coupling are changing power-integrity engineering. The post The power map of an AI package is no longer static appeared first on EDN .",
+      "published": "2026-12-01T04:31:29+00:00",
+      "authors": "Dr. Moh Kolbehdari",
+      "link": "https://www.edn.com/the-power-map-of-an-ai-package-is-no-longer-static/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Smart home and smart city design: connectivity, power, and security",
       "source": "EDN",
       "snippet": "Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .",
@@ -460,15 +469,6 @@
       "published": "2026-11-25T23:15:44+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/isolation-amplifiers-sharpen-motor-current-sensing/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Aptiv bridges ADAS and AI-powered autonomy",
-      "source": "EDN",
-      "snippet": "Aptiv’s PRISM hardware and software platform advances the transition from conventional ADAS to autonomy powered by end-to-end AI. The post Aptiv bridges ADAS and AI-powered autonomy appeared first on EDN .",
-      "published": "2026-11-25T23:14:56+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/aptiv-bridges-adas-and-ai-powered-autonomy/",
       "category": "EDN 电子设计新闻"
     }
   ]

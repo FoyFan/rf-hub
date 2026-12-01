@@ -1,5 +1,86 @@
 [
   {
+    "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
+    "source": "EE Times",
+    "snippet": "QuantaMap and OrangeQS are tackling complementary problems: measuring qubit performance and finding the physical defects that might explain it. The post Before Quantum Computers Scale, Someone Has to Test the Chips appeared first on EE Times .",
+    "published": "2026-12-01T09:26:18+00:00",
+    "authors": "Pat Brans",
+    "link": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Arm-backed Nuvacore raises $200m at $2.2bn valuation",
+    "source": "Electronics Weekly",
+    "snippet": "Nuvacore, founded last April, says it is finalising a Series A round of more than $200 million at a valuation of $2.2 billion to accelerate the development of CPU technology […] The post Arm-backed Nuvacore raises $200m at $2.2bn valuation appeared first on Electronics Weekly .",
+    "published": "2026-12-01T06:15:53+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Cambridge quantum startup Riverlane raises $140m",
+    "source": "Electronics Weekly",
+    "snippet": "Riverlane, the Cambridge quantum computing startup, has raised $140 million at a valuation of $1.2 billion in a Series D funding round. Planet First Partners led the round with participation […] The post Cambridge quantum startup Riverlane raises $140m appeared first on Electronics Weekly .",
+    "published": "2026-12-01T06:14:30+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/cambridge-quantum-startup-riverlane-raises-140m-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Anglia signs Zynalog Semiconductor",
+    "source": "Electronics Weekly",
+    "snippet": "Anglia Components has signed a pan-European franchise agreement with Zynalog Semiconductor, the mixed-signal IC specialist. “Our customers are sick and tired of being dictated to by the large players which […] The post Anglia signs Zynalog Semiconductor appeared first on Electronics Weekly .",
+    "published": "2026-12-01T06:11:39+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/anglia-signs-zynalog-semiconductor-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Toshiba adds 80V-rated eFuse IC for systems operating up to 54V",
+    "source": "Electronics Weekly",
+    "snippet": "Toshiba has added an 80V-rated electronic fuse (eFuse IC) to its lineup built-in power line protection functions for systems operating up to 54V. The TCKE1401NM is housed in a VQFN24D […] The post Toshiba adds 80V-rated eFuse IC for systems operating up to 54V appeared first on Electronics Weekly .",
+    "published": "2026-12-01T06:06:00+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/products/digital-integrated-circuits/toshiba-adds-80v-rated-efuse-ic-for-systems-operating-up-to-54v-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "400V and 650V fast recovery rectifiers",
+    "source": "Electronics Weekly",
+    "snippet": "Nexperia has brought out a new series of 400V and 650V fast recovery rectifier, expanding its portfolio for automotive and industrial power conversion applications. Housed in DPAK (TO-252) Real-2-Pin (R2P) […] The post 400V and 650V fast recovery rectifiers appeared first on Electronics Weekly .",
+    "published": "2026-12-01T06:05:48+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/products/discretes/400v-and-650v-fast-recovery-rectifiers-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "The power map of an AI package is no longer static",
+    "source": "EDN",
+    "snippet": "Here is why workload-dependent current distribution, transient voltage droop, and electrothermal coupling are changing power-integrity engineering. The post The power map of an AI package is no longer static appeared first on EDN .",
+    "published": "2026-12-01T04:31:29+00:00",
+    "authors": "Dr. Moh Kolbehdari",
+    "link": "https://www.edn.com/the-power-map-of-an-ai-package-is-no-longer-static/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Elated Russkies",
+    "source": "Electronics Weekly",
+    "snippet": "SPACE scientists from throughout the , including Russia, gathered recently in Florence for the annual meeting of COSPAR and a four-day symposium. So, 65 years ago, started a story in […] The post Elated Russkies appeared first on Electronics Weekly .",
+    "published": "2026-12-01T01:10:40+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/elated-russkies-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Canada Tackles Lab-to-Fab Skills Gap",
+    "source": "EE Times",
+    "snippet": "Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times .",
+    "published": "2026-12-01T00:00:00+00:00",
+    "authors": "Gary Hilson",
+    "link": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Scaling Physical AI Requires More Memory Bandwidth",
     "source": "EE Times",
     "snippet": "Physical AI is memory-bound: Why AVs and robots need LPDDR6 and 1–2 TB/s. The post Scaling Physical AI Requires More Memory Bandwidth appeared first on EE Times .",
@@ -7,6 +88,24 @@
     "authors": "Soham Mondal",
     "link": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "TI, AI and IA – deciphering 70 years of TI in Europe",
+    "source": "Electronics Weekly",
+    "snippet": "An interview with Robert Berghoff, president TI EMEA on 70 years and how industrial automation and artificial intelligence will shape the future. It is a busy year for TI EMEA. […] The post TI, AI and IA – deciphering 70 years of TI in Europe appeared first on Electronics Weekly .",
+    "published": "2026-11-30T17:25:58+00:00",
+    "authors": "Caroline Hayes",
+    "link": "https://www.electronicsweekly.com/news/products/sensors-products/ti-ai-and-ia-deciphering-70-years-of-ti-in-europe-2026-11/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme",
+    "source": "Electronics Weekly",
+    "snippet": "At Electronica 2026 we caught up with Eran Briman – VP Marketing & Business Development at Weebit Nano – as part of our promotional coverage for the event. He discusses […] The post Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme appeared first on Electronics",
+    "published": "2026-11-30T16:34:55+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/electronica/electronica-video-interview-weebit-nano-launches-weebit-matrix-imc-research-programme-2026-11/",
+    "category": "电子周刊"
   },
   {
     "title": "Smart home and smart city design: connectivity, power, and security",
@@ -27,6 +126,15 @@
     "category": "EE Times 行业新闻"
   },
   {
+    "title": "A Chummy Old World",
+    "source": "Electronics Weekly",
+    "snippet": "When Elon Musk got permission to launch a million orbiting datacentres last week, he said he had already pre-sold compute capacity from the constellation, called Starmind, to Anthropic and Google […] The post A Chummy Old World appeared first on Electronics Weekly .",
+    "published": "2026-11-30T14:15:16+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/a-chummy-old-world-2026-11/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
     "source": "EE Times",
     "snippet": "AI is bringing custom chips closer to the user, Heronic CEO Alex Montgomerie-Corcoran told EE Times. The post Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes appeared first on EE Times .",
@@ -43,6 +151,15 @@
     "authors": "Brian Dipert",
     "link": "https://www.edn.com/whats-inside-this-user-friendly-moca-2-5-adapter/",
     "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "COM Express Basic Type 7 module runs on Intel Atom P6900",
+    "source": "Electronics Weekly",
+    "snippet": "Advantech will be using Intel Atom P6900 processors in a COM Express Basic Type 7 module due in 2027, the SOM-5994. The embedded computing and edge AI specialist says the […] The post COM Express Basic Type 7 module runs on Intel Atom P6900 appeared first on Electronics Weekly .",
+    "published": "2026-11-30T11:14:05+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/com-express-basic-type-7-module-runs-on-intel-atom-p6900-2026-11/",
+    "category": "电子周刊"
   },
   {
     "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
@@ -135,15 +252,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "NuVolta Technical Sharing: PCB Grounding Design and Return Path",
-    "source": "EE Times",
-    "snippet": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
-    "published": "2026-11-27T14:00:00+00:00",
-    "authors": "Luke, Engineer, NuVolta Technologies",
-    "link": "https://www.eetimes.com/nuvolta-technical-sharing-pcb-grounding-design-and-return-path/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Lithium-ion fire traps",
     "source": "EDN",
     "snippet": "This engineer won't take a seat in a battery-powered vehicle and fervently hopes that his loved ones won't do so, either. The post Lithium-ion fire traps appeared first on EDN .",
@@ -160,15 +268,6 @@
     "authors": "Majeed Ahmad",
     "link": "https://www.edn.com/what-the-glow-of-plasma-chamber-is-trying-to-tell-your-process-automation/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Huawei’s Next Big AI Move: HBM Workaround",
-    "source": "EE Times",
-    "snippet": "The Shenzhen-based tech firm will provide details about its custom HBM design at ISSCC 2027 in San Francisco early next year. The post Huawei’s Next Big AI Move: HBM Workaround appeared first on EE Times .",
-    "published": "2026-11-27T08:56:46+00:00",
-    "authors": "Majeed Ahmad",
-    "link": "https://www.eetimes.com/huawei-next-big-ai-move-hbm-workaround/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
@@ -204,15 +303,6 @@
     "published": "2026-11-25T23:15:44+00:00",
     "authors": "Susan Nordyk",
     "link": "https://www.edn.com/isolation-amplifiers-sharpen-motor-current-sensing/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Aptiv bridges ADAS and AI-powered autonomy",
-    "source": "EDN",
-    "snippet": "Aptiv’s PRISM hardware and software platform advances the transition from conventional ADAS to autonomy powered by end-to-end AI. The post Aptiv bridges ADAS and AI-powered autonomy appeared first on EDN .",
-    "published": "2026-11-25T23:14:56+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/aptiv-bridges-adas-and-ai-powered-autonomy/",
     "category": "EDN 电子设计新闻"
   },
   {
