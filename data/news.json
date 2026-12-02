@@ -1,5 +1,113 @@
 [
   {
+    "title": "HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops",
+    "source": "EE Times",
+    "snippet": "The leading European HPC conference experiences rising corporate demand, more research submissions from China, and visa hurdles for international attendees. The post HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops appeared first on EE Times .",
+    "published": "2026-12-02T08:45:00+00:00",
+    "authors": "Pablo Valerio",
+    "link": "https://www.eetimes.com/hipeac-2027-sees-surge-in-research-papers-and-corporate-workshops/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Embedded Embraces AI Agents For Development",
+    "source": "EE Times",
+    "snippet": "AI agents are reshaping embedded design, from part selection to code migration, while engineers stay in control. The post Embedded Embraces AI Agents For Development appeared first on EE Times .",
+    "published": "2026-12-01T23:00:00+00:00",
+    "authors": "Sally Ward-Foxton",
+    "link": "https://www.eetimes.com/embedded-embraces-ai-agents-for-development/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "MetaSilicon at electronica 2026: CTO on Automotive CIS, AI Vision, Global-Shutter Roadmap",
+    "source": "EE Times",
+    "snippet": "MetaSilicon debuts at electronica 2026 with automotive CIS, edge-AI vision and global-shutter plans—watch CTO Zheng Jianhua outline the roadmap. The post MetaSilicon at electronica 2026: CTO on Automotive CIS, AI Vision, Global-Shutter Roadmap appeared first on EE Times .",
+    "published": "2026-12-01T18:56:13+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/metasilicon-at-electronica-2026-cto-on-automotive-cis-ai-vision-global-shutter-roadmap/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that ",
+    "published": "2026-12-01T16:30:02+00:00",
+    "authors": "Edd Gent",
+    "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+    "category": "计算 / 通信系统"
+  },
+  {
+    "title": "Sowing the Seeds of Farm Autonomy",
+    "source": "EE Times",
+    "snippet": "Agriculture is a proving ground for autonomous systems. The post Sowing the Seeds of Farm Autonomy appeared first on EE Times .",
+    "published": "2026-12-01T16:10:16+00:00",
+    "authors": "Anne-Françoise Pelé",
+    "link": "https://www.eetimes.com/sowing-the-seeds-of-farm-autonomy/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+    "source": "IEEE Spectrum",
+    "snippet": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that coul",
+    "published": "2026-12-01T15:00:01+00:00",
+    "authors": "Allison Marsh",
+    "link": "https://spectrum.ieee.org/erector-set-inventor",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Direct 800V-to-6V Conversion for AI Compute Infrastructure",
+    "source": "EE Times",
+    "snippet": "AI’s rapid expansion is transforming the electrical architecture of data centers as demands from all components are driving rack power levels beyond what can be served by coventional server infrastrucutures. Read how a direct 800V to 6V conversion solution eliminates intermediate 48V and 12V stages ",
+    "published": "2026-12-01T15:00:00+00:00",
+    "authors": "Marco Ruggeri, Director of Power System Architecture, Pietro Scalia, Head of Power System Marketing and Architecture, Gowri Sankaravarma Kuricheti, Principal System Engineer, Durga Rao N K, Senior Sta",
+    "link": "https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Accelerating LLM Inference for Physical AI with Speculative Decoding",
+    "source": "EE Times",
+    "snippet": "For Physical AI applications, responsive on-device intelligence is essential, yet traditional Large Language Model (LLM) inference can struggle to deliver fast responses within tight power and memory constraints. Accelerating LLM inference without increasing power consumption is critical for enablin",
+    "published": "2026-12-01T15:00:00+00:00",
+    "authors": "Prasad Naik Software Engineer, Platform Architecture, SiMa.ai // Florian Voss Senior Machine Learning Engineer, SiMa.ai // David Olsen Senior Manager, Product Marketing, SiMa.ai",
+    "link": "https://www.eetimes.com/accelerating-llm-inference-for-physical-ai-with-speculative-decoding/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+    "source": "IEEE Spectrum",
+    "snippet": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacki",
+    "published": "2026-12-01T14:00:01+00:00",
+    "authors": "Harry Goldstein",
+    "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacki",
+    "published": "2026-12-01T14:00:01+00:00",
+    "authors": "Harry Goldstein",
+    "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
+    "title": "Understanding Accuracy and Resolution for Magnetic Angle Sensors",
+    "source": "EE Times",
+    "snippet": "Learn how magnetic angle sensor accuracy and resolution affect position measurement, and explore key factors for precise, reliable sensing applications. The post Understanding Accuracy and Resolution for Magnetic Angle Sensors appeared first on EE Times .",
+    "published": "2026-12-01T14:00:00+00:00",
+    "authors": "Monolithic Power Systems, Inc. (MPS)",
+    "link": "https://www.eetimes.com/understanding-accuracy-and-resolution-for-magnetic-angle-sensors/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Analog preamplifier with selective bass control",
+    "source": "EDN",
+    "snippet": "Extend the the low frequency response of your woofer by selectively increasing the output of the signal feeding it. The post Analog preamplifier with selective bass control appeared first on EDN .",
+    "published": "2026-12-01T13:00:23+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/analog-preamplifier-with-selective-bass-control/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
     "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
     "source": "EE Times",
     "snippet": "QuantaMap and OrangeQS are tackling complementary problems: measuring qubit performance and finding the physical defects that might explain it. The post Before Quantum Computers Scale, Someone Has to Test the Chips appeared first on EE Times .",
@@ -9,51 +117,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Arm-backed Nuvacore raises $200m at $2.2bn valuation",
-    "source": "Electronics Weekly",
-    "snippet": "Nuvacore, founded last April, says it is finalising a Series A round of more than $200 million at a valuation of $2.2 billion to accelerate the development of CPU technology […] The post Arm-backed Nuvacore raises $200m at $2.2bn valuation appeared first on Electronics Weekly .",
-    "published": "2026-12-01T06:15:53+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Cambridge quantum startup Riverlane raises $140m",
-    "source": "Electronics Weekly",
-    "snippet": "Riverlane, the Cambridge quantum computing startup, has raised $140 million at a valuation of $1.2 billion in a Series D funding round. Planet First Partners led the round with participation […] The post Cambridge quantum startup Riverlane raises $140m appeared first on Electronics Weekly .",
-    "published": "2026-12-01T06:14:30+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/cambridge-quantum-startup-riverlane-raises-140m-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Anglia signs Zynalog Semiconductor",
-    "source": "Electronics Weekly",
-    "snippet": "Anglia Components has signed a pan-European franchise agreement with Zynalog Semiconductor, the mixed-signal IC specialist. “Our customers are sick and tired of being dictated to by the large players which […] The post Anglia signs Zynalog Semiconductor appeared first on Electronics Weekly .",
-    "published": "2026-12-01T06:11:39+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/anglia-signs-zynalog-semiconductor-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Toshiba adds 80V-rated eFuse IC for systems operating up to 54V",
-    "source": "Electronics Weekly",
-    "snippet": "Toshiba has added an 80V-rated electronic fuse (eFuse IC) to its lineup built-in power line protection functions for systems operating up to 54V. The TCKE1401NM is housed in a VQFN24D […] The post Toshiba adds 80V-rated eFuse IC for systems operating up to 54V appeared first on Electronics Weekly .",
-    "published": "2026-12-01T06:06:00+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/products/digital-integrated-circuits/toshiba-adds-80v-rated-efuse-ic-for-systems-operating-up-to-54v-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "400V and 650V fast recovery rectifiers",
-    "source": "Electronics Weekly",
-    "snippet": "Nexperia has brought out a new series of 400V and 650V fast recovery rectifier, expanding its portfolio for automotive and industrial power conversion applications. Housed in DPAK (TO-252) Real-2-Pin (R2P) […] The post 400V and 650V fast recovery rectifiers appeared first on Electronics Weekly .",
-    "published": "2026-12-01T06:05:48+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/products/discretes/400v-and-650v-fast-recovery-rectifiers-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "The power map of an AI package is no longer static",
     "source": "EDN",
     "snippet": "Here is why workload-dependent current distribution, transient voltage droop, and electrothermal coupling are changing power-integrity engineering. The post The power map of an AI package is no longer static appeared first on EDN .",
@@ -61,15 +124,6 @@
     "authors": "Dr. Moh Kolbehdari",
     "link": "https://www.edn.com/the-power-map-of-an-ai-package-is-no-longer-static/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Elated Russkies",
-    "source": "Electronics Weekly",
-    "snippet": "SPACE scientists from throughout the , including Russia, gathered recently in Florence for the annual meeting of COSPAR and a four-day symposium. So, 65 years ago, started a story in […] The post Elated Russkies appeared first on Electronics Weekly .",
-    "published": "2026-12-01T01:10:40+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/elated-russkies-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Canada Tackles Lab-to-Fab Skills Gap",
@@ -90,24 +144,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "TI, AI and IA – deciphering 70 years of TI in Europe",
-    "source": "Electronics Weekly",
-    "snippet": "An interview with Robert Berghoff, president TI EMEA on 70 years and how industrial automation and artificial intelligence will shape the future. It is a busy year for TI EMEA. […] The post TI, AI and IA – deciphering 70 years of TI in Europe appeared first on Electronics Weekly .",
-    "published": "2026-11-30T17:25:58+00:00",
-    "authors": "Caroline Hayes",
-    "link": "https://www.electronicsweekly.com/news/products/sensors-products/ti-ai-and-ia-deciphering-70-years-of-ti-in-europe-2026-11/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme",
-    "source": "Electronics Weekly",
-    "snippet": "At Electronica 2026 we caught up with Eran Briman – VP Marketing & Business Development at Weebit Nano – as part of our promotional coverage for the event. He discusses […] The post Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme appeared first on Electronics",
-    "published": "2026-11-30T16:34:55+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/electronica/electronica-video-interview-weebit-nano-launches-weebit-matrix-imc-research-programme-2026-11/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Smart home and smart city design: connectivity, power, and security",
     "source": "EDN",
     "snippet": "Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .",
@@ -115,33 +151,6 @@
     "authors": "Gina Roos",
     "link": "https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "UL-217 Smoke Detector Module with Nuisance Detection",
-    "source": "EE Times",
-    "snippet": "Modern smoke alarms must detect multiple fire types quickly while avoiding false alarms caused by everyday activities such as cooking. This paper explains a practical photoelectric reference design that uses dual-wavelength optical sensing and a tested detection algorithm to distinguish smoke and fi",
-    "published": "2026-11-30T15:00:00+00:00",
-    "authors": "Analog Devices, Inc.",
-    "link": "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "A Chummy Old World",
-    "source": "Electronics Weekly",
-    "snippet": "When Elon Musk got permission to launch a million orbiting datacentres last week, he said he had already pre-sold compute capacity from the constellation, called Starmind, to Anthropic and Google […] The post A Chummy Old World appeared first on Electronics Weekly .",
-    "published": "2026-11-30T14:15:16+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/a-chummy-old-world-2026-11/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
-    "source": "EE Times",
-    "snippet": "AI is bringing custom chips closer to the user, Heronic CEO Alex Montgomerie-Corcoran told EE Times. The post Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes appeared first on EE Times .",
-    "published": "2026-11-30T13:05:00+00:00",
-    "authors": "Sally Ward-Foxton",
-    "link": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "What’s inside this user-friendly MoCA 2.5 adapter?",
@@ -153,24 +162,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "COM Express Basic Type 7 module runs on Intel Atom P6900",
-    "source": "Electronics Weekly",
-    "snippet": "Advantech will be using Intel Atom P6900 processors in a COM Express Basic Type 7 module due in 2027, the SOM-5994. The embedded computing and edge AI specialist says the […] The post COM Express Basic Type 7 module runs on Intel Atom P6900 appeared first on Electronics Weekly .",
-    "published": "2026-11-30T11:14:05+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/com-express-basic-type-7-module-runs-on-intel-atom-p6900-2026-11/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
-    "source": "EE Times",
-    "snippet": "Actions Technology set an industry benchmark as the first company to bring CIM technology to commercial deployment. The post CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI appeared first on EE Times .",
-    "published": "2026-11-30T10:06:06+00:00",
-    "authors": "Jimmy Zhang",
-    "link": "https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Solar systems: Grounding truths in lightning and surge protection",
     "source": "EDN",
     "snippet": "Every PV project should integrate lightning and surge protection systems as standard practice, not optional add ons. The post Solar systems: Grounding truths in lightning and surge protection appeared first on EDN .",
@@ -178,15 +169,6 @@
     "authors": "T.K. Hareendran",
     "link": "https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT",
-    "source": "EE Times",
-    "snippet": "With 150 million connected devices, LoRaWAN is expanding across cities seeking low-cost IoT networks and greater data sovereignty. The post LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT appeared first on EE Times .",
-    "published": "2026-11-30T08:30:00+00:00",
-    "authors": "Pablo Valerio",
-    "link": "https://www.eetimes.com/lorawan-reaches-150-million-connected-devices-with-low-power-iot/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
@@ -207,24 +189,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "GTA: Grand Three Assumptions",
-    "source": "EE Times",
-    "snippet": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times .",
-    "published": "2026-11-28T02:00:00+00:00",
-    "authors": "Moshe Zalcberg",
-    "link": "https://www.eetimes.com/gta-grand-three-assumptions/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Penguin Revives Retired DDR4 for AI Servers",
-    "source": "EE Times",
-    "snippet": "Hyperscalers are already reclaiming older DRAM, but enterprises have been slower to reuse DDR4 to meet their memory expansion demands. The post Penguin Revives Retired DDR4 for AI Servers appeared first on EE Times .",
-    "published": "2026-11-27T19:17:00+00:00",
-    "authors": "Gary Hilson",
-    "link": "https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Passive components deliver higher performance",
     "source": "EDN",
     "snippet": "Passive component manufacturers prioritize performance upgrades for automotive and industrial applications, driving advances across capacitors, resistors, and inductors. The post Passive components deliver higher performance appeared first on EDN .",
@@ -232,15 +196,6 @@
     "authors": "Gina Roos",
     "link": "https://www.edn.com/passive-components-deliver-higher-performance/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
-    "source": "EE Times",
-    "snippet": "The proposed MATCH Act exposes a strategic vulnerability extending beyond ASML to the technologies that determine manufacturing productivity and yield. The post Beyond Lithography: The Battle for Semiconductor Manufacturing Yield appeared first on EE Times .",
-    "published": "2026-11-27T14:22:45+00:00",
-    "authors": "Ron Honig",
-    "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
@@ -294,15 +249,6 @@
     "published": "2026-11-25T23:16:17+00:00",
     "authors": "Susan Nordyk",
     "link": "https://www.edn.com/miniature-tof-sensor-reaches-beyond-8-meters/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Isolation amplifiers sharpen motor-current sensing",
-    "source": "EDN",
-    "snippet": "Analog-output isolation amplifiers in Toshiba’s DCA121x02 series achieve 85-dB SNR for industrial motor drive applications. The post Isolation amplifiers sharpen motor-current sensing appeared first on EDN .",
-    "published": "2026-11-25T23:15:44+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/isolation-amplifiers-sharpen-motor-current-sensing/",
     "category": "EDN 电子设计新闻"
   },
   {
@@ -604,30 +550,12 @@
   },
   {
     "title": "Why a Mathematician Is Chasing Eclipses With Algorithms and Cameras",
-    "source": "IEEE Spectrum",
-    "snippet": "The sun hangs low over the plains of Castile and León, in the north-central region of Spain. But from a slope of the mountain Pico Trigaza , it appears that a few puffy white clouds have started to block the sun. That’s vexing. A group of researchers, some wearing cardboard eclipse glasses, is clust",
-    "published": "2026-11-05T14:00:02+00:00",
-    "authors": "Tereza Pultarova",
-    "link": "https://spectrum.ieee.org/2026-solar-eclipse",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Why a Mathematician Is Chasing Eclipses With Algorithms and Cameras",
     "source": "IEEE Spectrum 计算",
     "snippet": "The sun hangs low over the plains of Castile and León, in the north-central region of Spain. But from a slope of the mountain Pico Trigaza , it appears that a few puffy white clouds have started to block the sun. That’s vexing. A group of researchers, some wearing cardboard eclipse glasses, is clust",
     "published": "2026-11-05T14:00:02+00:00",
     "authors": "Tereza Pultarova",
     "link": "https://spectrum.ieee.org/2026-solar-eclipse",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "IEEE Computer Society Chapter Offers Webinars With Industry Experts",
-    "source": "IEEE Spectrum",
-    "snippet": "To help engineers keep up with emerging technologies such as AI, cloud computing, and sustainable infrastructure, and learn how they can be applied in practice, the IEEE Computer Society ’s Central Indiana Chapter recently launched its Tech Talk Series. The live webinar series connects IEEE members,",
-    "published": "2026-11-03T19:00:02+00:00",
-    "authors": "Siva Rama Krishna Varma Bayyavarapu",
-    "link": "https://spectrum.ieee.org/ieee-industry-experts-webinar",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "The PHP2Shell Vulnerability Heralds Cybersecurity Hell",
@@ -882,15 +810,6 @@
     "category": "计算 / 通信系统"
   },
   {
-    "title": "Cash In on the AI Boom by Renting Out Your Spare Compute",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "If you own an at-home server, a gaming computer, or just a laptop that doesn’t get much love, listen up. You can now put that spare computing power to use and earn some passive income in the process. AI companies are hungry for more compute to run AI inference—the process of using a pretrained model",
-    "published": "2026-09-01T14:00:03+00:00",
-    "authors": "Dina Genkina",
-    "link": "https://spectrum.ieee.org/ai-inference-distributed-computing",
-    "category": "计算 / 通信系统"
-  },
-  {
     "title": "The E.U.’s AI Drive Undermines Its ​Own Chip Strategy",
     "source": "IEEE Spectrum 半导体",
     "snippet": "This story was originally published by Tech Policy Press . The European Union’s push for technological sovereignty faces an uncomfortable contradiction. As the E.U. rolls out AI factories, gigafactories, and new data centers, it is creating a surge in demand for the advanced semiconductors that unde",
@@ -1041,15 +960,6 @@
     "published": "2026-06-25T14:00:01+00:00",
     "authors": "Alex Music",
     "link": "https://spectrum.ieee.org/hybrid-bonding-2677022836",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Future Transistor Stacking Plans Start to Diverge",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "Chipmakers agree that the transistor of the next decade will actually be two transistors stacked atop one another, packing in many more devices in the same area of silicon and leading to circuits that are as little as half the size of today’s. But their research efforts are beginning to show some im",
-    "published": "2026-06-25T11:41:45+00:00",
-    "authors": "Samuel K. Moore",
-    "link": "https://spectrum.ieee.org/cfet-ibm-plan",
     "category": "半导体 / RFIC / 射频器件"
   },
   {
