@@ -382,93 +382,93 @@
   ],
   "news": [
     {
+      "title": "Project Solas: Connecting AI coding with chip design resources",
+      "source": "EDN",
+      "snippet": "This AI-native engineering platform brings ADI's hardware, software, and technical documentation directly into AI coding environments. The post Project Solas: Connecting AI coding with chip design resources appeared first on EDN .",
+      "published": "2026-12-03T10:23:19+00:00",
+      "authors": "Majeed Ahmad",
+      "link": "https://www.edn.com/project-solas-connecting-ai-coding-with-chip-design-resources/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Edge AI for autonomous drones: Getting workload partitioning right",
+      "source": "EDN",
+      "snippet": "As drones take on more demanding missions, interaction between sensing, AI inference, and real-time control places growing pressure on processing architectures. The post Edge AI for autonomous drones: Getting workload partitioning right appeared first on EDN .",
+      "published": "2026-12-03T04:45:30+00:00",
+      "authors": "Elia Shenberger",
+      "link": "https://www.edn.com/edge-ai-for-autonomous-drones-getting-workload-partitioning-right/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "SSDs serve data center boot drive needs",
+      "source": "EDN",
+      "snippet": "Two DRAM-less SSDs from Penguin Solutions, the QP6900 and QS4500, are designed for boot drive applications in networking platforms. The post SSDs serve data center boot drive needs appeared first on EDN .",
+      "published": "2026-12-02T19:40:55+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/ssds-serve-data-center-boot-drive-needs/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "MEMS switch logs 18 billion switching cycles",
+      "source": "EDN",
+      "snippet": "Cenfire’s CF2140 silicon-based, CMOS-compatible MEMS switch has completed more than 18 billion switching cycles without a single failure. The post MEMS switch logs 18 billion switching cycles appeared first on EDN .",
+      "published": "2026-12-02T19:40:05+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/mems-switch-logs-18-billion-switching-cycles/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Radar MMIC enables centralized vehicle sensing",
+      "source": "EDN",
+      "snippet": "Infineon’s CTRX8144FS 76-GHz to 81-GHz automotive radar MMIC targets L2+ to L4 automated and autonomous driving. The post Radar MMIC enables centralized vehicle sensing appeared first on EDN .",
+      "published": "2026-12-02T19:39:29+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/radar-mmic-enables-centralized-vehicle-sensing/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "SSDs accelerate AI data access",
+      "source": "EDN",
+      "snippet": "Optimized for direct GPU access, Kioxia’s GP2 series of SSDs delivers over 18 million random-read IOPS at a 512-byte block size. The post SSDs accelerate AI data access appeared first on EDN .",
+      "published": "2026-12-02T19:38:42+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/ssds-accelerate-ai-data-access/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Linear-motor stage delivers precise XY motion",
+      "source": "EDN",
+      "snippet": "The V-783 planar XY stage from Physik Instrumente combines geometric stability, high positioning accuracy, and fast, repeatable motion. The post Linear-motor stage delivers precise XY motion appeared first on EDN .",
+      "published": "2026-12-02T19:37:40+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/linear-motor-stage-delivers-precise-xy-motion/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Configuring PIR sensor system with low-battery alert",
+      "source": "EDN",
+      "snippet": "Here is a step-by-step walkthrough of a passive infrared (PIR) sensor design built around a mixed-signal IC. The post Configuring PIR sensor system with low-battery alert appeared first on EDN .",
+      "published": "2026-12-02T13:41:53+00:00",
+      "authors": "PrithviRaj Narendra",
+      "link": "https://www.edn.com/configuring-pir-sensor-system-with-low-battery-alert/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "15-bit digital potentiometer sets with a twist",
+      "source": "EDN",
+      "snippet": "Quickly and intuitively adjust an incoming signal with high resolution using just a twist of the wrist…or two. The post 15-bit digital potentiometer sets with a twist appeared first on EDN .",
+      "published": "2026-12-02T13:00:18+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/15-bit-digital-potentiometer-sets-with-a-twist/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Analog preamplifier with selective bass control",
       "source": "EDN",
       "snippet": "Extend the the low frequency response of your woofer by selectively increasing the output of the signal feeding it. The post Analog preamplifier with selective bass control appeared first on EDN .",
       "published": "2026-12-01T13:00:23+00:00",
       "authors": "Brian Dipert",
       "link": "https://www.edn.com/analog-preamplifier-with-selective-bass-control/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "The power map of an AI package is no longer static",
-      "source": "EDN",
-      "snippet": "Here is why workload-dependent current distribution, transient voltage droop, and electrothermal coupling are changing power-integrity engineering. The post The power map of an AI package is no longer static appeared first on EDN .",
-      "published": "2026-12-01T04:31:29+00:00",
-      "authors": "Dr. Moh Kolbehdari",
-      "link": "https://www.edn.com/the-power-map-of-an-ai-package-is-no-longer-static/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Smart home and smart city design: connectivity, power, and security",
-      "source": "EDN",
-      "snippet": "Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .",
-      "published": "2026-11-30T15:30:56+00:00",
-      "authors": "Gina Roos",
-      "link": "https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "What’s inside this user-friendly MoCA 2.5 adapter?",
-      "source": "EDN",
-      "snippet": "Cost-effective? Check. Name brand, both innately and via acquisition? Check. Easy to use? Check. Well reviewed? Check(-ish). Flexible? Well… The post What’s inside this user-friendly MoCA 2.5 adapter? appeared first on EDN .",
-      "published": "2026-11-30T13:00:43+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/whats-inside-this-user-friendly-moca-2-5-adapter/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Solar systems: Grounding truths in lightning and surge protection",
-      "source": "EDN",
-      "snippet": "Every PV project should integrate lightning and surge protection systems as standard practice, not optional add ons. The post Solar systems: Grounding truths in lightning and surge protection appeared first on EDN .",
-      "published": "2026-11-30T08:37:38+00:00",
-      "authors": "T.K. Hareendran",
-      "link": "https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Passive components deliver higher performance",
-      "source": "EDN",
-      "snippet": "Passive component manufacturers prioritize performance upgrades for automotive and industrial applications, driving advances across capacitors, resistors, and inductors. The post Passive components deliver higher performance appeared first on EDN .",
-      "published": "2026-11-27T15:00:15+00:00",
-      "authors": "Gina Roos",
-      "link": "https://www.edn.com/passive-components-deliver-higher-performance/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Lithium-ion fire traps",
-      "source": "EDN",
-      "snippet": "This engineer won't take a seat in a battery-powered vehicle and fervently hopes that his loved ones won't do so, either. The post Lithium-ion fire traps appeared first on EDN .",
-      "published": "2026-11-27T13:00:48+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/lithium-ion-fire-traps/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "What the glow of plasma chamber is trying to tell your process automation",
-      "source": "EDN",
-      "snippet": "Read as data, the light inside an etch or deposition chamber can drive endpoint calls and contamination checks. The post What the glow of plasma chamber is trying to tell your process automation appeared first on EDN .",
-      "published": "2026-11-27T11:57:56+00:00",
-      "authors": "Majeed Ahmad",
-      "link": "https://www.edn.com/what-the-glow-of-plasma-chamber-is-trying-to-tell-your-process-automation/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "DisplayLink and InstantView: Multi-display kludge, or breakthrough?",
-      "source": "EDN",
-      "snippet": "If your system’s graphics doesn’t natively support enough outputs for your needs, additional display hardware might help. But nothing’s free. The post DisplayLink and InstantView: Multi-display kludge, or breakthrough? appeared first on EDN .",
-      "published": "2026-11-26T13:00:18+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/displaylink-and-instantview-multi-display-kludge-or-breakthrough/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Miniature ToF sensor reaches beyond 8 meters",
-      "source": "EDN",
-      "snippet": "The FlightSense VL53LB direct time-of-flight (dToF) sensor from ST delivers ranging measurements from 5 mm to over 8 meters. The post Miniature ToF sensor reaches beyond 8 meters appeared first on EDN .",
-      "published": "2026-11-25T23:16:17+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/miniature-tof-sensor-reaches-beyond-8-meters/",
       "category": "EDN 电子设计新闻"
     }
   ]

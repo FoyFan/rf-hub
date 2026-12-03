@@ -1,30 +1,183 @@
 [
   {
-    "title": "HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops",
+    "title": "Project Solas: Connecting AI coding with chip design resources",
+    "source": "EDN",
+    "snippet": "This AI-native engineering platform brings ADI's hardware, software, and technical documentation directly into AI coding environments. The post Project Solas: Connecting AI coding with chip design resources appeared first on EDN .",
+    "published": "2026-12-03T10:23:19+00:00",
+    "authors": "Majeed Ahmad",
+    "link": "https://www.edn.com/project-solas-connecting-ai-coding-with-chip-design-resources/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Quantum Goes Looking for Customers in Cannes",
     "source": "EE Times",
-    "snippet": "The leading European HPC conference experiences rising corporate demand, more research submissions from China, and visa hurdles for international attendees. The post HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops appeared first on EE Times .",
-    "published": "2026-12-02T08:45:00+00:00",
-    "authors": "Pablo Valerio",
-    "link": "https://www.eetimes.com/hipeac-2027-sees-surge-in-research-papers-and-corporate-workshops/",
+    "snippet": "Two articles explore topics discussed at the Cannes festival: Valuing quantum businesses and finding benefits before quantum hardware is ready. The post Quantum Goes Looking for Customers in Cannes appeared first on EE Times .",
+    "published": "2026-12-03T09:02:11+00:00",
+    "authors": "Pat Brans",
+    "link": "https://www.eetimes.com/quantum-goes-looking-for-customers-in-cannes/",
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Embedded Embraces AI Agents For Development",
-    "source": "EE Times",
-    "snippet": "AI agents are reshaping embedded design, from part selection to code migration, while engineers stay in control. The post Embedded Embraces AI Agents For Development appeared first on EE Times .",
-    "published": "2026-12-01T23:00:00+00:00",
-    "authors": "Sally Ward-Foxton",
-    "link": "https://www.eetimes.com/embedded-embraces-ai-agents-for-development/",
-    "category": "EE Times 行业新闻"
+    "title": "Edge AI for autonomous drones: Getting workload partitioning right",
+    "source": "EDN",
+    "snippet": "As drones take on more demanding missions, interaction between sensing, AI inference, and real-time control places growing pressure on processing architectures. The post Edge AI for autonomous drones: Getting workload partitioning right appeared first on EDN .",
+    "published": "2026-12-03T04:45:30+00:00",
+    "authors": "Elia Shenberger",
+    "link": "https://www.edn.com/edge-ai-for-autonomous-drones-getting-workload-partitioning-right/",
+    "category": "EDN 电子设计新闻"
   },
   {
-    "title": "MetaSilicon at electronica 2026: CTO on Automotive CIS, AI Vision, Global-Shutter Roadmap",
+    "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
     "source": "EE Times",
-    "snippet": "MetaSilicon debuts at electronica 2026 with automotive CIS, edge-AI vision and global-shutter plans—watch CTO Zheng Jianhua outline the roadmap. The post MetaSilicon at electronica 2026: CTO on Automotive CIS, AI Vision, Global-Shutter Roadmap appeared first on EE Times .",
-    "published": "2026-12-01T18:56:13+00:00",
+    "snippet": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents. The post Unikey Electronics: Simplifying Online Electronic Component Purchasing appeared first on EE Times .",
+    "published": "2026-12-02T21:10:51+00:00",
     "authors": "EE Times",
-    "link": "https://www.eetimes.com/metasilicon-at-electronica-2026-cto-on-automotive-cis-ai-vision-global-shutter-roadmap/",
+    "link": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
+    "source": "EE Times",
+    "snippet": "Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses. The post Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions appeared first on EE Times .",
+    "published": "2026-12-02T20:58:04+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers",
+    "source": "EE Times",
+    "snippet": "See how Flytronics blends local teams, authorized lines, and digital sourcing to help electronics makers ease shortages and cost pressure. The post How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers appeared first on EE Times .",
+    "published": "2026-12-02T20:46:00+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/how-flytronics-is-expanding-sourcing-options-for-electronics-manufacturers/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich",
+    "source": "EE Times",
+    "snippet": "Explore Smart-core Cloud at electronica 2026: 300+ authorized brands, labs, global sourcing, vision PCBA, and low-light imaging. The post Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich appeared first on EE Times .",
+    "published": "2026-12-02T20:31:36+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/beyond-distribution-explore-smart-core-clouds-booth-highlights-at-electronica-2026-munich/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "SSDs serve data center boot drive needs",
+    "source": "EDN",
+    "snippet": "Two DRAM-less SSDs from Penguin Solutions, the QP6900 and QS4500, are designed for boot drive applications in networking platforms. The post SSDs serve data center boot drive needs appeared first on EDN .",
+    "published": "2026-12-02T19:40:55+00:00",
+    "authors": "Susan Nordyk",
+    "link": "https://www.edn.com/ssds-serve-data-center-boot-drive-needs/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "MEMS switch logs 18 billion switching cycles",
+    "source": "EDN",
+    "snippet": "Cenfire’s CF2140 silicon-based, CMOS-compatible MEMS switch has completed more than 18 billion switching cycles without a single failure. The post MEMS switch logs 18 billion switching cycles appeared first on EDN .",
+    "published": "2026-12-02T19:40:05+00:00",
+    "authors": "Susan Nordyk",
+    "link": "https://www.edn.com/mems-switch-logs-18-billion-switching-cycles/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Radar MMIC enables centralized vehicle sensing",
+    "source": "EDN",
+    "snippet": "Infineon’s CTRX8144FS 76-GHz to 81-GHz automotive radar MMIC targets L2+ to L4 automated and autonomous driving. The post Radar MMIC enables centralized vehicle sensing appeared first on EDN .",
+    "published": "2026-12-02T19:39:29+00:00",
+    "authors": "Susan Nordyk",
+    "link": "https://www.edn.com/radar-mmic-enables-centralized-vehicle-sensing/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "SSDs accelerate AI data access",
+    "source": "EDN",
+    "snippet": "Optimized for direct GPU access, Kioxia’s GP2 series of SSDs delivers over 18 million random-read IOPS at a 512-byte block size. The post SSDs accelerate AI data access appeared first on EDN .",
+    "published": "2026-12-02T19:38:42+00:00",
+    "authors": "Susan Nordyk",
+    "link": "https://www.edn.com/ssds-accelerate-ai-data-access/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Linear-motor stage delivers precise XY motion",
+    "source": "EDN",
+    "snippet": "The V-783 planar XY stage from Physik Instrumente combines geometric stability, high positioning accuracy, and fast, repeatable motion. The post Linear-motor stage delivers precise XY motion appeared first on EDN .",
+    "published": "2026-12-02T19:37:40+00:00",
+    "authors": "Susan Nordyk",
+    "link": "https://www.edn.com/linear-motor-stage-delivers-precise-xy-motion/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
+    "source": "EE Times",
+    "snippet": "Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chips beyond AWS. The post The Secret Sauce: Why Amazon Is Paying $7.5B for Decart appeared first on EE Times .",
+    "published": "2026-12-02T19:31:29+00:00",
+    "authors": "Moshe Zalcberg",
+    "link": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
+    "source": "EE Times",
+    "snippet": "SG Micro outlines its Europe push, BMS AFE tech, acquisitions, and 2026 growth bets in AI, data centers, and robotics. The post Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead appeared first on EE Times .",
+    "published": "2026-12-02T16:35:17+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "How Nordic Semiconductor is Building the Complete Wireless IoT Solution",
+    "source": "EE Times",
+    "snippet": "Explore how Nordic combines silicon, software, cloud, security and edge AI into a chip-to-cloud wireless IoT platform. The post How Nordic Semiconductor is Building the Complete Wireless IoT Solution appeared first on EE Times .",
+    "published": "2026-12-02T14:53:12+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
+    "source": "EE Times",
+    "snippet": "Explore BIWIN’s enterprise SSD lineup for AI throughput, dense capacity, OCP management, and resilient data-center storage. Watch the interview. The post BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience appeared first on EE Times .",
+    "published": "2026-12-02T14:19:20+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Can AI Master the Art of Analog Design?",
+    "source": "EE Times",
+    "snippet": "Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .",
+    "published": "2026-12-02T14:00:00+00:00",
+    "authors": "Kexun Zhang, Head of Research, ChipAgents",
+    "link": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Configuring PIR sensor system with low-battery alert",
+    "source": "EDN",
+    "snippet": "Here is a step-by-step walkthrough of a passive infrared (PIR) sensor design built around a mixed-signal IC. The post Configuring PIR sensor system with low-battery alert appeared first on EDN .",
+    "published": "2026-12-02T13:41:53+00:00",
+    "authors": "PrithviRaj Narendra",
+    "link": "https://www.edn.com/configuring-pir-sensor-system-with-low-battery-alert/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "15-bit digital potentiometer sets with a twist",
+    "source": "EDN",
+    "snippet": "Quickly and intuitively adjust an incoming signal with high resolution using just a twist of the wrist…or two. The post 15-bit digital potentiometer sets with a twist appeared first on EDN .",
+    "published": "2026-12-02T13:00:18+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/15-bit-digital-potentiometer-sets-with-a-twist/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
+    "source": "IEEE Spectrum",
+    "snippet": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes. Serving as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full r",
+    "published": "2026-12-01T19:00:01+00:00",
+    "authors": "Mary Ellen Randall",
+    "link": "https://spectrum.ieee.org/ieee-president-note-december-2026",
+    "category": "IEEE 综合新闻"
   },
   {
     "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
@@ -36,15 +189,6 @@
     "category": "计算 / 通信系统"
   },
   {
-    "title": "Sowing the Seeds of Farm Autonomy",
-    "source": "EE Times",
-    "snippet": "Agriculture is a proving ground for autonomous systems. The post Sowing the Seeds of Farm Autonomy appeared first on EE Times .",
-    "published": "2026-12-01T16:10:16+00:00",
-    "authors": "Anne-Françoise Pelé",
-    "link": "https://www.eetimes.com/sowing-the-seeds-of-farm-autonomy/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
     "source": "IEEE Spectrum",
     "snippet": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that coul",
@@ -52,24 +196,6 @@
     "authors": "Allison Marsh",
     "link": "https://spectrum.ieee.org/erector-set-inventor",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Direct 800V-to-6V Conversion for AI Compute Infrastructure",
-    "source": "EE Times",
-    "snippet": "AI’s rapid expansion is transforming the electrical architecture of data centers as demands from all components are driving rack power levels beyond what can be served by coventional server infrastrucutures. Read how a direct 800V to 6V conversion solution eliminates intermediate 48V and 12V stages ",
-    "published": "2026-12-01T15:00:00+00:00",
-    "authors": "Marco Ruggeri, Director of Power System Architecture, Pietro Scalia, Head of Power System Marketing and Architecture, Gowri Sankaravarma Kuricheti, Principal System Engineer, Durga Rao N K, Senior Sta",
-    "link": "https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Accelerating LLM Inference for Physical AI with Speculative Decoding",
-    "source": "EE Times",
-    "snippet": "For Physical AI applications, responsive on-device intelligence is essential, yet traditional Large Language Model (LLM) inference can struggle to deliver fast responses within tight power and memory constraints. Accelerating LLM inference without increasing power consumption is critical for enablin",
-    "published": "2026-12-01T15:00:00+00:00",
-    "authors": "Prasad Naik Software Engineer, Platform Architecture, SiMa.ai // Florian Voss Senior Machine Learning Engineer, SiMa.ai // David Olsen Senior Manager, Product Marketing, SiMa.ai",
-    "link": "https://www.eetimes.com/accelerating-llm-inference-for-physical-ai-with-speculative-decoding/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
@@ -90,84 +216,12 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
-    "title": "Understanding Accuracy and Resolution for Magnetic Angle Sensors",
-    "source": "EE Times",
-    "snippet": "Learn how magnetic angle sensor accuracy and resolution affect position measurement, and explore key factors for precise, reliable sensing applications. The post Understanding Accuracy and Resolution for Magnetic Angle Sensors appeared first on EE Times .",
-    "published": "2026-12-01T14:00:00+00:00",
-    "authors": "Monolithic Power Systems, Inc. (MPS)",
-    "link": "https://www.eetimes.com/understanding-accuracy-and-resolution-for-magnetic-angle-sensors/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Analog preamplifier with selective bass control",
     "source": "EDN",
     "snippet": "Extend the the low frequency response of your woofer by selectively increasing the output of the signal feeding it. The post Analog preamplifier with selective bass control appeared first on EDN .",
     "published": "2026-12-01T13:00:23+00:00",
     "authors": "Brian Dipert",
     "link": "https://www.edn.com/analog-preamplifier-with-selective-bass-control/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
-    "source": "EE Times",
-    "snippet": "QuantaMap and OrangeQS are tackling complementary problems: measuring qubit performance and finding the physical defects that might explain it. The post Before Quantum Computers Scale, Someone Has to Test the Chips appeared first on EE Times .",
-    "published": "2026-12-01T09:26:18+00:00",
-    "authors": "Pat Brans",
-    "link": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "The power map of an AI package is no longer static",
-    "source": "EDN",
-    "snippet": "Here is why workload-dependent current distribution, transient voltage droop, and electrothermal coupling are changing power-integrity engineering. The post The power map of an AI package is no longer static appeared first on EDN .",
-    "published": "2026-12-01T04:31:29+00:00",
-    "authors": "Dr. Moh Kolbehdari",
-    "link": "https://www.edn.com/the-power-map-of-an-ai-package-is-no-longer-static/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Canada Tackles Lab-to-Fab Skills Gap",
-    "source": "EE Times",
-    "snippet": "Hands-on training, accessible prototyping and testing facilities, and a larger base of Canadian employers could keep homegrown chip talent from leaving. The post Canada Tackles Lab-to-Fab Skills Gap appeared first on EE Times .",
-    "published": "2026-12-01T00:00:00+00:00",
-    "authors": "Gary Hilson",
-    "link": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Scaling Physical AI Requires More Memory Bandwidth",
-    "source": "EE Times",
-    "snippet": "Physical AI is memory-bound: Why AVs and robots need LPDDR6 and 1–2 TB/s. The post Scaling Physical AI Requires More Memory Bandwidth appeared first on EE Times .",
-    "published": "2026-11-30T19:44:05+00:00",
-    "authors": "Soham Mondal",
-    "link": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Smart home and smart city design: connectivity, power, and security",
-    "source": "EDN",
-    "snippet": "Wi-Fi HaLow, advanced PMICs, IoT security, and development kits are helping engineers build connected, energy-efficient, and secure IoT systems. The post Smart home and smart city design: connectivity, power, and security appeared first on EDN .",
-    "published": "2026-11-30T15:30:56+00:00",
-    "authors": "Gina Roos",
-    "link": "https://www.edn.com/smart-home-and-smart-city-design-connectivity-power-and-security/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "What’s inside this user-friendly MoCA 2.5 adapter?",
-    "source": "EDN",
-    "snippet": "Cost-effective? Check. Name brand, both innately and via acquisition? Check. Easy to use? Check. Well reviewed? Check(-ish). Flexible? Well… The post What’s inside this user-friendly MoCA 2.5 adapter? appeared first on EDN .",
-    "published": "2026-11-30T13:00:43+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/whats-inside-this-user-friendly-moca-2-5-adapter/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Solar systems: Grounding truths in lightning and surge protection",
-    "source": "EDN",
-    "snippet": "Every PV project should integrate lightning and surge protection systems as standard practice, not optional add ons. The post Solar systems: Grounding truths in lightning and surge protection appeared first on EDN .",
-    "published": "2026-11-30T08:37:38+00:00",
-    "authors": "T.K. Hareendran",
-    "link": "https://www.edn.com/solar-systems-grounding-truths-in-lightning-and-surge-protection/",
     "category": "EDN 电子设计新闻"
   },
   {
@@ -189,15 +243,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "Passive components deliver higher performance",
-    "source": "EDN",
-    "snippet": "Passive component manufacturers prioritize performance upgrades for automotive and industrial applications, driving advances across capacitors, resistors, and inductors. The post Passive components deliver higher performance appeared first on EDN .",
-    "published": "2026-11-27T15:00:15+00:00",
-    "authors": "Gina Roos",
-    "link": "https://www.edn.com/passive-components-deliver-higher-performance/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
     "source": "IEEE Spectrum",
     "snippet": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the bes",
@@ -207,24 +252,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "Lithium-ion fire traps",
-    "source": "EDN",
-    "snippet": "This engineer won't take a seat in a battery-powered vehicle and fervently hopes that his loved ones won't do so, either. The post Lithium-ion fire traps appeared first on EDN .",
-    "published": "2026-11-27T13:00:48+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/lithium-ion-fire-traps/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "What the glow of plasma chamber is trying to tell your process automation",
-    "source": "EDN",
-    "snippet": "Read as data, the light inside an etch or deposition chamber can drive endpoint calls and contamination checks. The post What the glow of plasma chamber is trying to tell your process automation appeared first on EDN .",
-    "published": "2026-11-27T11:57:56+00:00",
-    "authors": "Majeed Ahmad",
-    "link": "https://www.edn.com/what-the-glow-of-plasma-chamber-is-trying-to-tell-your-process-automation/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
     "source": "IEEE Spectrum",
     "snippet": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell o",
@@ -232,24 +259,6 @@
     "authors": "Stephen Cass",
     "link": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "DisplayLink and InstantView: Multi-display kludge, or breakthrough?",
-    "source": "EDN",
-    "snippet": "If your system’s graphics doesn’t natively support enough outputs for your needs, additional display hardware might help. But nothing’s free. The post DisplayLink and InstantView: Multi-display kludge, or breakthrough? appeared first on EDN .",
-    "published": "2026-11-26T13:00:18+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/displaylink-and-instantview-multi-display-kludge-or-breakthrough/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Miniature ToF sensor reaches beyond 8 meters",
-    "source": "EDN",
-    "snippet": "The FlightSense VL53LB direct time-of-flight (dToF) sensor from ST delivers ranging measurements from 5 mm to over 8 meters. The post Miniature ToF sensor reaches beyond 8 meters appeared first on EDN .",
-    "published": "2026-11-25T23:16:17+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/miniature-tof-sensor-reaches-beyond-8-meters/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
@@ -537,15 +546,6 @@
     "published": "2026-11-05T19:00:02+00:00",
     "authors": "Debra Gulick",
     "link": "https://spectrum.ieee.org/ieee-preuniversity",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Use Your Year-End Review to Reach for a Promotion",
-    "source": "IEEE Spectrum",
-    "snippet": "This article is crossposted from IEEE Spectrum ’s careers newsletter. Sign up now to get insider tips, expert advice, and practical strategies, written i n partnership with tech career development company Parsity and delivered to your inbox for free! Hard work rarely speaks for itself. When I landed",
-    "published": "2026-11-05T16:08:03+00:00",
-    "authors": "Brian Jenney",
-    "link": "https://spectrum.ieee.org/how-to-get-a-promotion",
     "category": "IEEE 综合新闻"
   },
   {
