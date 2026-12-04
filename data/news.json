@@ -1,5 +1,23 @@
 [
   {
+    "title": "Teaching Robots to Read the Room",
+    "source": "EE Times",
+    "snippet": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times .",
+    "published": "2026-12-04T23:00:00+00:00",
+    "authors": "Rebecca Pool",
+    "link": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "The Future of Transistor Wires Is the Topological Conductor",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
+    "published": "2026-12-04T18:00:01+00:00",
+    "authors": "Katherine Bourzac",
+    "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
     "source": "Electronics Weekly",
     "snippet": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
@@ -36,7 +54,7 @@
     "category": "电子周刊"
   },
   {
-    "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+    "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
     "source": "IEEE Spectrum",
     "snippet": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particu",
     "published": "2026-12-04T14:00:01+00:00",
@@ -232,15 +250,6 @@
     "authors": "Elia Shenberger",
     "link": "https://www.edn.com/edge-ai-for-autonomous-drones-getting-workload-partitioning-right/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
-    "source": "EE Times",
-    "snippet": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents. The post Unikey Electronics: Simplifying Online Electronic Component Purchasing appeared first on EE Times .",
-    "published": "2026-12-02T21:10:51+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "SSDs serve data center boot drive needs",
@@ -1041,15 +1050,6 @@
     "published": "2026-06-29T13:00:01+00:00",
     "authors": "Mario Lanza",
     "link": "https://spectrum.ieee.org/artificial-neurons-on-silicon-chips",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Records Fall for 3D Chip Tech",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "As transistor sizes shrink to their atomic limits, computing demands are only growing. Sending chips to the third dimension is the future: Chips stacked on other chips can get more work done in the same footprint, saving time and energy. A 3D chipmaking technology called hybrid bonding is leading th",
-    "published": "2026-06-25T14:00:01+00:00",
-    "authors": "Alex Music",
-    "link": "https://spectrum.ieee.org/hybrid-bonding-2677022836",
     "category": "半导体 / RFIC / 射频器件"
   },
   {
