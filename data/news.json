@@ -1,5 +1,158 @@
 [
   {
+    "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+    "source": "Electronics Weekly",
+    "snippet": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+    "published": "2026-12-04T15:48:45+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
+    "source": "EE Times",
+    "snippet": "As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional navigation systems face growing challenges in interpreting their surroundings and responding intelligently. Machine learning offers powerful new capabilities for environmental understanding, ",
+    "published": "2026-12-04T15:00:00+00:00",
+    "authors": "David Olsen, Senior Manager, Product Marketing, SiMa.ai",
+    "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "U.S. Manufacturing Activity Sustains Expansion in November",
+    "source": "EE Times",
+    "snippet": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
+    "published": "2026-12-04T14:26:55+00:00",
+    "authors": "News Desk",
+    "link": "https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "DRAM Doldrums",
+    "source": "Electronics Weekly",
+    "snippet": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+    "published": "2026-12-04T14:21:30+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+    "source": "IEEE Spectrum",
+    "snippet": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particu",
+    "published": "2026-12-04T14:00:01+00:00",
+    "authors": "David Kuszmar",
+    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "An enhanced electrical AC tester",
+    "source": "EDN",
+    "snippet": "Conventional outlet testers are a \"dime a dozen\". This one ups its game by adding wireless status transmission. The post An enhanced electrical AC tester appeared first on EDN .",
+    "published": "2026-12-04T13:00:08+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/an-enhanced-electrical-ac-tester/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+    "source": "Electronics Weekly",
+    "snippet": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+    "published": "2026-12-04T11:14:27+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Formal verification was already practical. Now AI must earn our trust",
+    "source": "EDN",
+    "snippet": "AI-assisted theorem proving is a welcome addition to hardware verification. But formal verification was practical and scalable, long before AI arrived. The post Formal verification was already practical. Now AI must earn our trust appeared first on EDN .",
+    "published": "2026-12-04T10:32:56+00:00",
+    "authors": "Majeed Ahmad",
+    "link": "https://www.edn.com/formal-verification-was-already-practical-now-ai-must-earn-our-trust/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "OKW customises its Art-Case plastic enclosures",
+    "source": "Electronics Weekly",
+    "snippet": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+    "published": "2026-12-04T10:30:35+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+    "source": "Electronics Weekly",
+    "snippet": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+    "published": "2026-12-04T10:06:55+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
+    "source": "EE Times",
+    "snippet": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy. The post Advanced Packaging and AI Chips Drive Materials Innovation appeared first on EE Times .",
+    "published": "2026-12-04T08:52:11+00:00",
+    "authors": "Merck KGaA, Darmstadt, Germany",
+    "link": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful",
+    "source": "EE Times",
+    "snippet": "Experts from TNO and SES offer perspectives on satellite quantum key distribution. Security, cost, and customer demand remain open questions. The post Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful appeared first on EE Times .",
+    "published": "2026-12-04T08:39:28+00:00",
+    "authors": "Pat Brans",
+    "link": "https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Arm and Infinity Nikki partner on Neural Super Sampling",
+    "source": "Electronics Weekly",
+    "snippet": "Arm and Infinity Nikki have partnered on Neural Super Sampling (NSS) designed for mobile. NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering […] The post Arm and Infinity Nikki partner on Neural Super Sampling appeared first",
+    "published": "2026-12-04T06:13:13+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Globalfoundries adds two process variants",
+    "source": "Electronics Weekly",
+    "snippet": "GlobalFoundries hasxannounced two new platform additions to its industry-leading 55nm bipolar CMOS-DMOS (BCD) technology portfolio: a second-generation BCD platform (BCD Gen2) optimized for high-performance mixed-signal and power management applications, and […] The post Globalfoundries adds two pro",
+    "published": "2026-12-04T06:12:11+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/globalfoundries-adds-two-process-variants-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "China proposes regulation between humans and humanoid robots",
+    "source": "Electronics Weekly",
+    "snippet": "Regulation of relationships between humanoid robots and humans has been proposed by China’s Information Ministry (MIIT) “The industry has long lacked a unified, rigorous set of ethical standards,” says MIIT, […] The post China proposes regulation between humans and humanoid robots appeared first on ",
+    "published": "2026-12-04T06:10:21+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/china-proposes-regulation-between-humans-and-humanoid-robots-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Folding iPhone outselling folding Galaxy",
+    "source": "Electronics Weekly",
+    "snippet": "Samsung’s folding phones – the Galaxy Fold8 and Fold8 Ultra – outsold Apple’s iPhone Duo by 2% in the first two weeks of the Duo appearing on the market, but […] The post Folding iPhone outselling folding Galaxy appeared first on Electronics Weekly .",
+    "published": "2026-12-04T06:08:40+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/folding-iphone-outselling-folding-galaxy-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "SiPearl and Axelera launch server",
+    "source": "Electronics Weekly",
+    "snippet": "SiPearl, the Euro-CPU developer, and accelerator specialist Axelera AI, have launched a server combining their respective technologies. The first deliveries of the server will take place in a few days. […] The post SiPearl and Axelera launch server appeared first on Electronics Weekly .",
+    "published": "2026-12-04T06:04:48+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/sipearl-and-axelera-launch-server-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Let’s Get Physical (AI) with Humanoid Robotics",
     "source": "EE Times",
     "snippet": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Physical (AI) with Humanoid Robotics appeared first on EE Times .",
@@ -90,33 +243,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
-    "source": "EE Times",
-    "snippet": "Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses. The post Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions appeared first on EE Times .",
-    "published": "2026-12-02T20:58:04+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers",
-    "source": "EE Times",
-    "snippet": "See how Flytronics blends local teams, authorized lines, and digital sourcing to help electronics makers ease shortages and cost pressure. The post How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers appeared first on EE Times .",
-    "published": "2026-12-02T20:46:00+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/how-flytronics-is-expanding-sourcing-options-for-electronics-manufacturers/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich",
-    "source": "EE Times",
-    "snippet": "Explore Smart-core Cloud at electronica 2026: 300+ authorized brands, labs, global sourcing, vision PCBA, and low-light imaging. The post Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich appeared first on EE Times .",
-    "published": "2026-12-02T20:31:36+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/beyond-distribution-explore-smart-core-clouds-booth-highlights-at-electronica-2026-munich/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "SSDs serve data center boot drive needs",
     "source": "EDN",
     "snippet": "Two DRAM-less SSDs from Penguin Solutions, the QP6900 and QS4500, are designed for boot drive applications in networking platforms. The post SSDs serve data center boot drive needs appeared first on EDN .",
@@ -159,33 +285,6 @@
     "published": "2026-12-02T19:37:40+00:00",
     "authors": "Susan Nordyk",
     "link": "https://www.edn.com/linear-motor-stage-delivers-precise-xy-motion/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
-    "source": "EE Times",
-    "snippet": "Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chips beyond AWS. The post The Secret Sauce: Why Amazon Is Paying $7.5B for Decart appeared first on EE Times .",
-    "published": "2026-12-02T19:31:29+00:00",
-    "authors": "Moshe Zalcberg",
-    "link": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Configuring PIR sensor system with low-battery alert",
-    "source": "EDN",
-    "snippet": "Here is a step-by-step walkthrough of a passive infrared (PIR) sensor design built around a mixed-signal IC. The post Configuring PIR sensor system with low-battery alert appeared first on EDN .",
-    "published": "2026-12-02T13:41:53+00:00",
-    "authors": "PrithviRaj Narendra",
-    "link": "https://www.edn.com/configuring-pir-sensor-system-with-low-battery-alert/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "15-bit digital potentiometer sets with a twist",
-    "source": "EDN",
-    "snippet": "Quickly and intuitively adjust an incoming signal with high resolution using just a twist of the wrist…or two. The post 15-bit digital potentiometer sets with a twist appeared first on EDN .",
-    "published": "2026-12-02T13:00:18+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/15-bit-digital-potentiometer-sets-with-a-twist/",
     "category": "EDN 电子设计新闻"
   },
   {
@@ -538,15 +637,6 @@
     "authors": "Rina Diane Caballar",
     "link": "https://spectrum.ieee.org/find-my-ai-chip",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "How Do You Land on a Moon With Almost No Gravity?",
-    "source": "IEEE Spectrum",
-    "snippet": "Last August, looking up from the edge of an ancient river delta on Mars, the Perseverance rover ’s electronic eye spied an oblong shadow crossing the distant, glowing Sun. Phobos , the Martian moon named for the Greek god of fear and panic, was transiting the solar disk. Too small to darken the pale",
-    "published": "2026-11-06T15:00:02+00:00",
-    "authors": "Andrew Jones",
-    "link": "https://spectrum.ieee.org/mmx-mission-to-phobos",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "Why a Mathematician Is Chasing Eclipses With Algorithms and Cameras",

@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "An enhanced electrical AC tester",
+      "source": "EDN",
+      "snippet": "Conventional outlet testers are a \"dime a dozen\". This one ups its game by adding wireless status transmission. The post An enhanced electrical AC tester appeared first on EDN .",
+      "published": "2026-12-04T13:00:08+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/an-enhanced-electrical-ac-tester/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Formal verification was already practical. Now AI must earn our trust",
+      "source": "EDN",
+      "snippet": "AI-assisted theorem proving is a welcome addition to hardware verification. But formal verification was practical and scalable, long before AI arrived. The post Formal verification was already practical. Now AI must earn our trust appeared first on EDN .",
+      "published": "2026-12-04T10:32:56+00:00",
+      "authors": "Majeed Ahmad",
+      "link": "https://www.edn.com/formal-verification-was-already-practical-now-ai-must-earn-our-trust/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Circumventing storage supply constraints: Resurrection, refurbs, and scammer complaints",
       "source": "EDN",
       "snippet": "Desperate times call for desperate measures. So it goes in many situations, including mass storage for computers, NASs and other devices. The post Circumventing storage supply constraints: Resurrection, refurbs, and scammer complaints appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-02T19:37:40+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/linear-motor-stage-delivers-precise-xy-motion/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Configuring PIR sensor system with low-battery alert",
-      "source": "EDN",
-      "snippet": "Here is a step-by-step walkthrough of a passive infrared (PIR) sensor design built around a mixed-signal IC. The post Configuring PIR sensor system with low-battery alert appeared first on EDN .",
-      "published": "2026-12-02T13:41:53+00:00",
-      "authors": "PrithviRaj Narendra",
-      "link": "https://www.edn.com/configuring-pir-sensor-system-with-low-battery-alert/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "15-bit digital potentiometer sets with a twist",
-      "source": "EDN",
-      "snippet": "Quickly and intuitively adjust an incoming signal with high resolution using just a twist of the wrist…or two. The post 15-bit digital potentiometer sets with a twist appeared first on EDN .",
-      "published": "2026-12-02T13:00:18+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/15-bit-digital-potentiometer-sets-with-a-twist/",
       "category": "EDN 电子设计新闻"
     }
   ]
