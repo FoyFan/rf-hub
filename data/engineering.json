@@ -382,6 +382,15 @@
   ],
   "news": [
     {
+      "title": "Circumventing storage supply constraints: Resurrection, refurbs, and scammer complaints",
+      "source": "EDN",
+      "snippet": "Desperate times call for desperate measures. So it goes in many situations, including mass storage for computers, NASs and other devices. The post Circumventing storage supply constraints: Resurrection, refurbs, and scammer complaints appeared first on EDN .",
+      "published": "2026-12-03T13:00:57+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/circumventing-storage-supply-constraints-resurrection-refurbs-and-scammer-complaints/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Project Solas: Connecting AI coding with chip design resources",
       "source": "EDN",
       "snippet": "This AI-native engineering platform brings ADI's hardware, software, and technical documentation directly into AI coding environments. The post Project Solas: Connecting AI coding with chip design resources appeared first on EDN .",
@@ -460,15 +469,6 @@
       "published": "2026-12-02T13:00:18+00:00",
       "authors": "Brian Dipert",
       "link": "https://www.edn.com/15-bit-digital-potentiometer-sets-with-a-twist/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Analog preamplifier with selective bass control",
-      "source": "EDN",
-      "snippet": "Extend the the low frequency response of your woofer by selectively increasing the output of the signal feeding it. The post Analog preamplifier with selective bass control appeared first on EDN .",
-      "published": "2026-12-01T13:00:23+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/analog-preamplifier-with-selective-bass-control/",
       "category": "EDN 电子设计新闻"
     }
   ]

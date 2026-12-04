@@ -1,5 +1,59 @@
 [
   {
+    "title": "Let’s Get Physical (AI) with Humanoid Robotics",
+    "source": "EE Times",
+    "snippet": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Physical (AI) with Humanoid Robotics appeared first on EE Times .",
+    "published": "2026-12-03T21:16:52+00:00",
+    "authors": "Nitin Dahad",
+    "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+    "source": "IEEE Spectrum",
+    "snippet": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes . Designed for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, ",
+    "published": "2026-12-03T19:00:01+00:00",
+    "authors": "Debra Gulick",
+    "link": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Hands-free Car Access with 24 GHz Radar",
+    "source": "EE Times",
+    "snippet": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology. The post Hands-free Car Access with 24 GHz Radar appeared first on EE Times .",
+    "published": "2026-12-03T14:00:00+00:00",
+    "authors": "Daniel Englisch and Dr. Thomas Wirschem, Radar Product Group, Infineon Technologies AG, Joseph Esmieu and Hervé Richard, Vehicle Access Sensors Product Group, Schaeffler AG",
+    "link": "https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry",
+    "source": "EE Times",
+    "snippet": "Explore how Jingbei Tongyu’s distribution and manufacturing model tackles electronics supply risks with stock, sourcing, and custom connectors. The post Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry appeared first on EE Times .",
+    "published": "2026-12-03T13:51:37+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Circumventing storage supply constraints: Resurrection, refurbs, and scammer complaints",
+    "source": "EDN",
+    "snippet": "Desperate times call for desperate measures. So it goes in many situations, including mass storage for computers, NASs and other devices. The post Circumventing storage supply constraints: Resurrection, refurbs, and scammer complaints appeared first on EDN .",
+    "published": "2026-12-03T13:00:57+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/circumventing-storage-supply-constraints-resurrection-refurbs-and-scammer-complaints/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Waldom Electronics Expands Its Distributor-to-Distributor Model",
+    "source": "EE Times",
+    "snippet": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock. The post Waldom Electronics Expands Its Distributor-to-Distributor Model appeared first on EE Times .",
+    "published": "2026-12-03T11:37:16+00:00",
+    "authors": "Yashasvini Razdan",
+    "link": "https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Project Solas: Connecting AI coding with chip design resources",
     "source": "EDN",
     "snippet": "This AI-native engineering platform brings ADI's hardware, software, and technical documentation directly into AI coding environments. The post Project Solas: Connecting AI coding with chip design resources appeared first on EDN .",
@@ -117,42 +171,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
-    "source": "EE Times",
-    "snippet": "SG Micro outlines its Europe push, BMS AFE tech, acquisitions, and 2026 growth bets in AI, data centers, and robotics. The post Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead appeared first on EE Times .",
-    "published": "2026-12-02T16:35:17+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "How Nordic Semiconductor is Building the Complete Wireless IoT Solution",
-    "source": "EE Times",
-    "snippet": "Explore how Nordic combines silicon, software, cloud, security and edge AI into a chip-to-cloud wireless IoT platform. The post How Nordic Semiconductor is Building the Complete Wireless IoT Solution appeared first on EE Times .",
-    "published": "2026-12-02T14:53:12+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
-    "source": "EE Times",
-    "snippet": "Explore BIWIN’s enterprise SSD lineup for AI throughput, dense capacity, OCP management, and resilient data-center storage. Watch the interview. The post BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience appeared first on EE Times .",
-    "published": "2026-12-02T14:19:20+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Can AI Master the Art of Analog Design?",
-    "source": "EE Times",
-    "snippet": "Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .",
-    "published": "2026-12-02T14:00:00+00:00",
-    "authors": "Kexun Zhang, Head of Research, ChipAgents",
-    "link": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Configuring PIR sensor system with low-battery alert",
     "source": "EDN",
     "snippet": "Here is a step-by-step walkthrough of a passive infrared (PIR) sensor design built around a mixed-signal IC. The post Configuring PIR sensor system with low-battery alert appeared first on EDN .",
@@ -214,15 +232,6 @@
     "authors": "Harry Goldstein",
     "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Analog preamplifier with selective bass control",
-    "source": "EDN",
-    "snippet": "Extend the the low frequency response of your woofer by selectively increasing the output of the signal feeding it. The post Analog preamplifier with selective bass control appeared first on EDN .",
-    "published": "2026-12-01T13:00:23+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/analog-preamplifier-with-selective-bass-control/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
@@ -537,15 +546,6 @@
     "published": "2026-11-06T15:00:02+00:00",
     "authors": "Andrew Jones",
     "link": "https://spectrum.ieee.org/mmx-mission-to-phobos",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "IEEE Program Schools Preuniversity Educators On Tech Topics",
-    "source": "IEEE Spectrum",
-    "snippet": "Now in their third year, the IEEE TryEngineering educator sessions continue to empower preuniversity teachers with specialized professional development programs on engineering topics and classroom-tested lessons. This year’s sessions have focused on educating teachers about artificial intelligence a",
-    "published": "2026-11-05T19:00:02+00:00",
-    "authors": "Debra Gulick",
-    "link": "https://spectrum.ieee.org/ieee-preuniversity",
     "category": "IEEE 综合新闻"
   },
   {
