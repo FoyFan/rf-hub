@@ -1,5 +1,23 @@
 [
   {
+    "title": "The Ups and Downs of Robot Sounds",
+    "source": "IEEE Spectrum",
+    "snippet": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like ",
+    "published": "2026-12-05T14:00:01+00:00",
+    "authors": "Naomi Fitter",
+    "link": "https://spectrum.ieee.org/robot-sounds",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Can you wash electronics?",
+    "source": "Electronics Weekly",
+    "snippet": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
+    "published": "2026-12-05T12:00:19+00:00",
+    "authors": "EW Staff",
+    "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Teaching Robots to Read the Room",
     "source": "EE Times",
     "snippet": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times .",
@@ -159,15 +177,6 @@
     "published": "2026-12-04T06:08:40+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/folding-iphone-outselling-folding-galaxy-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "SiPearl and Axelera launch server",
-    "source": "Electronics Weekly",
-    "snippet": "SiPearl, the Euro-CPU developer, and accelerator specialist Axelera AI, have launched a server combining their respective technologies. The first deliveries of the server will take place in a few days. […] The post SiPearl and Axelera launch server appeared first on Electronics Weekly .",
-    "published": "2026-12-04T06:04:48+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/sipearl-and-axelera-launch-server-2026-12/",
     "category": "电子周刊"
   },
   {
@@ -610,15 +619,6 @@
     "authors": "Keysight",
     "link": "https://content.knowledgehub.wiley.com/shifting-reliability-left-guided-virtual-validation-for-electronics-shock-and-drop-testing/",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "AI Agents Are Testing the Limits of Zero-Trust Security",
-    "source": "IEEE Spectrum",
-    "snippet": "This article is brought to you by Queen’s University Belfast . Several teams around the globe are leveraging AI by creating a task force of agents managed by an orchestrator and creating applications to support risk assessment, client profiling, match making, and information yield with a slight over",
-    "published": "2026-11-09T16:25:06+00:00",
-    "authors": "Vishal Sharma",
-    "link": "https://spectrum.ieee.org/zero-trust-agentic-ai-architecture",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "AI Agents Are Testing the Limits of Zero-Trust Security",
