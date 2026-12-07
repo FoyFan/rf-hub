@@ -1,5 +1,23 @@
 [
   {
+    "title": "Ed Spots The Tech Sovereignty Angle",
+    "source": "Electronics Weekly",
+    "snippet": "There’s money to be made out of this National Technological Sovereignty bollox, Ed confides to his diary. Most of the chips we use come from abroad, our frontier AI models […] The post Ed Spots The Tech Sovereignty Angle appeared first on Electronics Weekly .",
+    "published": "2026-12-07T01:01:18+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-spots-the-tech-sovereignty-angle-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "The challenge of electromobility – Efficient soldering solutions for modern automotive technology",
+    "source": "Electronics Weekly",
+    "snippet": "This is where electric mobility comes in. The aim is to retain the benefits of the car whilst simultaneously reducing emissions and dependence on fossil fuels. The post The challenge of electromobility – Efficient soldering solutions for modern automotive technology appeared first on Electronics Wee",
+    "published": "2026-12-07T00:01:56+00:00",
+    "authors": "Sponsored Content",
+    "link": "https://www.electronicsweekly.com/certification-and-test/general-certification-and-test/the-challenge-of-electromobility-efficient-soldering-solutions-for-modern-automotive-technology-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "The Ups and Downs of Robot Sounds",
     "source": "IEEE Spectrum",
     "snippet": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like ",
@@ -7,6 +25,15 @@
     "authors": "Naomi Fitter",
     "link": "https://spectrum.ieee.org/robot-sounds",
     "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Can you wash electronics?",
+    "source": "Electronics Weekly",
+    "snippet": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
+    "published": "2026-12-05T12:00:19+00:00",
+    "authors": "EW Staff",
+    "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Teaching Robots to Read the Room",
@@ -27,6 +54,15 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
+    "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+    "source": "Electronics Weekly",
+    "snippet": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+    "published": "2026-12-04T15:48:45+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
     "source": "EE Times",
     "snippet": "As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional navigation systems face growing challenges in interpreting their surroundings and responding intelligently. Machine learning offers powerful new capabilities for environmental understanding, ",
@@ -43,6 +79,15 @@
     "authors": "News Desk",
     "link": "https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "DRAM Doldrums",
+    "source": "Electronics Weekly",
+    "snippet": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+    "published": "2026-12-04T14:21:30+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
@@ -63,6 +108,15 @@
     "category": "EDN 电子设计新闻"
   },
   {
+    "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+    "source": "Electronics Weekly",
+    "snippet": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+    "published": "2026-12-04T11:14:27+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Formal verification was already practical. Now AI must earn our trust",
     "source": "EDN",
     "snippet": "AI-assisted theorem proving is a welcome addition to hardware verification. But formal verification was practical and scalable, long before AI arrived. The post Formal verification was already practical. Now AI must earn our trust appeared first on EDN .",
@@ -70,6 +124,24 @@
     "authors": "Majeed Ahmad",
     "link": "https://www.edn.com/formal-verification-was-already-practical-now-ai-must-earn-our-trust/",
     "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "OKW customises its Art-Case plastic enclosures",
+    "source": "Electronics Weekly",
+    "snippet": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+    "published": "2026-12-04T10:30:35+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+    "source": "Electronics Weekly",
+    "snippet": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+    "published": "2026-12-04T10:06:55+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -88,6 +160,24 @@
     "authors": "Pat Brans",
     "link": "https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Arm and Infinity Nikki partner on Neural Super Sampling",
+    "source": "Electronics Weekly",
+    "snippet": "Arm and Infinity Nikki have partnered on Neural Super Sampling (NSS) designed for mobile. NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering […] The post Arm and Infinity Nikki partner on Neural Super Sampling appeared first",
+    "published": "2026-12-04T06:13:13+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Globalfoundries adds two process variants",
+    "source": "Electronics Weekly",
+    "snippet": "GlobalFoundries hasxannounced two new platform additions to its industry-leading 55nm bipolar CMOS-DMOS (BCD) technology portfolio: a second-generation BCD platform (BCD Gen2) optimized for high-performance mixed-signal and power management applications, and […] The post Globalfoundries adds two pro",
+    "published": "2026-12-04T06:12:11+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/globalfoundries-adds-two-process-variants-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Let’s Get Physical (AI) with Humanoid Robotics",
