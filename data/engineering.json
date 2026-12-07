@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1)",
+      "source": "EDN",
+      "snippet": "The differences between this cable modem and its successor are slight but still telling: power consumption, cost, and security failings. The post Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1) appeared first on EDN .",
+      "published": "2026-12-07T13:00:21+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/inspecting-a-docsis-3-1-cable-modems-internals-part-2-and-version-1/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Automotive radar transceiver: From ADAS anchor to zonal intelligence",
+      "source": "EDN",
+      "snippet": "Automotive radar has earned its place as the anchor of ADAS design by delivering what no other sensor design can. The post Automotive radar transceiver: From ADAS anchor to zonal intelligence appeared first on EDN .",
+      "published": "2026-12-07T11:28:52+00:00",
+      "authors": "T.K. Hareendran",
+      "link": "https://www.edn.com/automotive-radar-transceiver-from-adas-anchor-to-zonal-intelligence/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "An enhanced electrical AC tester",
       "source": "EDN",
       "snippet": "Conventional outlet testers are a \"dime a dozen\". This one ups its game by adding wireless status transmission. The post An enhanced electrical AC tester appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-02T19:39:29+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/radar-mmic-enables-centralized-vehicle-sensing/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "SSDs accelerate AI data access",
-      "source": "EDN",
-      "snippet": "Optimized for direct GPU access, Kioxia’s GP2 series of SSDs delivers over 18 million random-read IOPS at a 512-byte block size. The post SSDs accelerate AI data access appeared first on EDN .",
-      "published": "2026-12-02T19:38:42+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/ssds-accelerate-ai-data-access/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Linear-motor stage delivers precise XY motion",
-      "source": "EDN",
-      "snippet": "The V-783 planar XY stage from Physik Instrumente combines geometric stability, high positioning accuracy, and fast, repeatable motion. The post Linear-motor stage delivers precise XY motion appeared first on EDN .",
-      "published": "2026-12-02T19:37:40+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/linear-motor-stage-delivers-precise-xy-motion/",
       "category": "EDN 电子设计新闻"
     }
   ]
