@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "Bringing optics to the chip: Near- and co-packaged optics in the AI data center",
+      "source": "EDN",
+      "snippet": "While NPO brings the electrical run down to centimeters, CPO can reduce it to millimeters with lower-power electrical I/O within the package. The post Bringing optics to the chip: Near- and co-packaged optics in the AI data center appeared first on EDN .",
+      "published": "2026-12-08T16:22:10+00:00",
+      "authors": "Mo Steinman",
+      "link": "https://www.edn.com/bringing-optics-to-the-chip-near-and-co-packaged-optics-in-the-ai-data-center/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Mending a misbehaving TENS unit",
+      "source": "EDN",
+      "snippet": "Some electrical stimulators break down after lengthy periods of use, while others are already broken at the outset. The post Mending a misbehaving TENS unit appeared first on EDN .",
+      "published": "2026-12-08T13:00:00+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/mending-a-misbehaving-tens-unit/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1)",
       "source": "EDN",
       "snippet": "The differences between this cable modem and its successor are slight but still telling: power consumption, cost, and security failings. The post Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1) appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-02T19:40:55+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/ssds-serve-data-center-boot-drive-needs/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "MEMS switch logs 18 billion switching cycles",
-      "source": "EDN",
-      "snippet": "Cenfire’s CF2140 silicon-based, CMOS-compatible MEMS switch has completed more than 18 billion switching cycles without a single failure. The post MEMS switch logs 18 billion switching cycles appeared first on EDN .",
-      "published": "2026-12-02T19:40:05+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/mems-switch-logs-18-billion-switching-cycles/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Radar MMIC enables centralized vehicle sensing",
-      "source": "EDN",
-      "snippet": "Infineon’s CTRX8144FS 76-GHz to 81-GHz automotive radar MMIC targets L2+ to L4 automated and autonomous driving. The post Radar MMIC enables centralized vehicle sensing appeared first on EDN .",
-      "published": "2026-12-02T19:39:29+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/radar-mmic-enables-centralized-vehicle-sensing/",
       "category": "EDN 电子设计新闻"
     }
   ]

@@ -1,11 +1,146 @@
 [
   {
-    "title": "Diodes from Thomson-Houston",
+    "title": "Bringing optics to the chip: Near- and co-packaged optics in the AI data center",
+    "source": "EDN",
+    "snippet": "While NPO brings the electrical run down to centimeters, CPO can reduce it to millimeters with lower-power electrical I/O within the package. The post Bringing optics to the chip: Near- and co-packaged optics in the AI data center appeared first on EDN .",
+    "published": "2026-12-08T16:22:10+00:00",
+    "authors": "Mo Steinman",
+    "link": "https://www.edn.com/bringing-optics-to-the-chip-near-and-co-packaged-optics-in-the-ai-data-center/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "AI-Induced Anxiety Over Job Losses",
     "source": "Electronics Weekly",
-    "snippet": "65 years ago this ad appeared in Electronics Weekly’s issue of May 3rd 1961: The post Diodes from Thomson-Houston appeared first on Electronics Weekly .",
-    "published": "2026-12-08T01:01:07+00:00",
+    "snippet": "Most adults in major Western economies are worried about the impact of AI and automation on the job market, according to survey data from Statista Consumer Insights. Anxiety is particularly […] The post AI-Induced Anxiety Over Job Losses appeared first on Electronics Weekly .",
+    "published": "2026-12-08T14:30:58+00:00",
     "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/diodes-from-thomson-houston-2026-12/",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/ai-induced-anxiety-over-job-losses-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
+    "source": "EE Times",
+    "snippet": "South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry Use the Answers? appeared first on EE Times .",
+    "published": "2026-12-08T14:00:00+00:00",
+    "authors": "Pat Brans",
+    "link": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data center op",
+    "published": "2026-12-08T13:00:01+00:00",
+    "authors": "Anna Desmarais",
+    "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+    "category": "计算 / 通信系统"
+  },
+  {
+    "title": "Mending a misbehaving TENS unit",
+    "source": "EDN",
+    "snippet": "Some electrical stimulators break down after lengthy periods of use, while others are already broken at the outset. The post Mending a misbehaving TENS unit appeared first on EDN .",
+    "published": "2026-12-08T13:00:00+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/mending-a-misbehaving-tens-unit/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Secret AI Discoveries Prompt Cryptographers to Sound the Alarm",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "Major AI labs have lately been announcing some substantial advances in mathematics. Three weeks ago, for instance, a mathematician working for Anthropic announced a potentially Millennium-prize worthy proof of the Riemann hypothesis —concerning the study of prime numbers. More recently, AI researche",
+    "published": "2026-12-08T12:00:01+00:00",
+    "authors": "Dina Genkina",
+    "link": "https://spectrum.ieee.org/rsa-cryptography-ai-nsa",
+    "category": "计算 / 通信系统"
+  },
+  {
+    "title": "Elektra Awards 2026 – Tonight’s the night!",
+    "source": "Electronics Weekly",
+    "snippet": "Tonight is the night for the Elektra Awards 2026 and hopefully we will see you this evening at the event itself, at the Hilton Bankside in Central London. The post Elektra Awards 2026 – Tonight’s the night! appeared first on Electronics Weekly .",
+    "published": "2026-12-08T11:59:33+00:00",
+    "authors": "EW Staff",
+    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/elektra-awards/elektra-awards-2024-tonights-the-night-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Europa AIPU aims for AI inference within server and edge power budgets",
+    "source": "Electronics Weekly",
+    "snippet": "Astute Group is distributing Axelera AI’s Europa AI Processing Unit (AIPU), the AI acceleration hardware and software for embedded, industrial and server-based applications. According to the Dutch edge AI chip […] The post Europa AIPU aims for AI inference within server and edge power budgets appear",
+    "published": "2026-12-08T11:11:53+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/products/micros/europa-aipu-aims-for-ai-inference-within-server-and-edge-power-budgets-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
+    "source": "Electronics Weekly",
+    "snippet": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
+    "published": "2026-12-08T09:59:02+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "The Demographics of Data Center Accelerators",
+    "source": "EE Times",
+    "snippet": "How hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand. The post The Demographics of Data Center Accelerators appeared first on EE Times .",
+    "published": "2026-12-08T09:00:00+00:00",
+    "authors": "Ron Honig",
+    "link": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "OQC, Riverlane and Phasecraft win ProQure contract to develop quantum computing",
+    "source": "Electronics Weekly",
+    "snippet": "OQC (Oxford Quantum Circuits) has won a UK government contract under the ProQure initiative to work with Riverlane and Phasecraft on a testbed for fault-tolerant quantum computing. The UK National […] The post OQC, Riverlane and Phasecraft win ProQure contract to develop quantum computing appeared f",
+    "published": "2026-12-08T08:03:42+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/oqc-riverlane-and-phasecraft-win-proqure-contract-to-develop-quantum-computing-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Phasecraft secures six partnerships with ProQure contract winners",
+    "source": "Electronics Weekly",
+    "snippet": "Phasecraft, the quantum algorithms company, today announced it has been contracted as quantum algorithms partner for six of the hardware companies selected for Phase One of ProQure, the UK government’s […] The post Phasecraft secures six partnerships with ProQure contract winners appeared first on E",
+    "published": "2026-12-08T06:13:45+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/phasecraft-wins-proqure-algorithm-v-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Compound semis driving Physical AI",
+    "source": "Electronics Weekly",
+    "snippet": "Physical AI is driving demand for power compound semiconductors, says Yole, Physical AI needs sensors, processors, memory and power at the edge, where machines meet the physical world. From humanoid […] The post Compound semis driving Physical AI appeared first on Electronics Weekly .",
+    "published": "2026-12-08T06:12:22+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/compound-driving-physical-ai-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "October semi sales up 150% YoY",
+    "source": "Electronics Weekly",
+    "snippet": "October semiconductor sales of $182.7 billion were 5.9% up on September’s $172.6 billion and up 149.9% on the October 2025 total of $73.1 billion, says the SIA. SIA today endorsed […] The post October semi sales up 150% YoY appeared first on Electronics Weekly .",
+    "published": "2026-12-08T06:11:18+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/october-semi-sales-up-150-yoy-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "2026 UK semiconductor funding up 6x YoY",
+    "source": "Electronics Weekly",
+    "snippet": "UK semiconductor funding rose 6.1x to $1.8 billion in 2026, from $298 million in 2025 and up 11.6x from $156 million in 2024, across 25 rounds, up 14% from 22.m, […] The post 2026 UK semiconductor funding up 6x YoY appeared first on Electronics Weekly .",
+    "published": "2026-12-08T06:11:13+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/uk-semiconductor-funding-up-6x-yoy-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Q3 NAND revenue up 25% QoQ to $86bn",
+    "source": "Electronics Weekly",
+    "snippet": "Q3 NAND revenue for the top five producers grew 25.2% QoQ to top $86.25 billion, according to TrendForce. Evolving AI inference architectures and the widespread adoption of agentic AI applications […] The post Q3 NAND revenue up 25% QoQ to $86bn appeared first on Electronics Weekly .",
+    "published": "2026-12-08T06:08:07+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12/",
     "category": "电子周刊"
   },
   {
@@ -36,15 +171,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Airbus, Toshiba agree MoU on electric propulsion for hydrogen-powered aircraft",
-    "source": "Electronics Weekly",
-    "snippet": "Airbus and Toshiba are expanding their work on superconducting electric propulsion technologies for future hydrogen-powered aircraft. The two companies signed a Memorandum of Understanding (MoU) to increase their collobaroation. And […] The post Airbus, Toshiba agree MoU on electric propulsion for h",
-    "published": "2026-12-07T17:11:18+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/business/airbus-toshiba-agree-mou-on-electric-propulsion-for-hydrogen-powered-aircraft-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
     "source": "EE Times",
     "snippet": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project ",
@@ -61,15 +187,6 @@
     "authors": "Eleazar Falco",
     "link": "https://www.eetimes.com/opto-triac-operation-and-design-guide/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Government gives advance POs for UK chip companies",
-    "source": "Electronics Weekly",
-    "snippet": "The government has given contracts worth £146.8 million to Fractile, OLIX, and Lumai under an Advanced Market Commitment which acts as an early customer to support the development of the […] The post Government gives advance POs for UK chip companies appeared first on Electronics Weekly .",
-    "published": "2026-12-07T14:03:44+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/government-gives-advance-pos-for-uk-chip-companies-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Brazil Bets on Building Its Own AI Capabilities",
@@ -99,15 +216,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Testiculating",
-    "source": "Electronics Weekly",
-    "snippet": "The great PR man Bob Jones has taught me a new word: Testiculating. In Bob’s own words, the definition of Testiculating is: “Throwing your arms around while talking bollox.” There’s […] The post Testiculating appeared first on Electronics Weekly .",
-    "published": "2026-12-07T13:12:33+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/genius/testiculating-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1)",
     "source": "EDN",
     "snippet": "The differences between this cable modem and its successor are slight but still telling: power consumption, cost, and security failings. The post Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1) appeared first on EDN .",
@@ -135,33 +243,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Congatec’s conga-PC300 Pico-ITX SBC targets industrial edge AI",
-    "source": "Electronics Weekly",
-    "snippet": "Congatec’s conga-PC300 Pico-ITX single board computer, for industrial edge AI applications, features the Intel “Wildcat Lake” Core Series 3 processor. Featuring Xe3 graphics and a neural processing unit (NPU), to […] The post Congatec’s conga-PC300 Pico-ITX SBC targets industrial edge AI appeared fi",
-    "published": "2026-12-07T11:04:54+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/congatecs-conga-pc300-pico-itx-sbc-targets-industrial-edge-ai-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Earth Observation satellite market to reach $6.9 billion by 2034",
-    "source": "Electronics Weekly",
-    "snippet": "Research suggests the value of the Earth Observation (EO) small satellite market will reach $6.9 billion by 2034. This is up from $1.85 billion in 2025. The findings – from […] The post Earth Observation satellite market to reach $6.9 billion by 2034 appeared first on Electronics Weekly .",
-    "published": "2026-12-07T10:08:14+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/business/earth-observation-satellite-market-to-reach-6-9-billion-by-2034-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "What caught your eye? ASML interests, Terafab prototype, BEECORE robotics",
-    "source": "Electronics Weekly",
-    "snippet": "There's a possible clash of national interests around ASML, contingency plans for Intel to make chips for Tesla in Intel foundries, and whether an AI model can guide a free-flying robot to help astronauts on the ISS... The post What caught your eye? ASML interests, Terafab prototype, BEECORE robotic",
-    "published": "2026-12-07T10:06:32+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/what-caught-your-eye-asml-interests-terafab-prototype-beecore-robotics-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
     "source": "EE Times",
     "snippet": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Why SK Hynix Shelved Plan to Build NAND Fab in New York appeared first on EE Times .",
@@ -169,33 +250,6 @@
     "authors": "Majeed Ahmad",
     "link": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "IonQ gets £12.9m contract to build 256-qubit quantum computer",
-    "source": "Electronics Weekly",
-    "snippet": "IonQ, the full-stack quantum platform and foundry, has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing. ProQure is the UK government’s flagship programme to identify, […] The post IonQ gets £12.9m contract to build 256-qubit quantum computer appeared first on Ele",
-    "published": "2026-12-07T06:16:50+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/iona-gets-12-9m-contract-to-build-256qubit-quantum-computer-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Trump breaks ground on TSMC fab in Phoenix",
-    "source": "Electronics Weekly",
-    "snippet": "US President Donald Trump used a gold shovel to break ground on Fab 5 of TSMC’s Phoenix campus at the weekend. “We’re celebrating more than a groundbreaking for a new factory. […] The post Trump breaks ground on TSMC fab in Phoenix appeared first on Electronics Weekly .",
-    "published": "2026-12-07T06:15:43+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/tsmc-to-invest-another-100bn-in-us-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Aegiq wins £14m quantum contract",
-    "source": "Electronics Weekly",
-    "snippet": "Sheffield-based Aegiq has secured a £14m contract through the UK government’s ProQure programme to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The programme […] The post Aegiq wins £14m quantum contract appeared first on Electronics Weekl",
-    "published": "2026-12-07T06:15:18+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/aegik-wins-14m-quantum-contract-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "The Ups and Downs of Robot Sounds",
@@ -225,15 +279,6 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
-    "title": "U.S. Manufacturing Activity Sustains Expansion in November",
-    "source": "EE Times",
-    "snippet": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
-    "published": "2026-12-04T14:26:55+00:00",
-    "authors": "News Desk",
-    "link": "https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
     "source": "IEEE Spectrum",
     "snippet": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particu",
@@ -259,15 +304,6 @@
     "authors": "Majeed Ahmad",
     "link": "https://www.edn.com/formal-verification-was-already-practical-now-ai-must-earn-our-trust/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
-    "source": "EE Times",
-    "snippet": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy. The post Advanced Packaging and AI Chips Drive Materials Innovation appeared first on EE Times .",
-    "published": "2026-12-04T08:52:11+00:00",
-    "authors": "Merck KGaA, Darmstadt, Germany",
-    "link": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
@@ -312,24 +348,6 @@
     "published": "2026-12-02T19:40:55+00:00",
     "authors": "Susan Nordyk",
     "link": "https://www.edn.com/ssds-serve-data-center-boot-drive-needs/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "MEMS switch logs 18 billion switching cycles",
-    "source": "EDN",
-    "snippet": "Cenfire’s CF2140 silicon-based, CMOS-compatible MEMS switch has completed more than 18 billion switching cycles without a single failure. The post MEMS switch logs 18 billion switching cycles appeared first on EDN .",
-    "published": "2026-12-02T19:40:05+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/mems-switch-logs-18-billion-switching-cycles/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Radar MMIC enables centralized vehicle sensing",
-    "source": "EDN",
-    "snippet": "Infineon’s CTRX8144FS 76-GHz to 81-GHz automotive radar MMIC targets L2+ to L4 automated and autonomous driving. The post Radar MMIC enables centralized vehicle sensing appeared first on EDN .",
-    "published": "2026-12-02T19:39:29+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/radar-mmic-enables-centralized-vehicle-sensing/",
     "category": "EDN 电子设计新闻"
   },
   {
@@ -879,24 +897,6 @@
     "published": "2026-09-17T21:02:26+00:00",
     "authors": "Rahul Rao",
     "link": "https://spectrum.ieee.org/superconducting-transistors",
-    "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Rethinking Robot Safety in the Age of AI",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "This article is brought to you by VicOne . Robot safety has traditionally asked: Can a machine remain safe when something goes wrong? Physical AI raises a harder question: Can a machine remain safe when an attacker changes what it sees, decides, or does even when nothing appears to have failed? As A",
-    "published": "2026-09-16T16:51:02+00:00",
-    "authors": "VicOne",
-    "link": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
-    "category": "计算 / 通信系统"
-  },
-  {
-    "title": "The AI Inference Revolution Is Here",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "Since about 2020, AI has largely focused on training bigger and better models. Large language models (LLMs) ballooned from millions of parameters to trillions. This proved effective: The largest version of OpenAI’s GPT-3, released in 2020, correctly answered just 43.9 percent of questions on a popul",
-    "published": "2026-09-15T13:00:05+00:00",
-    "authors": "Matthew S. Smith",
-    "link": "https://spectrum.ieee.org/inference-hardware-revolution",
     "category": "计算 / 通信系统"
   },
   {
