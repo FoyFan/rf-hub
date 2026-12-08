@@ -1,5 +1,50 @@
 [
   {
+    "title": "Diodes from Thomson-Houston",
+    "source": "Electronics Weekly",
+    "snippet": "65 years ago this ad appeared in Electronics Weekly’s issue of May 3rd 1961: The post Diodes from Thomson-Houston appeared first on Electronics Weekly .",
+    "published": "2026-12-08T01:01:07+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/diodes-from-thomson-houston-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+    "source": "EE Times",
+    "snippet": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared first on EE Times .",
+    "published": "2026-12-07T20:30:22+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+    "source": "IEEE Spectrum",
+    "snippet": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems ? That’s a question the 2026 GenAI for Good Challenge seeks to answer. The competition, created by IEEE and the International Telecommunicat",
+    "published": "2026-12-07T19:00:01+00:00",
+    "authors": "Julianne Pepitone",
+    "link": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
+    "source": "EE Times",
+    "snippet": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times .",
+    "published": "2026-12-07T19:00:00+00:00",
+    "authors": "Sally Ward-Foxton",
+    "link": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Airbus, Toshiba agree MoU on electric propulsion for hydrogen-powered aircraft",
+    "source": "Electronics Weekly",
+    "snippet": "Airbus and Toshiba are expanding their work on superconducting electric propulsion technologies for future hydrogen-powered aircraft. The two companies signed a Memorandum of Understanding (MoU) to increase their collobaroation. And […] The post Airbus, Toshiba agree MoU on electric propulsion for h",
+    "published": "2026-12-07T17:11:18+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/airbus-toshiba-agree-mou-on-electric-propulsion-for-hydrogen-powered-aircraft-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
     "source": "EE Times",
     "snippet": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project ",
@@ -153,24 +198,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "Nscale postpones IPO to Q1 2027",
-    "source": "Electronics Weekly",
-    "snippet": "The planned IPO of Nscale, the London neo-cloud with Nick Clegg on the board, has been pushed back to March 2027, reports Bloomberg. Nscale had hoped for a valuation of […] The post Nscale postpones IPO to Q1 2027 appeared first on Electronics Weekly .",
-    "published": "2026-12-07T06:14:33+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/nscale-postpones-ipo-to-q1-2027-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Hynix abandons $45bn New York fab plan",
-    "source": "Electronics Weekly",
-    "snippet": "Hynix has dropped plans to build a $45bn NAND fab in New York because the US government refused to allow it to ship production equipment to its fab in China. […] The post Hynix abandons $45bn New York fab plan appeared first on Electronics Weekly .",
-    "published": "2026-12-07T06:13:48+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/hynix-abandons-45bn-new-york-fab-plan-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "The Ups and Downs of Robot Sounds",
     "source": "IEEE Spectrum",
     "snippet": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like ",
@@ -196,15 +223,6 @@
     "authors": "Katherine Bourzac",
     "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
-    "source": "EE Times",
-    "snippet": "As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional navigation systems face growing challenges in interpreting their surroundings and responding intelligently. Machine learning offers powerful new capabilities for environmental understanding, ",
-    "published": "2026-12-04T15:00:00+00:00",
-    "authors": "David Olsen, Senior Manager, Product Marketing, SiMa.ai",
-    "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "U.S. Manufacturing Activity Sustains Expansion in November",
@@ -249,15 +267,6 @@
     "published": "2026-12-04T08:52:11+00:00",
     "authors": "Merck KGaA, Darmstadt, Germany",
     "link": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful",
-    "source": "EE Times",
-    "snippet": "Experts from TNO and SES offer perspectives on satellite quantum key distribution. Security, cost, and customer demand remain open questions. The post Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful appeared first on EE Times .",
-    "published": "2026-12-04T08:39:28+00:00",
-    "authors": "Pat Brans",
-    "link": "https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
     "category": "EE Times 行业新闻"
   },
   {
@@ -618,15 +627,6 @@
     "published": "2026-11-10T19:00:02+00:00",
     "authors": "Amanda Davis",
     "link": "https://spectrum.ieee.org/speech-processing-pioneer-in-memoriam",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Catch Electronics Shock and Drop Failures Before Hardware Is Built",
-    "source": "IEEE Spectrum",
-    "snippet": "Learn how guided virtual shock and drop analysis helps engineering teams identify reliability risks before physical testing, reduce qualification iterations, optimize packaging designs, and accelerate electronics product development. What you will learn about: Why shock failures found during physica",
-    "published": "2026-11-10T11:00:02+00:00",
-    "authors": "Keysight",
-    "link": "https://content.knowledgehub.wiley.com/shifting-reliability-left-guided-virtual-validation-for-electronics-shock-and-drop-testing/",
     "category": "IEEE 综合新闻"
   },
   {
