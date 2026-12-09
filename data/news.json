@@ -1,5 +1,14 @@
 [
   {
+    "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
+    "source": "EE Times",
+    "snippet": "The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times .",
+    "published": "2026-12-08T19:00:00+00:00",
+    "authors": "Sally Ward-Foxton",
+    "link": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Bringing optics to the chip: Near- and co-packaged optics in the AI data center",
     "source": "EDN",
     "snippet": "While NPO brings the electrical run down to centimeters, CPO can reduce it to millimeters with lower-power electrical I/O within the package. The post Bringing optics to the chip: Near- and co-packaged optics in the AI data center appeared first on EDN .",
@@ -7,15 +16,6 @@
     "authors": "Mo Steinman",
     "link": "https://www.edn.com/bringing-optics-to-the-chip-near-and-co-packaged-optics-in-the-ai-data-center/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "AI-Induced Anxiety Over Job Losses",
-    "source": "Electronics Weekly",
-    "snippet": "Most adults in major Western economies are worried about the impact of AI and automation on the job market, according to survey data from Statista Consumer Insights. Anxiety is particularly […] The post AI-Induced Anxiety Over Job Losses appeared first on Electronics Weekly .",
-    "published": "2026-12-08T14:30:58+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/ai-induced-anxiety-over-job-losses-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
@@ -27,9 +27,9 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+    "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
     "source": "IEEE Spectrum 计算",
-    "snippet": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data center op",
+    "snippet": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data-center op",
     "published": "2026-12-08T13:00:01+00:00",
     "authors": "Anna Desmarais",
     "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
@@ -47,38 +47,11 @@
   {
     "title": "Secret AI Discoveries Prompt Cryptographers to Sound the Alarm",
     "source": "IEEE Spectrum 计算",
-    "snippet": "Major AI labs have lately been announcing some substantial advances in mathematics. Three weeks ago, for instance, a mathematician working for Anthropic announced a potentially Millennium-prize worthy proof of the Riemann hypothesis —concerning the study of prime numbers. More recently, AI researche",
+    "snippet": "Major AI labs have lately been announcing some substantial advances in mathematics. Three weeks ago, for instance, a mathematician working for Anthropic announced a potentially Millennium-prize -worthy proof of the Riemann hypothesis —concerning the study of prime numbers. More recently, AI research",
     "published": "2026-12-08T12:00:01+00:00",
     "authors": "Dina Genkina",
     "link": "https://spectrum.ieee.org/rsa-cryptography-ai-nsa",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Elektra Awards 2026 – Tonight’s the night!",
-    "source": "Electronics Weekly",
-    "snippet": "Tonight is the night for the Elektra Awards 2026 and hopefully we will see you this evening at the event itself, at the Hilton Bankside in Central London. The post Elektra Awards 2026 – Tonight’s the night! appeared first on Electronics Weekly .",
-    "published": "2026-12-08T11:59:33+00:00",
-    "authors": "EW Staff",
-    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/elektra-awards/elektra-awards-2024-tonights-the-night-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Europa AIPU aims for AI inference within server and edge power budgets",
-    "source": "Electronics Weekly",
-    "snippet": "Astute Group is distributing Axelera AI’s Europa AI Processing Unit (AIPU), the AI acceleration hardware and software for embedded, industrial and server-based applications. According to the Dutch edge AI chip […] The post Europa AIPU aims for AI inference within server and edge power budgets appear",
-    "published": "2026-12-08T11:11:53+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/micros/europa-aipu-aims-for-ai-inference-within-server-and-edge-power-budgets-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-    "source": "Electronics Weekly",
-    "snippet": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-    "published": "2026-12-08T09:59:02+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "The Demographics of Data Center Accelerators",
@@ -88,60 +61,6 @@
     "authors": "Ron Honig",
     "link": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "OQC, Riverlane and Phasecraft win ProQure contract to develop quantum computing",
-    "source": "Electronics Weekly",
-    "snippet": "OQC (Oxford Quantum Circuits) has won a UK government contract under the ProQure initiative to work with Riverlane and Phasecraft on a testbed for fault-tolerant quantum computing. The UK National […] The post OQC, Riverlane and Phasecraft win ProQure contract to develop quantum computing appeared f",
-    "published": "2026-12-08T08:03:42+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/oqc-riverlane-and-phasecraft-win-proqure-contract-to-develop-quantum-computing-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Phasecraft secures six partnerships with ProQure contract winners",
-    "source": "Electronics Weekly",
-    "snippet": "Phasecraft, the quantum algorithms company, today announced it has been contracted as quantum algorithms partner for six of the hardware companies selected for Phase One of ProQure, the UK government’s […] The post Phasecraft secures six partnerships with ProQure contract winners appeared first on E",
-    "published": "2026-12-08T06:13:45+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/phasecraft-wins-proqure-algorithm-v-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Compound semis driving Physical AI",
-    "source": "Electronics Weekly",
-    "snippet": "Physical AI is driving demand for power compound semiconductors, says Yole, Physical AI needs sensors, processors, memory and power at the edge, where machines meet the physical world. From humanoid […] The post Compound semis driving Physical AI appeared first on Electronics Weekly .",
-    "published": "2026-12-08T06:12:22+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/compound-driving-physical-ai-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "October semi sales up 150% YoY",
-    "source": "Electronics Weekly",
-    "snippet": "October semiconductor sales of $182.7 billion were 5.9% up on September’s $172.6 billion and up 149.9% on the October 2025 total of $73.1 billion, says the SIA. SIA today endorsed […] The post October semi sales up 150% YoY appeared first on Electronics Weekly .",
-    "published": "2026-12-08T06:11:18+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/october-semi-sales-up-150-yoy-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "2026 UK semiconductor funding up 6x YoY",
-    "source": "Electronics Weekly",
-    "snippet": "UK semiconductor funding rose 6.1x to $1.8 billion in 2026, from $298 million in 2025 and up 11.6x from $156 million in 2024, across 25 rounds, up 14% from 22.m, […] The post 2026 UK semiconductor funding up 6x YoY appeared first on Electronics Weekly .",
-    "published": "2026-12-08T06:11:13+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/uk-semiconductor-funding-up-6x-yoy-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Q3 NAND revenue up 25% QoQ to $86bn",
-    "source": "Electronics Weekly",
-    "snippet": "Q3 NAND revenue for the top five producers grew 25.2% QoQ to top $86.25 billion, according to TrendForce. Evolving AI inference architectures and the widespread adoption of agentic AI applications […] The post Q3 NAND revenue up 25% QoQ to $86bn appeared first on Electronics Weekly .",
-    "published": "2026-12-08T06:08:07+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
@@ -191,7 +110,7 @@
   {
     "title": "Brazil Bets on Building Its Own AI Capabilities",
     "source": "IEEE Spectrum 计算",
-    "snippet": "Brazil has announced it would invest 2.3 billion reals (about US $410 million) into two projects to expand its computing capacity with the goal of training and running its own AI systems. Brazil is the leader in Latin America when it comes to AI computing capacity. And while these investments furthe",
+    "snippet": "Brazil has announced it would invest 2.3 billion reais (about US $410 million) into two projects to expand its computing capacity with the goal of training and running its own AI systems. Brazil is the leader in Latin America when it comes to AI computing capacity. And while these investments furthe",
     "published": "2026-12-07T14:00:01+00:00",
     "authors": "Lucila Pinto",
     "link": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
@@ -227,7 +146,7 @@
   {
     "title": "Malaysia Builds More Chips and Data Centers, Climbing Value Chain",
     "source": "IEEE Spectrum 计算",
-    "snippet": "Malaysia has laid the groundwork for its thriving semiconductor industry to power a data center boom . “Semiconductor manufacturing is not simply building a factory—it’s replicating an industrial system. People need to trust what you produce, and Malaysia used the past decades to accumulate that,” s",
+    "snippet": "Malaysia has laid the groundwork for its thriving semiconductor industry to power a data-center boom . “Semiconductor manufacturing is not simply building a factory—it’s replicating an industrial system. People need to trust what you produce, and Malaysia used the past decades to accumulate that,” s",
     "published": "2026-12-07T12:00:01+00:00",
     "authors": "Rina Diane Caballar",
     "link": "https://spectrum.ieee.org/malaysia-chips-data-centers",
@@ -259,15 +178,6 @@
     "authors": "Naomi Fitter",
     "link": "https://spectrum.ieee.org/robot-sounds",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Teaching Robots to Read the Room",
-    "source": "EE Times",
-    "snippet": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times .",
-    "published": "2026-12-04T23:00:00+00:00",
-    "authors": "Rebecca Pool",
-    "link": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "The Future of Transistor Wires Is the Topological Conductor",
