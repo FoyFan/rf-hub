@@ -382,6 +382,15 @@
   ],
   "news": [
     {
+      "title": "Three-phase AC fault detector with invisible power supply",
+      "source": "EDN",
+      "snippet": "The Design Ideas Collaborative Kitchen cooks up another cooperative (and mighty tasty, I might add!) circuit. The post Three-phase AC fault detector with invisible power supply appeared first on EDN .",
+      "published": "2026-12-09T13:00:41+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/three-phase-ac-fault-detector-with-invisible-power-supply/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Bringing optics to the chip: Near- and co-packaged optics in the AI data center",
       "source": "EDN",
       "snippet": "While NPO brings the electrical run down to centimeters, CPO can reduce it to millimeters with lower-power electrical I/O within the package. The post Bringing optics to the chip: Near- and co-packaged optics in the AI data center appeared first on EDN .",
@@ -460,15 +469,6 @@
       "published": "2026-12-03T04:45:30+00:00",
       "authors": "Elia Shenberger",
       "link": "https://www.edn.com/edge-ai-for-autonomous-drones-getting-workload-partitioning-right/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "SSDs serve data center boot drive needs",
-      "source": "EDN",
-      "snippet": "Two DRAM-less SSDs from Penguin Solutions, the QP6900 and QS4500, are designed for boot drive applications in networking platforms. The post SSDs serve data center boot drive needs appeared first on EDN .",
-      "published": "2026-12-02T19:40:55+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/ssds-serve-data-center-boot-drive-needs/",
       "category": "EDN 电子设计新闻"
     }
   ]

@@ -1,5 +1,149 @@
 [
   {
+    "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
+    "source": "EE Times",
+    "snippet": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .",
+    "published": "2026-12-09T14:59:26+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Elektra Reception in picture form – Gallery",
+    "source": "Electronics Weekly",
+    "snippet": "We hope everyone had a great evening at the Elektra Awards this year, and it’s now time to see if you can spot yourself or a colleague! Take a look […] The post Elektra Reception in picture form – Gallery appeared first on Electronics Weekly .",
+    "published": "2026-12-09T14:39:45+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/elektra-reception-in-picture-form-gallery-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Anthropic & Garbage",
+    "source": "Electronics Weekly",
+    "snippet": "A study by Anthropic identifies the 10 U.S. occupations most exposed to robotic replacement, with garbage workers particularly at risk. Many drivers, machinery operators and garbage workers are among the most […] The post Anthropic & Garbage appeared first on Electronics Weekly .",
+    "published": "2026-12-09T14:23:16+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/anthropic-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Elektra Winners in picture form – Gallery",
+    "source": "Electronics Weekly",
+    "snippet": "We had a great evening at the Bankside Hilton last night for the 2026 Elektra Awards, with the excellent host Jess Robinson. Below you can see a gallery of all […] The post Elektra Winners in picture form – Gallery appeared first on Electronics Weekly .",
+    "published": "2026-12-09T14:23:05+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/elektra-winners-in-picture-form-gallery-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "New Data Center Demos an Energy-Saving Mode",
+    "source": "IEEE Spectrum",
+    "snippet": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when",
+    "published": "2026-12-09T14:00:01+00:00",
+    "authors": "Emily Waltz",
+    "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Your AI Inference Architecture Is Probably Built for the Wrong Workload",
+    "source": "EE Times",
+    "snippet": "Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference. The post Your AI Inference Architecture Is Probably Built for the Wrong Workload appeared first on EE Times .",
+    "published": "2026-12-09T13:43:03+00:00",
+    "authors": "Sree Ganesan",
+    "link": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Three-phase AC fault detector with invisible power supply",
+    "source": "EDN",
+    "snippet": "The Design Ideas Collaborative Kitchen cooks up another cooperative (and mighty tasty, I might add!) circuit. The post Three-phase AC fault detector with invisible power supply appeared first on EDN .",
+    "published": "2026-12-09T13:00:41+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/three-phase-ac-fault-detector-with-invisible-power-supply/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Semi cycle has peaked, says Penn",
+    "source": "Electronics Weekly",
+    "snippet": "Future Horizons sees August’s annualised semi market growth of 156.3% as the peak of the cycle, “Whilst the absolute value of this growth was clearly impressive, the quality was far […] The post Semi cycle has peaked, says Penn appeared first on Electronics Weekly .",
+    "published": "2026-12-09T12:05:31+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/semi-cycle-has-peaked-says-penn-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Airbus opens Belfast in-house aerospace training centre",
+    "source": "Electronics Weekly",
+    "snippet": "Airbus has officially opened an in-house training centre in Belfast, designed to work alongside its A220 production teams. It will give trainees hands-on, production-ready experience before transitioning onto the shop […] The post Airbus opens Belfast in-house aerospace training centre appeared firs",
+    "published": "2026-12-09T10:36:37+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/design/stem/airbus-opens-belfast-in-house-aerospace-training-centre-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Nscale pulls out of Anyscale deal",
+    "source": "Electronics Weekly",
+    "snippet": "Nscale, the London neocloud, has pulled out of a $1.65 billion, all-share deal to buy Anyscale – a software platform built around the open-source Ray framework used by engineering teams […] The post Nscale pulls out of Anyscale deal appeared first on Electronics Weekly .",
+    "published": "2026-12-09T10:18:09+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/nscale-pulls-out-of-anyscale-deal-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
+    "source": "EE Times",
+    "snippet": "Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more func",
+    "published": "2026-12-09T08:55:56+00:00",
+    "authors": "Stephen Las Marias",
+    "link": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
+    "source": "EE Times",
+    "snippet": "BMO Financial Group reports quantum utility in machine learning, requiring up to 100× fewer samples than classical methods. The post BMO Demonstrates Quantum Utility in Machine Learning Feature Selection appeared first on EE Times .",
+    "published": "2026-12-09T08:40:04+00:00",
+    "authors": "Pablo Valerio",
+    "link": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Samsung buys datacentre cooling company for $14.5bn",
+    "source": "Electronics Weekly",
+    "snippet": "Samsung has bought Wisconsin HVAC specialist Modexus Solutions for about $14.5 billion – more than twice its market cap before the deal was reported The deal ​gives Samsung a presence […] The post Samsung buys datacentre cooling company for $14.5bn appeared first on Electronics Weekly .",
+    "published": "2026-12-09T06:15:44+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/samsung-buys-datacentre-cooling-company-for-14-5bn-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Ceres raises $65m for photonics IC development",
+    "source": "Electronics Weekly",
+    "snippet": "Ceres – a Berkeley-based photonics startup formerly known as Opticore – emerged from stealth yesterday announcing a $65 million Series A to build silicon photonic AI chips. Investors were Maverick […] The post Ceres raises $65m for photonics IC development appeared first on Electronics Weekly .",
+    "published": "2026-12-09T06:13:59+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/ceres-raises-65m-for-photonics-ic-development-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Qobly completes €140m Series A",
+    "source": "Electronics Weekly",
+    "snippet": "Quobly, a French company developing silicon-based quantum computers, has announced a €25 million extension of its Series A, bringing the total round to €140 million. The new financing brings in […] The post Qobly completes €140m Series A appeared first on Electronics Weekly .",
+    "published": "2026-12-09T06:12:02+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/qobly-completes-e140m-series-a-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Liquid cooling market for datacentres growing at 30%+ CAGR",
+    "source": "Electronics Weekly",
+    "snippet": "The Datacentre Liquid Cooling market is expected to approach $30 billion in manufacturer revenue by 2030, a more than 30% CAGR from 2025 to 2030, says Dell’Oro. Revenue is set […] The post Liquid cooling market for datacentres growing at 30%+ CAGR appeared first on Electronics Weekly .",
+    "published": "2026-12-09T06:09:10+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/liquid-cooling-market-for-datacentres-growing-at-30-cagr-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
     "source": "EE Times",
     "snippet": "The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times .",
@@ -99,15 +243,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Opto-TRIAC Operation and Design Guide",
-    "source": "EE Times",
-    "snippet": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads fed from domestic or industrial AC-mains voltages, like valves, pumps, heaters, ",
-    "published": "2026-12-07T15:00:00+00:00",
-    "authors": "Eleazar Falco",
-    "link": "https://www.eetimes.com/opto-triac-operation-and-design-guide/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Brazil Bets on Building Its Own AI Capabilities",
     "source": "IEEE Spectrum 计算",
     "snippet": "Brazil has announced it would invest 2.3 billion reais (about US $410 million) into two projects to expand its computing capacity with the goal of training and running its own AI systems. Brazil is the leader in Latin America when it comes to AI computing capacity. And while these investments furthe",
@@ -115,24 +250,6 @@
     "authors": "Lucila Pinto",
     "link": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
-    "source": "EE Times",
-    "snippet": "Explore five semiconductor predictions for 2027, as Arteris CEO Charles Janac examines AI economics, chiplets, data movement, security and human ingenuity. The post 2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity appeared first on EE Times .",
-    "published": "2026-12-07T14:00:00+00:00",
-    "authors": "K. Charles Janac, President and CEO, Arteris",
-    "link": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "More Power, Less Current: Why Automakers Are Exploring 48V Architectures",
-    "source": "EE Times",
-    "snippet": "Automakers are testing 48V systems to cut current, wiring weight, and losses while keeping 12V for smaller loads. The post More Power, Less Current: Why Automakers Are Exploring 48V Architectures appeared first on EE Times .",
-    "published": "2026-12-07T13:32:48+00:00",
-    "authors": "Yashasvini Razdan",
-    "link": "https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1)",
@@ -160,15 +277,6 @@
     "authors": "T.K. Hareendran",
     "link": "https://www.edn.com/automotive-radar-transceiver-from-adas-anchor-to-zonal-intelligence/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
-    "source": "EE Times",
-    "snippet": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Why SK Hynix Shelved Plan to Build NAND Fab in New York appeared first on EE Times .",
-    "published": "2026-12-07T08:52:07+00:00",
-    "authors": "Majeed Ahmad",
-    "link": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "The Ups and Downs of Robot Sounds",
@@ -249,15 +357,6 @@
     "published": "2026-12-03T04:45:30+00:00",
     "authors": "Elia Shenberger",
     "link": "https://www.edn.com/edge-ai-for-autonomous-drones-getting-workload-partitioning-right/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "SSDs serve data center boot drive needs",
-    "source": "EDN",
-    "snippet": "Two DRAM-less SSDs from Penguin Solutions, the QP6900 and QS4500, are designed for boot drive applications in networking platforms. The post SSDs serve data center boot drive needs appeared first on EDN .",
-    "published": "2026-12-02T19:40:55+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/ssds-serve-data-center-boot-drive-needs/",
     "category": "EDN 电子设计新闻"
   },
   {
@@ -546,15 +645,6 @@
     "published": "2026-11-11T11:00:02+00:00",
     "authors": "Innomotics",
     "link": "https://spectrum.ieee.org/innomotics-electric-motors-drive-systems",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Speech Processing Pioneer Bishnu Saroop Atal Dies at 93",
-    "source": "IEEE Spectrum",
-    "snippet": "Bishnu Saroop Atal Acoustics and signal processing pioneer Life Fellow, 93; died 19 August Atal was an acoustics and signal processing researcher at Bell Labs in Murray Hill, N.J., and later at AT&T ’s Shannon Laboratory, in Florham Park, N.J. His pioneering work on voice-coding techniques became th",
-    "published": "2026-11-10T19:00:02+00:00",
-    "authors": "Amanda Davis",
-    "link": "https://spectrum.ieee.org/speech-processing-pioneer-in-memoriam",
     "category": "IEEE 综合新闻"
   },
   {
