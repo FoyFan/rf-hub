@@ -1,5 +1,104 @@
 [
   {
+    "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
+    "source": "EE Times",
+    "snippet": "Bel Fuse is adding India capacity and a Noida sales hub to diversify from China and attract data center, rail, industrial customers. The post Bel Fuse Expands India Manufacturing as It Diversifies from China appeared first on EE Times .",
+    "published": "2026-12-10T23:00:00+00:00",
+    "authors": "Yashasvini Razdan",
+    "link": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "3C Datalec Merger Drives Americas Expansion from Canada",
+    "source": "EE Times",
+    "snippet": "3D Datalec sees skilled labor as the biggest constraint on data center growth, so it plans to train its own engineers in Calgary to serve international customers. The post 3C Datalec Merger Drives Americas Expansion from Canada appeared first on EE Times .",
+    "published": "2026-12-10T15:18:13+00:00",
+    "authors": "Gary Hilson",
+    "link": "https://www.eetimes.com/3c-datalec-merger-drives-americas-expansion-from-canada/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Connector Selection for Safety and Security Systems",
+    "source": "EE Times",
+    "snippet": "Safety and security equipment depends on connections that maintain power, communications, and fault reporting despite moisture, vibration, temperature changes, and physical interference. Engineers must also accommodate compact installation spaces, exposed cable routes, moving doors, and maintenance ",
+    "published": "2026-12-10T15:00:00+00:00",
+    "authors": "Alan MJ Sundo",
+    "link": "https://www.eetimes.com/connector-selection-for-safety-and-security-systems/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Vision Components introducing VC MIPI Blueline camera modules at CES",
+    "source": "Electronics Weekly",
+    "snippet": "Vision Components will be showcasing its VC MIPI Blueline series of camera modules at CES 2027. The modules feature Linux drivers, new VC MIPI Cameras with global shutter sensors from […] The post Vision Components introducing VC MIPI Blueline camera modules at CES appeared first on Electronics Week",
+    "published": "2026-12-10T14:50:52+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/products/sensors-products/vision-components-introducing-vc-mipi-blueline-camera-modules-at-ces-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Fable: The Tech Tycoon’s French Restaurant",
+    "source": "Electronics Weekly",
+    "snippet": "That was once an entrepreneur who built one of the great global electronic businesses who had a penchant for a particular Paris restaurant. At a cost of $5 million in […] The post Fable: The Tech Tycoon’s French Restaurant appeared first on Electronics Weekly .",
+    "published": "2026-12-10T14:22:20+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-tech-titan-who-had-a-french-restaurant-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "The whole-house generator: A good investment for the power-outage hater",
+    "source": "EDN",
+    "snippet": "Utility-fed electricity down? Thanks to a hefty hunk of equipment, you need not worry, as long as natural gas is still flowing, alternatively. The post The whole-house generator: A good investment for the power-outage hater appeared first on EDN .",
+    "published": "2026-12-10T13:00:23+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Why fine-pitch assembly is becoming a materials and process challenge",
+    "source": "Electronics Weekly",
+    "snippet": "Smaller electronics packages mean functionality must fit into less space. Underfill could be the solution, writes Tony Sui. As electronic packages become smaller, underfill is less about reinforcing solder joints […] The post Why fine-pitch assembly is becoming a materials and process challenge appe",
+    "published": "2026-12-10T12:00:36+00:00",
+    "authors": "EW Staff",
+    "link": "https://www.electronicsweekly.com/news/business/why-fine-pitch-assembly-is-becoming-a-materials-and-process-challenge-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "DigiKey launches its annual DigiWish Holiday Giveaway",
+    "source": "Electronics Weekly",
+    "snippet": "DigiKey has begun its annual DigiWish Giveaway programme. Offering engineers the chance to win DigiKey products, it runs from the 7th to 18th of December 2026. To enter, you must […] The post DigiKey launches its annual DigiWish Holiday Giveaway appeared first on Electronics Weekly .",
+    "published": "2026-12-10T10:41:51+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/distribution/digikey-launches-its-annual-digiwish-holiday-giveaway-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Google to Install Quantum Computer at MIT in 2028",
+    "source": "EE Times",
+    "snippet": "Google will install its first university-based quantum computing system in MIT’s new Quantum Systems Laboratory by 2028. The post Google to Install Quantum Computer at MIT in 2028 appeared first on EE Times .",
+    "published": "2026-12-10T09:29:43+00:00",
+    "authors": "Alan Patterson",
+    "link": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Resistors: 10 interview questions for engineers seeking analog jobs",
+    "source": "EDN",
+    "snippet": "What does a resistor actually do? This simple, basic passive component has many roles in analog (and digital) circuitry. The post Resistors: 10 interview questions for engineers seeking analog jobs appeared first on EDN .",
+    "published": "2026-12-10T08:22:16+00:00",
+    "authors": "C aliou cisse",
+    "link": "https://www.edn.com/resistors-10-interview-questions-for-engineers-seeking-analog-jobs/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "TSMC November revenues up 64% year on year",
+    "source": "Electronics Weekly",
+    "snippet": "TSMC’s November revenues were up 64% y-o-y at $17bn. For Q3, TSMC had revenue of $46.72bn and for Q4 it expects revenue of $52.3-$54.3bn. The gross margin for Q3 was […] The post TSMC November revenues up 64% year on year appeared first on Electronics Weekly .",
+    "published": "2026-12-10T07:00:01+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/tsmc-november-revenues-up-64-yoy-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Nscale stops construction at its Monarch datacentre site",
     "source": "Electronics Weekly",
     "snippet": "Nscale, the London neocloud, has announced a temporary pause in construction at its Monarch Compute Centre in West Virginia as it tries to raise money after its planned IPO was […] The post Nscale stops construction at its Monarch datacentre site appeared first on Electronics Weekly .",
@@ -11,7 +110,7 @@
   {
     "title": "Rapidus and Nvidia to accelerate IC production",
     "source": "Electronics Weekly",
-    "snippet": "Yesterday, Rapidus announced an initiative with Nvidia to use AI and Digital Twin technology to speed up the production of ICs, reports the Nikkei. Nvidia, which began discussions with Rapidus […] The post Rapidus and Nvidia to accelerate IC production appeared first on Electronics Weekly .",
+    "snippet": "Yesterday, Rapidus announced an initiative with Nvidia to use AI and digital twin technology to speed up the production of ICs, reports the Nikkei. Nvidia, which began discussions with Rapidus […] The post Rapidus and Nvidia to accelerate IC production appeared first on Electronics Weekly .",
     "published": "2026-12-10T06:15:51+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/rapidus-and-nvidia-to-accelerate-ic-production-2026-12/",
@@ -20,7 +119,7 @@
   {
     "title": "Sharp rise in UK defence tech funding activity",
     "source": "Electronics Weekly",
-    "snippet": "A report from Tracxn shows a 4.5x increase in the UK’s Defense Tech funding with $2.1 billion raised in 2026 YTD, compared with $462 million in 2025. The UK has […] The post Sharp rise in UK defence tech funding activity appeared first on Electronics Weekly .",
+    "snippet": "A report from Tracxn shows a 4.5-fold increase in the UK’s defence tech funding, with $2.1bn raised in 2026 YTD, compared with $462m in 2025. The UK has 298 defence […] The post Sharp rise in UK defence tech funding activity appeared first on Electronics Weekly .",
     "published": "2026-12-10T06:14:39+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/sharp-rise-in-uk-defence-funding-activity-2026-12/",
@@ -38,19 +137,10 @@
   {
     "title": "SIA asks US Congress to extend AMIC",
     "source": "Electronics Weekly",
-    "snippet": "The SIA Board of Directors has sent a letter to leaders of the US Congress urging swift action to extend the Advanced Manufacturing Investment Credit (AMIC). The AMIC has helped […] The post SIA asks US Congress to extend AMIC appeared first on Electronics Weekly .",
+    "snippet": "The SIA Board of Directors has sent a letter to leaders of the US Congress urging swift action to extend the Advanced Manufacturing Investment Credit (AMIC). The AMIC has helped spark […] The post SIA asks US Congress to extend AMIC appeared first on Electronics Weekly .",
     "published": "2026-12-10T06:04:34+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/sia-asks-congress-to-extend-amic-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Funding The BBC",
-    "source": "Electronics Weekly",
-    "snippet": "At a time when the BBC has become especially unpopular because of its generally perceived bias, the government has run into a massive storm on how to fund it. According […] The post Funding The BBC appeared first on Electronics Weekly .",
-    "published": "2026-12-10T01:01:10+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/funding-the-bbc-2026-12/",
     "category": "电子周刊"
   },
   {
@@ -126,15 +216,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Elektra After-Party in picture form – Gallery",
-    "source": "Electronics Weekly",
-    "snippet": "As we always say, even though the night has ended, the party’s not quite over! Check out our shots of the 2026 Elektra Awards after-party below, and see if you […] The post Elektra After-Party in picture form – Gallery appeared first on Electronics Weekly .",
-    "published": "2026-12-09T16:20:46+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/elektra-after-party-in-picture-form-gallery-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
     "source": "EE Times",
     "snippet": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .",
@@ -142,33 +223,6 @@
     "authors": "EE Times",
     "link": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Elektra Reception in picture form – Gallery",
-    "source": "Electronics Weekly",
-    "snippet": "We hope everyone had a great evening at the Elektra Awards this year, and it’s now time to see if you can spot yourself or a colleague! Take a look […] The post Elektra Reception in picture form – Gallery appeared first on Electronics Weekly .",
-    "published": "2026-12-09T14:39:45+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/elektra-reception-in-picture-form-gallery-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Anthropic & Garbage",
-    "source": "Electronics Weekly",
-    "snippet": "A study by Anthropic identifies the 10 U.S. occupations most exposed to robotic replacement, with garbage workers particularly at risk. Many drivers, machinery operators and garbage workers are among the most […] The post Anthropic & Garbage appeared first on Electronics Weekly .",
-    "published": "2026-12-09T14:23:16+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/anthropic-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Elektra Winners in picture form – Gallery",
-    "source": "Electronics Weekly",
-    "snippet": "We had a great evening at the Bankside Hilton last night for the 2026 Elektra Awards, with the excellent host Jess Robinson. Below you can see a gallery of all […] The post Elektra Winners in picture form – Gallery appeared first on Electronics Weekly .",
-    "published": "2026-12-09T14:23:05+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/elektra-winners-in-picture-form-gallery-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "New Data Center Demos an Energy-Saving Mode",
@@ -234,15 +288,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
-    "source": "EE Times",
-    "snippet": "South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry Use the Answers? appeared first on EE Times .",
-    "published": "2026-12-08T14:00:00+00:00",
-    "authors": "Pat Brans",
-    "link": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
     "source": "IEEE Spectrum 计算",
     "snippet": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data-center op",
@@ -250,15 +295,6 @@
     "authors": "Anna Desmarais",
     "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Mending a misbehaving TENS unit",
-    "source": "EDN",
-    "snippet": "Some electrical stimulators break down after lengthy periods of use, while others are already broken at the outset. The post Mending a misbehaving TENS unit appeared first on EDN .",
-    "published": "2026-12-08T13:00:00+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/mending-a-misbehaving-tens-unit/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "Secret AI Discoveries Prompt Cryptographers to Sound the Alarm",
@@ -270,24 +306,6 @@
     "category": "计算 / 通信系统"
   },
   {
-    "title": "The Demographics of Data Center Accelerators",
-    "source": "EE Times",
-    "snippet": "How hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand. The post The Demographics of Data Center Accelerators appeared first on EE Times .",
-    "published": "2026-12-08T09:00:00+00:00",
-    "authors": "Ron Honig",
-    "link": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
-    "source": "EE Times",
-    "snippet": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared first on EE Times .",
-    "published": "2026-12-07T20:30:22+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
     "source": "IEEE Spectrum",
     "snippet": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems ? That’s a question the 2026 GenAI for Good Challenge seeks to answer. The competition, created by IEEE and the International Telecommunicat",
@@ -297,15 +315,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
-    "source": "EE Times",
-    "snippet": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times .",
-    "published": "2026-12-07T19:00:00+00:00",
-    "authors": "Sally Ward-Foxton",
-    "link": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Brazil Bets on Building Its Own AI Capabilities",
     "source": "IEEE Spectrum 计算",
     "snippet": "Brazil has announced it would invest 2.3 billion reais (about US $410 million) into two projects to expand its computing capacity with the goal of training and running its own AI systems. Brazil is the leader in Latin America when it comes to AI computing capacity. And while these investments furthe",
@@ -313,15 +322,6 @@
     "authors": "Lucila Pinto",
     "link": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1)",
-    "source": "EDN",
-    "snippet": "The differences between this cable modem and its successor are slight but still telling: power consumption, cost, and security failings. The post Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1) appeared first on EDN .",
-    "published": "2026-12-07T13:00:21+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/inspecting-a-docsis-3-1-cable-modems-internals-part-2-and-version-1/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "Malaysia Builds More Chips and Data Centers, Climbing Value Chain",

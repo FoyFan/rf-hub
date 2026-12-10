@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "The whole-house generator: A good investment for the power-outage hater",
+      "source": "EDN",
+      "snippet": "Utility-fed electricity down? Thanks to a hefty hunk of equipment, you need not worry, as long as natural gas is still flowing, alternatively. The post The whole-house generator: A good investment for the power-outage hater appeared first on EDN .",
+      "published": "2026-12-10T13:00:23+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Resistors: 10 interview questions for engineers seeking analog jobs",
+      "source": "EDN",
+      "snippet": "What does a resistor actually do? This simple, basic passive component has many roles in analog (and digital) circuitry. The post Resistors: 10 interview questions for engineers seeking analog jobs appeared first on EDN .",
+      "published": "2026-12-10T08:22:16+00:00",
+      "authors": "C aliou cisse",
+      "link": "https://www.edn.com/resistors-10-interview-questions-for-engineers-seeking-analog-jobs/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "The vital issue of die-monitoring IP in IC design",
       "source": "EDN",
       "snippet": "Monitor IP measures and acts on three categories of physical quantities: device performance, die temperature, and supply voltage. The post The vital issue of die-monitoring IP in IC design appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-08T16:22:10+00:00",
       "authors": "Mo Steinman",
       "link": "https://www.edn.com/bringing-optics-to-the-chip-near-and-co-packaged-optics-in-the-ai-data-center/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Mending a misbehaving TENS unit",
-      "source": "EDN",
-      "snippet": "Some electrical stimulators break down after lengthy periods of use, while others are already broken at the outset. The post Mending a misbehaving TENS unit appeared first on EDN .",
-      "published": "2026-12-08T13:00:00+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/mending-a-misbehaving-tens-unit/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1)",
-      "source": "EDN",
-      "snippet": "The differences between this cable modem and its successor are slight but still telling: power consumption, cost, and security failings. The post Inspecting a DOCSIS 3.1 cable modem’s internals: Part 2 (and version 1) appeared first on EDN .",
-      "published": "2026-12-07T13:00:21+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/inspecting-a-docsis-3-1-cable-modems-internals-part-2-and-version-1/",
       "category": "EDN 电子设计新闻"
     }
   ]
