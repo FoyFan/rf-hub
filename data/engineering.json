@@ -382,6 +382,60 @@
   ],
   "news": [
     {
+      "title": "The vital issue of die-monitoring IP in IC design",
+      "source": "EDN",
+      "snippet": "Monitor IP measures and acts on three categories of physical quantities: device performance, die temperature, and supply voltage. The post The vital issue of die-monitoring IP in IC design appeared first on EDN .",
+      "published": "2026-12-09T18:04:08+00:00",
+      "authors": "Dragon Jeng-Huang Wu",
+      "link": "https://www.edn.com/the-vital-issue-of-die-monitoring-ip-in-ic-design/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Security chip brings PQC to smart devices",
+      "source": "EDN",
+      "snippet": "The Goodix GSE30 security chip combines classical cryptography capabilities with hardware-accelerated post-quantum cryptography (PQC). The post Security chip brings PQC to smart devices appeared first on EDN .",
+      "published": "2026-12-09T17:58:45+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/security-chip-brings-pqc-to-smart-devices/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "LED driver scales animated exterior lighting",
+      "source": "EDN",
+      "snippet": "With 24 low-side constant-current LED drivers, the Melexis MLX81134 enables high-pixel-count animated exterior automotive lighting. The post LED driver scales animated exterior lighting appeared first on EDN .",
+      "published": "2026-12-09T17:58:15+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/led-driver-scales-animated-exterior-lighting/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "DC/DC converter packs 1.1 kW into half-brick size",
+      "source": "EDN",
+      "snippet": "Advanced Energy’s ADH1100 half-brick DC/DC converter delivers 1.1 kW of continuous output power with peak efficiency exceeding 96.9%. The post DC/DC converter packs 1.1 kW into half-brick size appeared first on EDN .",
+      "published": "2026-12-09T17:57:49+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/dc-dc-converter-packs-1-1-kw-into-half-brick-size/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Software brings AI-assisted coding to oscilloscopes",
+      "source": "EDN",
+      "snippet": "PicoBridge is a free software tool from Pico Technology that connects PicoScope USB oscilloscopes to AI coding assistants. The post Software brings AI-assisted coding to oscilloscopes appeared first on EDN .",
+      "published": "2026-12-09T17:57:07+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/software-brings-ai-assisted-coding-to-oscilloscopes/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "OKW adds flexibility to electronic enclosure design",
+      "source": "EDN",
+      "snippet": "ART-CASE plastic enclosures from OKW feature four designs for mobile, desktop, wall-mount, and ceiling-mount electronics. The post OKW adds flexibility to electronic enclosure design appeared first on EDN .",
+      "published": "2026-12-09T17:56:07+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/okw-adds-flexibility-to-electronic-enclosure-design/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Three-phase AC fault detector with invisible power supply",
       "source": "EDN",
       "snippet": "The Design Ideas Collaborative Kitchen cooks up another cooperative (and mighty tasty, I might add!) circuit. The post Three-phase AC fault detector with invisible power supply appeared first on EDN .",
@@ -415,60 +469,6 @@
       "published": "2026-12-07T13:00:21+00:00",
       "authors": "Brian Dipert",
       "link": "https://www.edn.com/inspecting-a-docsis-3-1-cable-modems-internals-part-2-and-version-1/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Automotive radar transceiver: From ADAS anchor to zonal intelligence",
-      "source": "EDN",
-      "snippet": "Automotive radar has earned its place as the anchor of ADAS design by delivering what no other sensor design can. The post Automotive radar transceiver: From ADAS anchor to zonal intelligence appeared first on EDN .",
-      "published": "2026-12-07T11:28:52+00:00",
-      "authors": "T.K. Hareendran",
-      "link": "https://www.edn.com/automotive-radar-transceiver-from-adas-anchor-to-zonal-intelligence/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "An enhanced electrical AC tester",
-      "source": "EDN",
-      "snippet": "Conventional outlet testers are a \"dime a dozen\". This one ups its game by adding wireless status transmission. The post An enhanced electrical AC tester appeared first on EDN .",
-      "published": "2026-12-04T13:00:08+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/an-enhanced-electrical-ac-tester/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Formal verification was already practical. Now AI must earn our trust",
-      "source": "EDN",
-      "snippet": "AI-assisted theorem proving is a welcome addition to hardware verification. But formal verification was practical and scalable, long before AI arrived. The post Formal verification was already practical. Now AI must earn our trust appeared first on EDN .",
-      "published": "2026-12-04T10:32:56+00:00",
-      "authors": "Majeed Ahmad",
-      "link": "https://www.edn.com/formal-verification-was-already-practical-now-ai-must-earn-our-trust/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Circumventing storage supply constraints: Resurrection, refurbs, and scammer complaints",
-      "source": "EDN",
-      "snippet": "Desperate times call for desperate measures. So it goes in many situations, including mass storage for computers, NASs and other devices. The post Circumventing storage supply constraints: Resurrection, refurbs, and scammer complaints appeared first on EDN .",
-      "published": "2026-12-03T13:00:57+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/circumventing-storage-supply-constraints-resurrection-refurbs-and-scammer-complaints/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Project Solas: Connecting AI coding with chip design resources",
-      "source": "EDN",
-      "snippet": "This AI-native engineering platform brings ADI's hardware, software, and technical documentation directly into AI coding environments. The post Project Solas: Connecting AI coding with chip design resources appeared first on EDN .",
-      "published": "2026-12-03T10:23:19+00:00",
-      "authors": "Majeed Ahmad",
-      "link": "https://www.edn.com/project-solas-connecting-ai-coding-with-chip-design-resources/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Edge AI for autonomous drones: Getting workload partitioning right",
-      "source": "EDN",
-      "snippet": "As drones take on more demanding missions, interaction between sensing, AI inference, and real-time control places growing pressure on processing architectures. The post Edge AI for autonomous drones: Getting workload partitioning right appeared first on EDN .",
-      "published": "2026-12-03T04:45:30+00:00",
-      "authors": "Elia Shenberger",
-      "link": "https://www.edn.com/edge-ai-for-autonomous-drones-getting-workload-partitioning-right/",
       "category": "EDN 电子设计新闻"
     }
   ]
