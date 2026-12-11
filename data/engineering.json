@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "Multiple views of measurements",
+      "source": "EDN",
+      "snippet": "The four domains available in a modern digital oscilloscope, each with strengths and contributions, aid in the analysis of acquired signals. The post Multiple views of measurements appeared first on EDN .",
+      "published": "2026-12-11T13:00:14+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/multiple-views-of-measurements/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill",
+      "source": "EDN",
+      "snippet": "Here is why datasheet does not set price of an inference token and what questions design engineers should ask in this regard. The post Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill appeared first on EDN .",
+      "published": "2026-12-11T09:46:29+00:00",
+      "authors": "Majeed Ahmad",
+      "link": "https://www.edn.com/two-faces-of-ai-compute-revisited-rated-flops-useful-tokens-and-the-real-bill/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "The whole-house generator: A good investment for the power-outage hater",
       "source": "EDN",
       "snippet": "Utility-fed electricity down? Thanks to a hefty hunk of equipment, you need not worry, as long as natural gas is still flowing, alternatively. The post The whole-house generator: A good investment for the power-outage hater appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-09T17:56:07+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/okw-adds-flexibility-to-electronic-enclosure-design/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Three-phase AC fault detector with invisible power supply",
-      "source": "EDN",
-      "snippet": "The Design Ideas Collaborative Kitchen cooks up another cooperative (and mighty tasty, I might add!) circuit. The post Three-phase AC fault detector with invisible power supply appeared first on EDN .",
-      "published": "2026-12-09T13:00:41+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/three-phase-ac-fault-detector-with-invisible-power-supply/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Bringing optics to the chip: Near- and co-packaged optics in the AI data center",
-      "source": "EDN",
-      "snippet": "While NPO brings the electrical run down to centimeters, CPO can reduce it to millimeters with lower-power electrical I/O within the package. The post Bringing optics to the chip: Near- and co-packaged optics in the AI data center appeared first on EDN .",
-      "published": "2026-12-08T16:22:10+00:00",
-      "authors": "Mo Steinman",
-      "link": "https://www.edn.com/bringing-optics-to-the-chip-near-and-co-packaged-optics-in-the-ai-data-center/",
       "category": "EDN 电子设计新闻"
     }
   ]

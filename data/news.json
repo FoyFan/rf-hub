@@ -1,5 +1,140 @@
 [
   {
+    "title": "Dissension In Comms",
+    "source": "Electronics Weekly",
+    "snippet": "There was dissension in the ranks over the forthcoming mobile variant of the WiMAX 802.16e wireless access standard at the 1996 3GSM World Congress. “The mass market is for ‘e’ […] The post Dissension In Comms appeared first on Electronics Weekly .",
+    "published": "2026-12-11T14:20:12+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dissension-in-comms-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Humans Have Rights. Machines Do Not",
+    "source": "IEEE Spectrum",
+    "snippet": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments.",
+    "published": "2026-12-11T13:06:01+00:00",
+    "authors": "Allison Stanger",
+    "link": "https://spectrum.ieee.org/human-vs-machine-rights",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Multiple views of measurements",
+    "source": "EDN",
+    "snippet": "The four domains available in a modern digital oscilloscope, each with strengths and contributions, aid in the analysis of acquired signals. The post Multiple views of measurements appeared first on EDN .",
+    "published": "2026-12-11T13:00:14+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/multiple-views-of-measurements/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Raytheon completes radar manufacturing facility expansion for LTAMDS",
+    "source": "Electronics Weekly",
+    "snippet": "Raytheon has completed a 23,000 square-foot expansion of its radar manufacturing facility in Andover, Massachusetts. Supported by a $53 million capital investment, it will speed production of its Lower Tier […] The post Raytheon completes radar manufacturing facility expansion for LTAMDS appeared fi",
+    "published": "2026-12-11T11:20:12+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/raytheon-completes-radar-manufacturing-facility-expansion-for-ltamds-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "UK Space Agency calls for proposals to update hydrographic PNT capability",
+    "source": "Electronics Weekly",
+    "snippet": "The UK Space Agency (UKSA) is making a call for proposals to deliver what it describes as a critical PNT (Position, Navigation and Timing) capability for hydrographic studies. For example, […] The post UK Space Agency calls for proposals to update hydrographic PNT capability appeared first on Electr",
+    "published": "2026-12-11T10:06:52+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
+    "source": "Electronics Weekly",
+    "snippet": "The most popular articles on the site cover electric propulsion for hydrogen-powered aircraft, UK semiconductor funding increasing sixfold, and Nscale postponing its IPO to Q1 2027. The post Most Read – Elektra winners, TSMC fab, Airbus and Toshiba appeared first on Electronics Weekly .",
+    "published": "2026-12-11T10:06:37+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill",
+    "source": "EDN",
+    "snippet": "Here is why datasheet does not set price of an inference token and what questions design engineers should ask in this regard. The post Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill appeared first on EDN .",
+    "published": "2026-12-11T09:46:29+00:00",
+    "authors": "Majeed Ahmad",
+    "link": "https://www.edn.com/two-faces-of-ai-compute-revisited-rated-flops-useful-tokens-and-the-real-bill/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+    "source": "EE Times",
+    "snippet": "Why demand sensing is a resilience function, not just a sales function—and how to build supply networks that can withstand the next cycle. The post Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book? appeared first on EE Times .",
+    "published": "2026-12-11T08:41:41+00:00",
+    "authors": "M.K. Mak",
+    "link": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Shenzhen Meishilong Electronic Technology Co., Ltd. Wins 2026 Global Electronic Component Distributor Excellence Award Again",
+    "source": "EE Times",
+    "snippet": "Congratulations to Meishilong Electronics MSL FPGA INC for once again winning the 2026 Global Electronic Component Distributor Excellence Award! The post Shenzhen Meishilong Electronic Technology Co., Ltd. Wins 2026 Global Electronic Component Distributor Excellence Award Again appeared first on EE ",
+    "published": "2026-12-11T08:36:36+00:00",
+    "authors": "Shenzhen Meishilong Electronic Technology Co., Ltd.",
+    "link": "https://www.eetimes.com/shenzhen-meishilong-electronic-technology-co-ltd-wins-2026-global-electronic-component-distributor-excellence-award-again/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Congressmen dissatisfied with Jensen Huang’s appearance before US House Intelligence Committee",
+    "source": "Electronics Weekly",
+    "snippet": "Jensen Huang testified before the US House Intelligence Committee yesterday in a closed door session with no transcript or reports of the session. After the hearing Congressmen expressed their dissatisfaction […] The post Congressmen dissatisfied with Jensen Huang’s appearance before US House Intell",
+    "published": "2026-12-11T06:17:01+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/jensen-huangs-statement-to-us-house-intelligence-committee-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "£50m boost for Scaling Inference Lab",
+    "source": "Electronics Weekly",
+    "snippet": "The UK Semiconductor Centre (UKSC) and CommonAI have announced a new partnership aimed at attracting international partners to the UK’s Scaling Inference Lab (SIL). Backed by an initial £50 million […] The post £50m boost for Scaling Inference Lab appeared first on Electronics Weekly .",
+    "published": "2026-12-11T06:13:25+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/50m-boost-for-scaling-inference-lab-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "16,000 humanoid robots sold in Q3",
+    "source": "Electronics Weekly",
+    "snippet": "16,000 humanoid robots were shipped in Q3, says Counterpoint Research, lifting cumulative 2026 shipments past 38,000 units. Service deployments, in which robots face customers in parks, stores and public venues, […] The post 16,000 humanoid robots sold in Q3 appeared first on Electronics Weekly .",
+    "published": "2026-12-11T06:11:33+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/16000-humanoid-robots-sold-in-q3-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Thin film, compact termination resistor with > 20 dB return loss",
+    "source": "Electronics Weekly",
+    "snippet": "Vishay has introduced a new AEC-Q200 qualified thin film termination resistor that delivers exceptional high frequency performance in the ultra compact 02016 case size. Available in 50 Ω and 100 […] The post Thin film, compact termination resistor with > 20 dB return loss appeared first on Electroni",
+    "published": "2026-12-11T06:02:17+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/thin-film-compact-termination-resistor-with-20-db-return-loss-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Efinix launches Titanium Ti125 development kit",
+    "source": "Electronics Weekly",
+    "snippet": "Efinix, the FPGA specialist, has brought out the Titanium Ti125 Development Kit, a platform built around the Ti125 Titanium Edge FPGA, the first shipped device in the Titanium Edge family. […] The post Efinix launches Titanium Ti125 development kit appeared first on Electronics Weekly .",
+    "published": "2026-12-11T06:01:36+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/efinix-launches-titanium-ti125-development-kit-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Corrupt Officials Are Americans’ Biggest Fear",
+    "source": "Electronics Weekly",
+    "snippet": "The Survey of American Fears at Orange County’s Chapman University polled more than 1,200 U.S. adults on their levels of fear across 79 different options this year. For the 11th […] The post Corrupt Officials Are Americans’ Biggest Fear appeared first on Electronics Weekly .",
+    "published": "2026-12-11T01:01:40+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/corrupt-officials-are-americans-biggest-fear-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
     "source": "EE Times",
     "snippet": "Bel Fuse is adding India capacity and a Noida sales hub to diversify from China and attract data center, rail, industrial customers. The post Bel Fuse Expands India Manufacturing as It Diversifies from China appeared first on EE Times .",
@@ -27,24 +162,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Vision Components introducing VC MIPI Blueline camera modules at CES",
-    "source": "Electronics Weekly",
-    "snippet": "Vision Components will be showcasing its VC MIPI Blueline series of camera modules at CES 2027. The modules feature Linux drivers, new VC MIPI Cameras with global shutter sensors from […] The post Vision Components introducing VC MIPI Blueline camera modules at CES appeared first on Electronics Week",
-    "published": "2026-12-10T14:50:52+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/sensors-products/vision-components-introducing-vc-mipi-blueline-camera-modules-at-ces-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Fable: The Tech Tycoon’s French Restaurant",
-    "source": "Electronics Weekly",
-    "snippet": "That was once an entrepreneur who built one of the great global electronic businesses who had a penchant for a particular Paris restaurant. At a cost of $5 million in […] The post Fable: The Tech Tycoon’s French Restaurant appeared first on Electronics Weekly .",
-    "published": "2026-12-10T14:22:20+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-tech-titan-who-had-a-french-restaurant-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "The whole-house generator: A good investment for the power-outage hater",
     "source": "EDN",
     "snippet": "Utility-fed electricity down? Thanks to a hefty hunk of equipment, you need not worry, as long as natural gas is still flowing, alternatively. The post The whole-house generator: A good investment for the power-outage hater appeared first on EDN .",
@@ -52,24 +169,6 @@
     "authors": "Brian Dipert",
     "link": "https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Why fine-pitch assembly is becoming a materials and process challenge",
-    "source": "Electronics Weekly",
-    "snippet": "Smaller electronics packages mean functionality must fit into less space. Underfill could be the solution, writes Tony Sui. As electronic packages become smaller, underfill is less about reinforcing solder joints […] The post Why fine-pitch assembly is becoming a materials and process challenge appe",
-    "published": "2026-12-10T12:00:36+00:00",
-    "authors": "EW Staff",
-    "link": "https://www.electronicsweekly.com/news/business/why-fine-pitch-assembly-is-becoming-a-materials-and-process-challenge-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "DigiKey launches its annual DigiWish Holiday Giveaway",
-    "source": "Electronics Weekly",
-    "snippet": "DigiKey has begun its annual DigiWish Giveaway programme. Offering engineers the chance to win DigiKey products, it runs from the 7th to 18th of December 2026. To enter, you must […] The post DigiKey launches its annual DigiWish Holiday Giveaway appeared first on Electronics Weekly .",
-    "published": "2026-12-10T10:41:51+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/business/distribution/digikey-launches-its-annual-digiwish-holiday-giveaway-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Google to Install Quantum Computer at MIT in 2028",
@@ -88,60 +187,6 @@
     "authors": "C aliou cisse",
     "link": "https://www.edn.com/resistors-10-interview-questions-for-engineers-seeking-analog-jobs/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "TSMC November revenues up 64% year on year",
-    "source": "Electronics Weekly",
-    "snippet": "TSMC’s November revenues were up 64% y-o-y at $17bn. For Q3, TSMC had revenue of $46.72bn and for Q4 it expects revenue of $52.3-$54.3bn. The gross margin for Q3 was […] The post TSMC November revenues up 64% year on year appeared first on Electronics Weekly .",
-    "published": "2026-12-10T07:00:01+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/tsmc-november-revenues-up-64-yoy-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Nscale stops construction at its Monarch datacentre site",
-    "source": "Electronics Weekly",
-    "snippet": "Nscale, the London neocloud, has announced a temporary pause in construction at its Monarch Compute Centre in West Virginia as it tries to raise money after its planned IPO was […] The post Nscale stops construction at its Monarch datacentre site appeared first on Electronics Weekly .",
-    "published": "2026-12-10T06:17:46+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/nscale-stops-construction-at-its-monarch-datacentre-site-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Rapidus and Nvidia to accelerate IC production",
-    "source": "Electronics Weekly",
-    "snippet": "Yesterday, Rapidus announced an initiative with Nvidia to use AI and digital twin technology to speed up the production of ICs, reports the Nikkei. Nvidia, which began discussions with Rapidus […] The post Rapidus and Nvidia to accelerate IC production appeared first on Electronics Weekly .",
-    "published": "2026-12-10T06:15:51+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/rapidus-and-nvidia-to-accelerate-ic-production-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Sharp rise in UK defence tech funding activity",
-    "source": "Electronics Weekly",
-    "snippet": "A report from Tracxn shows a 4.5-fold increase in the UK’s defence tech funding, with $2.1bn raised in 2026 YTD, compared with $462m in 2025. The UK has 298 defence […] The post Sharp rise in UK defence tech funding activity appeared first on Electronics Weekly .",
-    "published": "2026-12-10T06:14:39+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/sharp-rise-in-uk-defence-funding-activity-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Robot future is polyfunctional",
-    "source": "Electronics Weekly",
-    "snippet": "While monofunctional robots will represent the largest share of the smart robot market in 2028, in 2029 polyfunctional robots will take the lead. Revenue for smart robotics software, hardware and […] The post Robot future is polyfunctional appeared first on Electronics Weekly .",
-    "published": "2026-12-10T06:10:54+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/robot-future-is-polyfunctional-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "SIA asks US Congress to extend AMIC",
-    "source": "Electronics Weekly",
-    "snippet": "The SIA Board of Directors has sent a letter to leaders of the US Congress urging swift action to extend the Advanced Manufacturing Investment Credit (AMIC). The AMIC has helped spark […] The post SIA asks US Congress to extend AMIC appeared first on Electronics Weekly .",
-    "published": "2026-12-10T06:04:34+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/sia-asks-congress-to-extend-amic-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
@@ -243,15 +288,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Three-phase AC fault detector with invisible power supply",
-    "source": "EDN",
-    "snippet": "The Design Ideas Collaborative Kitchen cooks up another cooperative (and mighty tasty, I might add!) circuit. The post Three-phase AC fault detector with invisible power supply appeared first on EDN .",
-    "published": "2026-12-09T13:00:41+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/three-phase-ac-fault-detector-with-invisible-power-supply/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
     "source": "EE Times",
     "snippet": "Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more func",
@@ -259,33 +295,6 @@
     "authors": "Stephen Las Marias",
     "link": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
-    "source": "EE Times",
-    "snippet": "BMO Financial Group reports quantum utility in machine learning, requiring up to 100× fewer samples than classical methods. The post BMO Demonstrates Quantum Utility in Machine Learning Feature Selection appeared first on EE Times .",
-    "published": "2026-12-09T08:40:04+00:00",
-    "authors": "Pablo Valerio",
-    "link": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
-    "source": "EE Times",
-    "snippet": "The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times .",
-    "published": "2026-12-08T19:00:00+00:00",
-    "authors": "Sally Ward-Foxton",
-    "link": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Bringing optics to the chip: Near- and co-packaged optics in the AI data center",
-    "source": "EDN",
-    "snippet": "While NPO brings the electrical run down to centimeters, CPO can reduce it to millimeters with lower-power electrical I/O within the package. The post Bringing optics to the chip: Near- and co-packaged optics in the AI data center appeared first on EDN .",
-    "published": "2026-12-08T16:22:10+00:00",
-    "authors": "Mo Steinman",
-    "link": "https://www.edn.com/bringing-optics-to-the-chip-near-and-co-packaged-optics-in-the-ai-data-center/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
@@ -627,15 +636,6 @@
     "published": "2026-11-13T19:00:03+00:00",
     "authors": "Kaitlyn Ridel",
     "link": "https://spectrum.ieee.org/microcredentials-trustworthy-ai",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Engineer Overhead Lines to Withstand Ice, Wind and FreezingRain",
-    "source": "IEEE Spectrum",
-    "snippet": "This White Paper explains how ice, wind and vegetation load overhead distribution lines at the same time. It shows engineers how to assess the complete line and compare resilience options. What you will learn about: How freezing rain, rime ice and wet snow add weight to conductors and change their s",
-    "published": "2026-11-13T11:00:02+00:00",
-    "authors": "Marmon Utility (Hendrix®)",
-    "link": "https://content.knowledgehub.wiley.com/engineering-overhead-electric-lines-for-ice-wind-and-freezing-rain/",
     "category": "IEEE 综合新闻"
   },
   {
