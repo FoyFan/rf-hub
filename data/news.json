@@ -1,5 +1,77 @@
 [
   {
+    "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
+    "source": "EE Times",
+    "snippet": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
+    "published": "2026-12-11T23:00:00+00:00",
+    "authors": "Gary Hilson",
+    "link": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
+    "source": "EE Times",
+    "snippet": "See how Macronix NVM tackles AI, automotive and healthcare storage with secure, high-performance flash, 3D NOR, and sNOVA manufacturing. The post Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare appeared first on EE Times .",
+    "published": "2026-12-11T21:11:05+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Why Materials Will Decide the Next Chip Era",
+    "source": "EE Times",
+    "snippet": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .",
+    "published": "2026-12-11T21:02:24+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
+    "source": "EE Times",
+    "snippet": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
+    "published": "2026-12-11T20:53:28+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+    "source": "IEEE Spectrum",
+    "snippet": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in un",
+    "published": "2026-12-11T19:00:01+00:00",
+    "authors": "Natalie Zundel",
+    "link": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "ecsn predicts growth for early 2027 but slow in second half",
+    "source": "Electronics Weekly",
+    "snippet": "The latest forecast released today by ecsn’s leadership group is for continued and quick growth for the UK and Ireland in the first half of 2027 but this will slow […] The post ecsn predicts growth for early 2027 but slow in second half appeared first on Electronics Weekly .",
+    "published": "2026-12-11T17:01:10+00:00",
+    "authors": "Caroline Hayes",
+    "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Antaris space AI company raises $3m investment for expansion",
+    "source": "Electronics Weekly",
+    "snippet": "Antaris, a space AI company, has raised $3 million in funding from Japanese investors including the Mirai Creation Fund IV managed by SPARX Asset Management. The Los Altos, California-based company […] The post Antaris space AI company raises $3m investment for expansion appeared first on Electronic",
+    "published": "2026-12-11T15:35:45+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Sabi and AMD Control AI with Your Thoughts",
+    "source": "EE Times",
+    "snippet": "Sabi's vision is a direct interface between the user's brain and an AI model. The post Sabi and AMD Control AI with Your Thoughts appeared first on EE Times .",
+    "published": "2026-12-11T15:07:30+00:00",
+    "authors": "Sally Ward-Foxton",
+    "link": "https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Dissension In Comms",
     "source": "Electronics Weekly",
     "snippet": "There was dissension in the ranks over the forthcoming mobile variant of the WiMAX 802.16e wireless access standard at the 1996 3GSM World Congress. “The mass market is for ‘e’ […] The post Dissension In Comms appeared first on Electronics Weekly .",
@@ -117,24 +189,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "Efinix launches Titanium Ti125 development kit",
-    "source": "Electronics Weekly",
-    "snippet": "Efinix, the FPGA specialist, has brought out the Titanium Ti125 Development Kit, a platform built around the Ti125 Titanium Edge FPGA, the first shipped device in the Titanium Edge family. […] The post Efinix launches Titanium Ti125 development kit appeared first on Electronics Weekly .",
-    "published": "2026-12-11T06:01:36+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/efinix-launches-titanium-ti125-development-kit-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Corrupt Officials Are Americans’ Biggest Fear",
-    "source": "Electronics Weekly",
-    "snippet": "The Survey of American Fears at Orange County’s Chapman University polled more than 1,200 U.S. adults on their levels of fear across 79 different options this year. For the 11th […] The post Corrupt Officials Are Americans’ Biggest Fear appeared first on Electronics Weekly .",
-    "published": "2026-12-11T01:01:40+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/corrupt-officials-are-americans-biggest-fear-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
     "source": "EE Times",
     "snippet": "Bel Fuse is adding India capacity and a Noida sales hub to diversify from China and attract data center, rail, industrial customers. The post Bel Fuse Expands India Manufacturing as It Diversifies from China appeared first on EE Times .",
@@ -171,15 +225,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Google to Install Quantum Computer at MIT in 2028",
-    "source": "EE Times",
-    "snippet": "Google will install its first university-based quantum computing system in MIT’s new Quantum Systems Laboratory by 2028. The post Google to Install Quantum Computer at MIT in 2028 appeared first on EE Times .",
-    "published": "2026-12-10T09:29:43+00:00",
-    "authors": "Alan Patterson",
-    "link": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Resistors: 10 interview questions for engineers seeking analog jobs",
     "source": "EDN",
     "snippet": "What does a resistor actually do? This simple, basic passive component has many roles in analog (and digital) circuitry. The post Resistors: 10 interview questions for engineers seeking analog jobs appeared first on EDN .",
@@ -187,15 +232,6 @@
     "authors": "C aliou cisse",
     "link": "https://www.edn.com/resistors-10-interview-questions-for-engineers-seeking-analog-jobs/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
-    "source": "EE Times",
-    "snippet": "SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it would not be the first time that industrial logic lost to other considerations. The post Tesla & SpaceX: It Made (Almost) Perfect Sense appeared first on EE Time",
-    "published": "2026-12-09T22:00:00+00:00",
-    "authors": "Moshe Zalcberg",
-    "link": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "How to Future-Proof Careers in the Age of AI",
@@ -261,15 +297,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
-    "source": "EE Times",
-    "snippet": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .",
-    "published": "2026-12-09T14:59:26+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "New Data Center Demos an Energy-Saving Mode",
     "source": "IEEE Spectrum",
     "snippet": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when",
@@ -277,24 +304,6 @@
     "authors": "Emily Waltz",
     "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Your AI Inference Architecture Is Probably Built for the Wrong Workload",
-    "source": "EE Times",
-    "snippet": "Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference. The post Your AI Inference Architecture Is Probably Built for the Wrong Workload appeared first on EE Times .",
-    "published": "2026-12-09T13:43:03+00:00",
-    "authors": "Sree Ganesan",
-    "link": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
-    "source": "EE Times",
-    "snippet": "Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon Inter Electronics, Transphorm and Ambiq Micro. At Ambiq, where he serves as CEO, the business has been built around a specific engineering problem: extending battery life while adding more func",
-    "published": "2026-12-09T08:55:56+00:00",
-    "authors": "Stephen Las Marias",
-    "link": "https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
@@ -628,15 +637,6 @@
     "authors": "Anna Desmarais",
     "link": "https://spectrum.ieee.org/europe-digital-id-security-cryptography",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "How Microcredentials Can Help Engineers Build Trustworthy AI",
-    "source": "IEEE Spectrum",
-    "snippet": "Engineering teams are moving at breakneck speed to integrate artificial intelligence, but they are running into a formidable new barrier: compliance issues. Translating high-level AI ethics , governance , and auditing into daily operational workflows has become one of the industry’s toughest challen",
-    "published": "2026-11-13T19:00:03+00:00",
-    "authors": "Kaitlyn Ridel",
-    "link": "https://spectrum.ieee.org/microcredentials-trustworthy-ai",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "NSF’s X-Labs Program Draws Support From Charities and Investors",
