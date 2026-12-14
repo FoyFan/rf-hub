@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "Dissecting a DisplayLink dock",
+      "source": "EDN",
+      "snippet": "The supported output combinations are modest at best, and the system interface is prior-gen. But it's still \"kosher\" for concept validation. The post Dissecting a DisplayLink dock appeared first on EDN .",
+      "published": "2026-12-14T13:00:11+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/dissecting-a-displaylink-dock/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Beyond silicon: How optical logic gates are speeding the future",
+      "source": "EDN",
+      "snippet": "An optical logic gate performs the same binary operations as its electronic counterpart—AND, OR, NOT—but with beams of light. The post Beyond silicon: How optical logic gates are speeding the future appeared first on EDN .",
+      "published": "2026-12-14T07:12:24+00:00",
+      "authors": "T.K. Hareendran",
+      "link": "https://www.edn.com/beyond-silicon-how-optical-logic-gates-are-speeding-the-future/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Multiple views of measurements",
       "source": "EDN",
       "snippet": "The four domains available in a modern digital oscilloscope, each with strengths and contributions, aid in the analysis of acquired signals. The post Multiple views of measurements appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-09T17:57:49+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/dc-dc-converter-packs-1-1-kw-into-half-brick-size/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Software brings AI-assisted coding to oscilloscopes",
-      "source": "EDN",
-      "snippet": "PicoBridge is a free software tool from Pico Technology that connects PicoScope USB oscilloscopes to AI coding assistants. The post Software brings AI-assisted coding to oscilloscopes appeared first on EDN .",
-      "published": "2026-12-09T17:57:07+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/software-brings-ai-assisted-coding-to-oscilloscopes/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "OKW adds flexibility to electronic enclosure design",
-      "source": "EDN",
-      "snippet": "ART-CASE plastic enclosures from OKW feature four designs for mobile, desktop, wall-mount, and ceiling-mount electronics. The post OKW adds flexibility to electronic enclosure design appeared first on EDN .",
-      "published": "2026-12-09T17:56:07+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/okw-adds-flexibility-to-electronic-enclosure-design/",
       "category": "EDN 电子设计新闻"
     }
   ]
