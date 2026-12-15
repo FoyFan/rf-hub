@@ -1,5 +1,176 @@
 [
   {
+    "title": "Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge",
+    "source": "Electronics Weekly",
+    "snippet": "A group of students, dubbed Drawn up Drones, from Kilmarnock Academy in East Ayrshire, are champions of the 2026 RTX Quadcopter Challenge. The theme for this year’s challenge was “Innovators […] The post Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge appeared first on E",
+    "published": "2026-12-15T15:13:41+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/design/stem/kilmarnock-academy-drone-scoops-first-prize-at-2026-rtx-quadcopter-challenge-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "What to consider before committing to an SoC architecture",
+    "source": "EDN",
+    "snippet": "Connecting IP blocks within an SoC introduces interactions that must be checked for address-mapping and coherence issues. The post What to consider before committing to an SoC architecture appeared first on EDN .",
+    "published": "2026-12-15T14:32:17+00:00",
+    "authors": "Andy Nightingale",
+    "link": "https://www.edn.com/what-to-consider-before-committing-to-an-soc-architecture/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
+    "source": "EE Times",
+    "snippet": "A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global reach and impact on China’s electronics sector. The post Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone” appeared first on EE Times .",
+    "published": "2026-12-15T14:28:33+00:00",
+    "authors": "Smith Song",
+    "link": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
+    "source": "EE Times",
+    "snippet": "Join this webinar as our expert explores how 3D IC design is evolving toward a more connected, system-level approach. The post Designing What’s Next: Breaking Down Silos for the Future of 3D IC appeared first on EE Times .",
+    "published": "2026-12-15T14:18:52+00:00",
+    "authors": "Siemens",
+    "link": "https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Poaching In Texas",
+    "source": "Electronics Weekly",
+    "snippet": "Ironically, Elon is said to be poaching the very engineers who are to provide his latest chip. According to the Chinese news service Kuaikeji, Tesla is offering $200,000 salaries plus […] The post Poaching In Texas appeared first on Electronics Weekly .",
+    "published": "2026-12-15T14:00:58+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/poaching-in-texas-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "How tactical radios allow maintaining command in the fog of war",
+    "source": "Electronics Weekly",
+    "snippet": "In an era of next-generation warfare, the most critical investments are moving away from heavy iron and towards tactical communications, especially radios, writes Chandana Patnaik. A nation’s safety remains the […] The post How tactical radios allow maintaining command in the fog of war appeared fir",
+    "published": "2026-12-15T14:00:34+00:00",
+    "authors": "EW Staff",
+    "link": "https://www.electronicsweekly.com/news/business/how-tactical-radios-allow-maintaining-command-in-the-fog-of-war-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "The 24-Month Vehicle: Rethinking Automotive Development",
+    "source": "EE Times",
+    "snippet": "Discover why automakers are rethinking vehicle development and how virtual-first engineering can accelerate innovation, integration, and time to market. The post The 24-Month Vehicle: Rethinking Automotive Development appeared first on EE Times .",
+    "published": "2026-12-15T14:00:00+00:00",
+    "authors": "Hanno Wolff, Executive Director - Head of Business Development Automotive, Synopsys",
+    "link": "https://www.eetimes.com/the-24-month-vehicle-rethinking-automotive-development/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "EU Chips Act 2.0 Targets Demand and Supply Chain Gaps",
+    "source": "EE Times",
+    "snippet": "As AI shakes up global chip demand, Brussels seeks to address six key industrial gaps while aligning new funding with the 2028 to 2034 EU budget. The post EU Chips Act 2.0 Targets Demand and Supply Chain Gaps appeared first on EE Times .",
+    "published": "2026-12-15T13:24:38+00:00",
+    "authors": "Pablo Valerio",
+    "link": "https://www.eetimes.com/eu-chips-act-2-0-targets-demand-and-supply-chain-gaps/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Enhancing your micro’s analog to digital performance",
+    "source": "EDN",
+    "snippet": "This ADC calibration method avoids the multiplication required and sample selection sensitivity exhibited by standard techniques. The post Enhancing your micro’s analog to digital performance appeared first on EDN .",
+    "published": "2026-12-15T13:00:37+00:00",
+    "authors": "Christopher Paul",
+    "link": "https://www.edn.com/enhancing-your-micros-analog-to-digital-performance/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C",
+    "source": "Electronics Weekly",
+    "snippet": "Bourns has released CRT-HV Series high voltage thin film chip resistors for applications requiring high-voltage handling and precise resistance stability in compact surface mount packages. The series provides maximum working […] The post Bourns resistors work up to 1,000 V with TCR options down to ±",
+    "published": "2026-12-15T11:15:13+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/products/passives/bourns-resistors-work-up-to-1000-v-with-tcr-options-down-to-%c2%b110-ppm-c-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "South Holland’s Quantum Ambition: Give the Science Room to Grow",
+    "source": "EE Times",
+    "snippet": "Talent, capital, and shared infrastructure underpin a regional effort to turn quantum research into an industry that matters to the Netherlands and Europe. The post South Holland’s Quantum Ambition: Give the Science Room to Grow appeared first on EE Times .",
+    "published": "2026-12-15T09:39:01+00:00",
+    "authors": "Pat Brans",
+    "link": "https://www.eetimes.com/south-hollands-quantum-ambition-give-the-science-room-to-grow/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+    "source": "IEEE Spectrum",
+    "snippet": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential",
+    "published": "2026-12-15T09:00:02+00:00",
+    "authors": "TARSBOT",
+    "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "UK tech raises $41bn – a snapshot",
+    "source": "Electronics Weekly",
+    "snippet": "UK tech companies raised $41 billion in 2026, up 114% from last year, even as the number of funding rounds fell 21% to 1,047. Late-stage funding more than doubled to […] The post UK tech raises $41bn – a snapshot appeared first on Electronics Weekly .",
+    "published": "2026-12-15T06:15:39+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/quick-guide-to-uk-tech-funding-in-2026-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Nscale merger talks end without a deal",
+    "source": "Electronics Weekly",
+    "snippet": "Nscale, the London neocloud which has Nick Clegg on the board, has been talking to other AI companies about possible deals now that it’s IPO has been put back until […] The post Nscale merger talks end without a deal appeared first on Electronics Weekly .",
+    "published": "2026-12-15T06:14:57+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/nscale-merger-talks-end-without-a-deal-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "2026 semi market to hit $1.9trn, says Omdia",
+    "source": "Electronics Weekly",
+    "snippet": "Semiconductor revenue is forecast to reach $1.9 trillion in 2026, says Omdia. The market reached another record high in 3Q26, rising nearly 19% QoQ to hit $521.2 billion. With the […] The post 2026 semi market to hit $1.9trn, says Omdia appeared first on Electronics Weekly .",
+    "published": "2026-12-15T06:12:49+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/2026-semi-market-to-hit-1-9trn-says-omdia-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Imec, Samsung and ASML advance curvilinear metal patterning for ångström-node technologies",
+    "source": "Electronics Weekly",
+    "snippet": "Imec, Samsung and ASML have made advances in curvilinear metal patterning for ångström-node technologies. An imec design-technology co-optimization (DTCO) study shows that curvilinear layouts in 18nm-pitch metal-0 layers enhance routing […] The post Imec, Samsung and ASML advance curvilinear metal p",
+    "published": "2026-12-15T06:12:24+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/imec-samsung-and-asml-advance-urvilinear-metal-patterning-for-angstrom-node-technologies-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Phone units to fall below 1bn next year",
+    "source": "Electronics Weekly",
+    "snippet": "Smartphone shipments are forecast to decline 8.4% YoYbto 982.5 million units in 2027, falling below 1 billion units for the first time since 2013, according to Omdia. The ASP of […] The post Phone units to fall below 1bn next year appeared first on Electronics Weekly .",
+    "published": "2026-12-15T06:07:50+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/phone-units-to-fall-below-1bn-next-year-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Silicon semiconductor device lab at Gem Mill",
+    "source": "Electronics Weekly",
+    "snippet": "A 3,000-SQ-FT. LABORATORY, devoted to proving the design and serviceability of silicon semiconductor devices, has been established by Ferranti Ltd., in their Gem Mill factory at Oldham, Lancashire. So, 65 […] The post Silicon semiconductor device lab at Gem Mill appeared first on Electronics Weekly ",
+    "published": "2026-12-15T01:01:45+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/ferranti-set-up-silicon-semiconductor-device-testing-lab-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
+    "source": "EE Times",
+    "snippet": "AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .",
+    "published": "2026-12-14T23:00:00+00:00",
+    "authors": "Yashasvini Razdan",
+    "link": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
     "source": "IEEE Spectrum",
     "snippet": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a website featuring 22 lesson plans has grown into a global eco",
@@ -9,24 +180,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "GamerCard Compute device evolves with Raspberry Pi Compute Module Zero",
-    "source": "Electronics Weekly",
-    "snippet": "Back in July we wrote about the GamerCard system and it’s now evolved into the GamerCard Compute, which is described as “Grab & Go Raspberry Pi Gaming”. Before, the system […] The post GamerCard Compute device evolves with Raspberry Pi Compute Module Zero appeared first on Electronics Weekly .",
-    "published": "2026-12-14T17:55:51+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/blogs/gadget-master/consumer-electronics/gamercard-compute-device-evolves-with-raspberry-pi-compute-module-zero-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Crescent Artemis is body-worn AI computing for the dismounted edge",
-    "source": "Electronics Weekly",
-    "snippet": "Ultralife has launched Crescent Artemis, an Intel-based body-worn edge computer to runs AI applications without a network connection. The idea is to bring AI processing to operators in the field, […] The post Crescent Artemis is body-worn AI computing for the dismounted edge appeared first on Electr",
-    "published": "2026-12-14T15:08:48+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/crescent-artemis-is-body-worn-ai-computing-for-the-dismounted-edge-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Vision and Connectivity for Autonomous Agricultural Machinery",
     "source": "EE Times",
     "snippet": "Autonomous farm machinery depends on cameras, but long cable runs, harsh field conditions and tight latency limits make reliable video transport difficult. This paper explains how Analog Devices’ GMSL technology meets those demands with a single-cable link for video, control and power. It covers ada",
@@ -34,15 +187,6 @@
     "authors": "Analog Devices",
     "link": "https://www.eetimes.com/vision-and-connectivity-for-autonomous-agricultural-machinery/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Supply Chain Disruptions",
-    "source": "Electronics Weekly",
-    "snippet": "Global supply chain pressures have risen majorly in 2026 and as of October still surpassed levels seen during the height of pandemic-related disruptions in 2022. According to the Global Supply […] The post Supply Chain Disruptions appeared first on Electronics Weekly .",
-    "published": "2026-12-14T14:22:32+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/supply-chain-disruptions-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices",
@@ -72,24 +216,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "TDK automotive SMD NTCs sense temperature up to +175 °C",
-    "source": "Electronics Weekly",
-    "snippet": "TDK has introduced a portfolio of surface-mount NTC (Negative Temperature Coefficient) thermistors for precise temperature measurement in automotive applications. For example, traction inverters, on-board chargers, ECUs and DC-DC converters. With […] The post TDK automotive SMD NTCs sense temperatur",
-    "published": "2026-12-14T11:28:17+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/sensors-products/tdk-automotive-smd-ntcs-sense-temperature-up-to-175-c-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Defence spending reshapes the commercial satcom market – Novaspace",
-    "source": "Electronics Weekly",
-    "snippet": "National defence demands are reshaping the commercial satcom market, finds Novaspace for its latest report on Military Satellite Communications. The French space consulting company, has released the latest edition of […] The post Defence spending reshapes the commercial satcom market – Novaspace app",
-    "published": "2026-12-14T10:14:32+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/business/defence-spending-reshapes-the-commercial-satcom-market-novaspace-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Beyond silicon: How optical logic gates are speeding the future",
     "source": "EDN",
     "snippet": "An optical logic gate performs the same binary operations as its electronic counterpart—AND, OR, NOT—but with beams of light. The post Beyond silicon: How optical logic gates are speeding the future appeared first on EDN .",
@@ -108,51 +234,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "ChipStart UK looking for recruits",
-    "source": "Electronics Weekly",
-    "snippet": "ChipStart UK, the UK’s silicon incubator, is now recruiting applicants for Cohort #5. ChipStart UK is a government-backed semiconductor incubator delivered by SiliconCatalyst.UK that helps early-stage UK chip startups commercialise […] The post ChipStart UK looking for recruits appeared first on Ele",
-    "published": "2026-12-14T06:13:16+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/chipstart-uk-looking-for-recruits-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Micron sampling auto LPDDR6",
-    "source": "Electronics Weekly",
-    "snippet": "Micron says it is the first company to sample automotive-grade LPDDR6 DRAM. Built on its 1γ (1-gamma) node, LPDDR6 is claimed to deliver the bandwidth, power efficiency and reliability required […] The post Micron sampling auto LPDDR6 appeared first on Electronics Weekly .",
-    "published": "2026-12-14T06:12:38+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/micron-sampling-auto-lpddr6-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "IEEE ECTC Chiplet Challenge for students",
-    "source": "Electronics Weekly",
-    "snippet": "The IEEE Electronic Components and Technology Conference (ECTC), a technical conference and product exhibition for the world’s semiconductor packaging industry, has announced a Student Innovation Challenge for ECTC 2027, the […] The post IEEE ECTC Chiplet Challenge for students appeared first on Ele",
-    "published": "2026-12-14T06:10:48+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/ieee-ectc-chiplet-challenge-for-students-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Q3 foundry revenue tops $60bn",
-    "source": "Electronics Weekly",
-    "snippet": "The combined revenue of the world’s top 10 foundries reached a new record of $60.94bn in Q3, says TrendForce, up 13.9% q-o-q. Wafer orders from HPC customers are expected to […] The post Q3 foundry revenue tops $60bn appeared first on Electronics Weekly .",
-    "published": "2026-12-14T06:10:39+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/q3-foundry-issues-tops-60bn-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Q3 datacentre capex up 95% y-o-y",
-    "source": "Electronics Weekly",
-    "snippet": "Q3 datacentre capex rose 95% y-o-y, says Dell’Oro. “AI infrastructure investment is increasingly extending beyond accelerators,” said Baron Fung, vice- president of research at Dell’Oro Group. “While spending remains concentrated […] The post Q3 datacentre capex up 95% y-o-y appeared first on Electr",
-    "published": "2026-12-14T06:09:06+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/q3-datacentre-capex-up-95-yoy-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
     "source": "IEEE Spectrum 计算",
     "snippet": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the c",
@@ -160,42 +241,6 @@
     "authors": "Lucas Laursen",
     "link": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
-    "source": "EE Times",
-    "snippet": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military business. The post Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders appeared first on EE Times .",
-    "published": "2026-12-11T23:00:00+00:00",
-    "authors": "Gary Hilson",
-    "link": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
-    "source": "EE Times",
-    "snippet": "See how Macronix NVM tackles AI, automotive and healthcare storage with secure, high-performance flash, 3D NOR, and sNOVA manufacturing. The post Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare appeared first on EE Times .",
-    "published": "2026-12-11T21:11:05+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Why Materials Will Decide the Next Chip Era",
-    "source": "EE Times",
-    "snippet": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .",
-    "published": "2026-12-11T21:02:24+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
-    "source": "EE Times",
-    "snippet": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
-    "published": "2026-12-11T20:53:28+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
@@ -207,16 +252,7 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "Sabi and AMD Control AI with Your Thoughts",
-    "source": "EE Times",
-    "snippet": "Sabi's vision is a direct interface between the user's brain and an AI model. The post Sabi and AMD Control AI with Your Thoughts appeared first on EE Times .",
-    "published": "2026-12-11T15:07:30+00:00",
-    "authors": "Sally Ward-Foxton",
-    "link": "https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Humans Have Rights. Machines Do Not",
+    "title": "Humans Have Rights. Machines Do Not.",
     "source": "IEEE Spectrum",
     "snippet": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments.",
     "published": "2026-12-11T13:06:01+00:00",
@@ -241,15 +277,6 @@
     "authors": "Majeed Ahmad",
     "link": "https://www.edn.com/two-faces-of-ai-compute-revisited-rated-flops-useful-tokens-and-the-real-bill/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
-    "source": "EE Times",
-    "snippet": "Why demand sensing is a resilience function, not just a sales function—and how to build supply networks that can withstand the next cycle. The post Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book? appeared first on EE Times .",
-    "published": "2026-12-11T08:41:41+00:00",
-    "authors": "M.K. Mak",
-    "link": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "The whole-house generator: A good investment for the power-outage hater",
@@ -294,24 +321,6 @@
     "published": "2026-12-09T17:58:45+00:00",
     "authors": "Susan Nordyk",
     "link": "https://www.edn.com/security-chip-brings-pqc-to-smart-devices/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "LED driver scales animated exterior lighting",
-    "source": "EDN",
-    "snippet": "With 24 low-side constant-current LED drivers, the Melexis MLX81134 enables high-pixel-count animated exterior automotive lighting. The post LED driver scales animated exterior lighting appeared first on EDN .",
-    "published": "2026-12-09T17:58:15+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/led-driver-scales-animated-exterior-lighting/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "DC/DC converter packs 1.1 kW into half-brick size",
-    "source": "EDN",
-    "snippet": "Advanced Energy’s ADH1100 half-brick DC/DC converter delivers 1.1 kW of continuous output power with peak efficiency exceeding 96.9%. The post DC/DC converter packs 1.1 kW into half-brick size appeared first on EDN .",
-    "published": "2026-12-09T17:57:49+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/dc-dc-converter-packs-1-1-kw-into-half-brick-size/",
     "category": "EDN 电子设计新闻"
   },
   {
@@ -618,15 +627,6 @@
     "published": "2026-11-16T14:00:02+00:00",
     "authors": "Max G. Levy",
     "link": "https://spectrum.ieee.org/telesurgery-stroke",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Advanced Metrology for Defect Detection, Tool Health, and Semiconductor Yield Enhancement",
-    "source": "IEEE Spectrum",
-    "snippet": "In advanced semiconductor manufacturing, small defects can have a large effect on yield. Thin film deposition tools must stay stable and qualified. Process drift must be caught early. When a defect does appear, engineers need to know where it came from and how it affects device performance. This web",
-    "published": "2026-11-16T11:00:03+00:00",
-    "authors": "Evident",
-    "link": "https://event.on24.com/wcc/mr/7058967/655F0A675F5C3415546D597247025DA8?utm_source=evident122&utm_medium=IEEE&utm_campaign=series1",
     "category": "IEEE 综合新闻"
   },
   {

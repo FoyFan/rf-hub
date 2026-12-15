@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "What to consider before committing to an SoC architecture",
+      "source": "EDN",
+      "snippet": "Connecting IP blocks within an SoC introduces interactions that must be checked for address-mapping and coherence issues. The post What to consider before committing to an SoC architecture appeared first on EDN .",
+      "published": "2026-12-15T14:32:17+00:00",
+      "authors": "Andy Nightingale",
+      "link": "https://www.edn.com/what-to-consider-before-committing-to-an-soc-architecture/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Enhancing your micro’s analog to digital performance",
+      "source": "EDN",
+      "snippet": "This ADC calibration method avoids the multiplication required and sample selection sensitivity exhibited by standard techniques. The post Enhancing your micro’s analog to digital performance appeared first on EDN .",
+      "published": "2026-12-15T13:00:37+00:00",
+      "authors": "Christopher Paul",
+      "link": "https://www.edn.com/enhancing-your-micros-analog-to-digital-performance/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Dissecting a DisplayLink dock",
       "source": "EDN",
       "snippet": "The supported output combinations are modest at best, and the system interface is prior-gen. But it's still \"kosher\" for concept validation. The post Dissecting a DisplayLink dock appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-09T17:58:45+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/security-chip-brings-pqc-to-smart-devices/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "LED driver scales animated exterior lighting",
-      "source": "EDN",
-      "snippet": "With 24 low-side constant-current LED drivers, the Melexis MLX81134 enables high-pixel-count animated exterior automotive lighting. The post LED driver scales animated exterior lighting appeared first on EDN .",
-      "published": "2026-12-09T17:58:15+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/led-driver-scales-animated-exterior-lighting/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "DC/DC converter packs 1.1 kW into half-brick size",
-      "source": "EDN",
-      "snippet": "Advanced Energy’s ADH1100 half-brick DC/DC converter delivers 1.1 kW of continuous output power with peak efficiency exceeding 96.9%. The post DC/DC converter packs 1.1 kW into half-brick size appeared first on EDN .",
-      "published": "2026-12-09T17:57:49+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/dc-dc-converter-packs-1-1-kw-into-half-brick-size/",
       "category": "EDN 电子设计新闻"
     }
   ]
