@@ -1,5 +1,122 @@
 [
   {
+    "title": "TSMC to Build $22.6B Fab in Texas",
+    "source": "EE Times",
+    "snippet": "TSMC’s $22.6B Texas fab is pushing U.S. chipmaking deeper into AI-driven expansion alongside Samsung and SpaceX. The post TSMC to Build $22.6B Fab in Texas appeared first on EE Times .",
+    "published": "2026-12-16T18:37:46+00:00",
+    "authors": "Alan Patterson",
+    "link": "https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "IBM Explains How Quantum Will Make Billions by 2030",
+    "source": "EE Times",
+    "snippet": "IBM targets $5B in quantum business by 2030, citing quantum advantage, fault tolerance, and client demand. The post IBM Explains How Quantum Will Make Billions by 2030 appeared first on EE Times .",
+    "published": "2026-12-16T16:39:25+00:00",
+    "authors": "Alan Patterson",
+    "link": "https://www.eetimes.com/ibm-explains-how-quantum-will-make-billions-by-2030/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "The Solution to AI Slop Code May Be Formal Verification",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "Step aside, vibe coding —software has entered its “ vericoding ” era. As generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code . AI models are also swiftly exposing hidden code vulnerabilities , while hackers increasingly expl",
+    "published": "2026-12-16T16:00:02+00:00",
+    "authors": "Rina Diane Caballar",
+    "link": "https://spectrum.ieee.org/formal-verification-code",
+    "category": "计算 / 通信系统"
+  },
+  {
+    "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
+    "source": "EE Times",
+    "snippet": "When a differential pair loses its balance, the symptoms show up late and expensively: closed eyes, failed EMC scans, and a board respin. This practical field guide gives high-speed PCB designers a clear framework for preventing those failures by keeping the two conductors of a pair electrically ide",
+    "published": "2026-12-16T15:00:00+00:00",
+    "authors": "Cadence Design Systems, Inc",
+    "link": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters",
+    "source": "EE Times",
+    "snippet": "The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency and resolution. Clock datasheets publish phase noise as a table of offsets, while conv",
+    "published": "2026-12-16T15:00:00+00:00",
+    "authors": "David Brown, President, Berkeley Nucleonics Corp.",
+    "link": "https://www.eetimes.com/from-phase-noise-to-jitter-choosing-a-clock-source-for-high-speed-data-converters/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Using Chatbots For Accessing News",
+    "source": "Electronics Weekly",
+    "snippet": "According to the Reuters Institute‘s latest Digital News Report, 10 percent of the more than 90,000 respondents surveyed globally use AI chatbots for news on a weekly basis, with the […] The post Using Chatbots For Accessing News appeared first on Electronics Weekly .",
+    "published": "2026-12-16T14:30:52+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/using-chatbots-for-accessing-news-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers",
+    "source": "EDN",
+    "snippet": "In this class taught by Chef de Cuisine Woodward, we'll be cooking up theme-appropriate (?) circuits for the Design Ideas kitchen. The post Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers appeared first on EDN .",
+    "published": "2026-12-16T13:00:28+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "What an AI-generated RTL draft does not teach a new engineer",
+    "source": "Electronics Weekly",
+    "snippet": "Figure 1: Illustrative timing sketch showing a clock signal (top), asynchronous reset release (middle), and state response (bottom). Routine digital simulation may not reveal recovery/removal timing or reset-domain-crossing risks. The […] The post What an AI-generated RTL draft does not teach a new ",
+    "published": "2026-12-16T12:00:28+00:00",
+    "authors": "EW Staff",
+    "link": "https://www.electronicsweekly.com/news/business/what-an-ai-generated-rtl-draft-does-not-teach-a-new-engineer-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "3 IP questions CPO designers should resolve before production",
+    "source": "EDN",
+    "snippet": "Here are three typical questions regarding IP use in co-packaged optics (CPO) that design teams must answer sooner than later. The post 3 IP questions CPO designers should resolve before production appeared first on EDN .",
+    "published": "2026-12-16T10:49:42+00:00",
+    "authors": "Stephen J. Kudla",
+    "link": "https://www.edn.com/3-ip-questions-cpo-designers-should-resolve-before-production/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "SGS Wins Top Security Platform Award",
+    "source": "EE Times",
+    "snippet": "SGS combines global cybersecurity resources with local testing expertise to help Taiwanese companies meet evolving international product security requirements. The post SGS Wins Top Security Platform Award appeared first on EE Times .",
+    "published": "2026-12-16T10:04:59+00:00",
+    "authors": "EE Times Taiwan",
+    "link": "https://www.eetimes.com/sgs-wins-top-security-platform-award/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Get the Gadget Master newsletter!",
+    "source": "Electronics Weekly",
+    "snippet": "Ensure you receive the latest and greatest Gadget Master posts, hot and fresh, straight into your inbox! The post Get the Gadget Master newsletter! appeared first on Electronics Weekly .",
+    "published": "2026-12-16T10:01:29+00:00",
+    "authors": "Staff",
+    "link": "https://www.electronicsweekly.com/blogs/gadget-master/general/sign-up-for-the-newsletter-2-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "ST extends InP supply deal with AWS",
+    "source": "Electronics Weekly",
+    "snippet": "ST today announced a further expanded strategic collaboration with Amazon Web Services (AWS) through a second multi-year, multi-billion USD commercial engagement serving AWS’s optical interconnect technology platform. ST will invest […] The post ST extends InP supply deal with AWS appeared first on ",
+    "published": "2026-12-16T09:01:06+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/st-extends-inp-supply-deal-with-aws-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
+    "source": "EE Times",
+    "snippet": "The potential for a photonic memory is huge, especially when combined with photonic compute platforms for AI. The post Dutch Photonic Memory Startup Raises Pre-Seed appeared first on EE Times .",
+    "published": "2026-12-16T09:00:00+00:00",
+    "authors": "Sally Ward-Foxton",
+    "link": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
     "source": "EE Times",
     "snippet": "Autonomy Over Streaming: Battery Maintenance-Free Edge Vision On a lab bench, photovoltaic-powered edge vision looks viable. Modern battery-powered vision nodes pair a low-power wireless MCU with a high-efficiency NPU to classify frames in tens of milliseconds for millijoules of compute. Put that AI",
@@ -81,24 +198,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "What has Nasa done for the USA?",
-    "source": "Electronics Weekly",
-    "snippet": "What is the economic impact of Nasa’s work for the United States? The space agency’s own report answers that question with its most recent data, from 2025, for its Economic […] The post What has Nasa done for the USA? appeared first on Electronics Weekly .",
-    "published": "2026-12-15T16:22:43+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/business/what-has-nasa-done-for-the-usa-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge",
-    "source": "Electronics Weekly",
-    "snippet": "A group of students, dubbed Drawn up Drones, from Kilmarnock Academy in East Ayrshire, are champions of the 2026 RTX Quadcopter Challenge. The theme for this year’s challenge was “Innovators […] The post Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge appeared first on E",
-    "published": "2026-12-15T15:13:41+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/design/stem/kilmarnock-academy-drone-scoops-first-prize-at-2026-rtx-quadcopter-challenge-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "What to consider before committing to an SoC architecture",
     "source": "EDN",
     "snippet": "Connecting IP blocks within an SoC introduces interactions that must be checked for address-mapping and coherence issues. The post What to consider before committing to an SoC architecture appeared first on EDN .",
@@ -117,51 +216,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
-    "source": "EE Times",
-    "snippet": "Join this webinar as our expert explores how 3D IC design is evolving toward a more connected, system-level approach. The post Designing What’s Next: Breaking Down Silos for the Future of 3D IC appeared first on EE Times .",
-    "published": "2026-12-15T14:18:52+00:00",
-    "authors": "Siemens",
-    "link": "https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Poaching In Texas",
-    "source": "Electronics Weekly",
-    "snippet": "Ironically, Elon is said to be poaching the very engineers who are to provide his latest chip. According to the Chinese news service Kuaikeji, Tesla is offering $200,000 salaries plus […] The post Poaching In Texas appeared first on Electronics Weekly .",
-    "published": "2026-12-15T14:00:58+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/poaching-in-texas-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "How tactical radios allow maintaining command in the fog of war",
-    "source": "Electronics Weekly",
-    "snippet": "In an era of next-generation warfare, the most critical investments are moving away from heavy iron and towards tactical communications, especially radios, writes Chandana Patnaik. A nation’s safety remains the […] The post How tactical radios allow maintaining command in the fog of war appeared fir",
-    "published": "2026-12-15T14:00:34+00:00",
-    "authors": "EW Staff",
-    "link": "https://www.electronicsweekly.com/news/business/how-tactical-radios-allow-maintaining-command-in-the-fog-of-war-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "The 24-Month Vehicle: Rethinking Automotive Development",
-    "source": "EE Times",
-    "snippet": "Discover why automakers are rethinking vehicle development and how virtual-first engineering can accelerate innovation, integration, and time to market. The post The 24-Month Vehicle: Rethinking Automotive Development appeared first on EE Times .",
-    "published": "2026-12-15T14:00:00+00:00",
-    "authors": "Hanno Wolff, Executive Director - Head of Business Development Automotive, Synopsys",
-    "link": "https://www.eetimes.com/the-24-month-vehicle-rethinking-automotive-development/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "EU Chips Act 2.0 Targets Demand and Supply Chain Gaps",
-    "source": "EE Times",
-    "snippet": "As AI shakes up global chip demand, Brussels seeks to address six key industrial gaps while aligning new funding with the 2028 to 2034 EU budget. The post EU Chips Act 2.0 Targets Demand and Supply Chain Gaps appeared first on EE Times .",
-    "published": "2026-12-15T13:24:38+00:00",
-    "authors": "Pablo Valerio",
-    "link": "https://www.eetimes.com/eu-chips-act-2-0-targets-demand-and-supply-chain-gaps/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Enhancing your micro’s analog to digital performance",
     "source": "EDN",
     "snippet": "This ADC calibration method avoids the multiplication required and sample selection sensitivity exhibited by standard techniques. The post Enhancing your micro’s analog to digital performance appeared first on EDN .",
@@ -169,15 +223,6 @@
     "authors": "Christopher Paul",
     "link": "https://www.edn.com/enhancing-your-micros-analog-to-digital-performance/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "South Holland’s Quantum Ambition: Give the Science Room to Grow",
-    "source": "EE Times",
-    "snippet": "Talent, capital, and shared infrastructure underpin a regional effort to turn quantum research into an industry that matters to the Netherlands and Europe. The post South Holland’s Quantum Ambition: Give the Science Room to Grow appeared first on EE Times .",
-    "published": "2026-12-15T09:39:01+00:00",
-    "authors": "Pat Brans",
-    "link": "https://www.eetimes.com/south-hollands-quantum-ambition-give-the-science-room-to-grow/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -189,15 +234,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
-    "source": "EE Times",
-    "snippet": "AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design appeared first on EE Times .",
-    "published": "2026-12-14T23:00:00+00:00",
-    "authors": "Yashasvini Razdan",
-    "link": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
     "source": "IEEE Spectrum",
     "snippet": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a website featuring 22 lesson plans has grown into a global eco",
@@ -205,15 +241,6 @@
     "authors": "Robert Schneider",
     "link": "https://spectrum.ieee.org/tryengineering-at-20",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Vision and Connectivity for Autonomous Agricultural Machinery",
-    "source": "EE Times",
-    "snippet": "Autonomous farm machinery depends on cameras, but long cable runs, harsh field conditions and tight latency limits make reliable video transport difficult. This paper explains how Analog Devices’ GMSL technology meets those demands with a single-cable link for video, control and power. It covers ada",
-    "published": "2026-12-14T15:00:00+00:00",
-    "authors": "Analog Devices",
-    "link": "https://www.eetimes.com/vision-and-connectivity-for-autonomous-agricultural-machinery/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Dissecting a DisplayLink dock",
@@ -304,24 +331,6 @@
     "authors": "Alexander Brem",
     "link": "https://spectrum.ieee.org/future-proof-careers-ai",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "The vital issue of die-monitoring IP in IC design",
-    "source": "EDN",
-    "snippet": "Monitor IP measures and acts on three categories of physical quantities: device performance, die temperature, and supply voltage. The post The vital issue of die-monitoring IP in IC design appeared first on EDN .",
-    "published": "2026-12-09T18:04:08+00:00",
-    "authors": "Dragon Jeng-Huang Wu",
-    "link": "https://www.edn.com/the-vital-issue-of-die-monitoring-ip-in-ic-design/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Security chip brings PQC to smart devices",
-    "source": "EDN",
-    "snippet": "The Goodix GSE30 security chip combines classical cryptography capabilities with hardware-accelerated post-quantum cryptography (PQC). The post Security chip brings PQC to smart devices appeared first on EDN .",
-    "published": "2026-12-09T17:58:45+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/security-chip-brings-pqc-to-smart-devices/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "New Data Center Demos an Energy-Saving Mode",
@@ -888,15 +897,6 @@
     "published": "2026-09-21T16:07:11+00:00",
     "authors": "Stephen Cousins",
     "link": "https://spectrum.ieee.org/neural-rendering-nvidia-dlss-5",
-    "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Parallel Reads and Write Optimization for Large-Scale Data Replication",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "This White Paper gives data engineers and architects a practical overview of how parallel partitioned reads, write-path optimization, and cloud-native bulk loading reduce large-table replication times, and why replication speed has become a business concern as data volumes grow. Download this free w",
-    "published": "2026-09-18T18:29:50+00:00",
-    "authors": "Mike Spector",
-    "link": "https://content.knowledgehub.wiley.com/76-faster-replication-same-infrastructure/",
     "category": "计算 / 通信系统"
   },
   {

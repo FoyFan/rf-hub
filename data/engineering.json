@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers",
+      "source": "EDN",
+      "snippet": "In this class taught by Chef de Cuisine Woodward, we'll be cooking up theme-appropriate (?) circuits for the Design Ideas kitchen. The post Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers appeared first on EDN .",
+      "published": "2026-12-16T13:00:28+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "3 IP questions CPO designers should resolve before production",
+      "source": "EDN",
+      "snippet": "Here are three typical questions regarding IP use in co-packaged optics (CPO) that design teams must answer sooner than later. The post 3 IP questions CPO designers should resolve before production appeared first on EDN .",
+      "published": "2026-12-16T10:49:42+00:00",
+      "authors": "Stephen J. Kudla",
+      "link": "https://www.edn.com/3-ip-questions-cpo-designers-should-resolve-before-production/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "What to consider before committing to an SoC architecture",
       "source": "EDN",
       "snippet": "Connecting IP blocks within an SoC introduces interactions that must be checked for address-mapping and coherence issues. The post What to consider before committing to an SoC architecture appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-10T08:22:16+00:00",
       "authors": "C aliou cisse",
       "link": "https://www.edn.com/resistors-10-interview-questions-for-engineers-seeking-analog-jobs/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "The vital issue of die-monitoring IP in IC design",
-      "source": "EDN",
-      "snippet": "Monitor IP measures and acts on three categories of physical quantities: device performance, die temperature, and supply voltage. The post The vital issue of die-monitoring IP in IC design appeared first on EDN .",
-      "published": "2026-12-09T18:04:08+00:00",
-      "authors": "Dragon Jeng-Huang Wu",
-      "link": "https://www.edn.com/the-vital-issue-of-die-monitoring-ip-in-ic-design/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Security chip brings PQC to smart devices",
-      "source": "EDN",
-      "snippet": "The Goodix GSE30 security chip combines classical cryptography capabilities with hardware-accelerated post-quantum cryptography (PQC). The post Security chip brings PQC to smart devices appeared first on EDN .",
-      "published": "2026-12-09T17:58:45+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/security-chip-brings-pqc-to-smart-devices/",
       "category": "EDN 电子设计新闻"
     }
   ]
