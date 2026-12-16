@@ -1,5 +1,95 @@
 [
   {
+    "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
+    "source": "EE Times",
+    "snippet": "Autonomy Over Streaming: Battery Maintenance-Free Edge Vision On a lab bench, photovoltaic-powered edge vision looks viable. Modern battery-powered vision nodes pair a low-power wireless MCU with a high-efficiency NPU to classify frames in tens of milliseconds for millijoules of compute. Put that AI",
+    "published": "2026-12-16T06:40:19+00:00",
+    "authors": "Joshua Wright, Founder at jMachina and Technical Advisor to Yanhe Technology",
+    "link": "https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "TSMC chooses Brazos, Texas for $22.6bn fab-site",
+    "source": "Electronics Weekly",
+    "snippet": "Yesterday, the Governor of Texas, Greg Abbott, announced that TSMC has selected Brazos County for a new $22.6 billion semiconductor manufacturing campus. The governor’s office says they investment will create […] The post TSMC chooses Brazos, Texas for $22.6bn fab-site appeared first on Electronics ",
+    "published": "2026-12-16T06:16:05+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/tsmc-chooses-brazos-texas-for-22-6bn-fab-site-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Microchip implementing NSA PQC strategy",
+    "source": "Electronics Weekly",
+    "snippet": "Microchip Technology is helping customers cope with the advisory issued by the US National Security Agency (NSA) which urged an immediate acceleration of the transition to post-quantum cryptography (PQC), citing […] The post Microchip implementing NSA PQC strategy appeared first on Electronics Weekl",
+    "published": "2026-12-16T06:12:31+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/microchip-implementing-nsa-pqc-strategy-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Die-To-Die Birds of a Feather Group formed",
+    "source": "Electronics Weekly",
+    "snippet": "The MIPI Alliance, which develops specifications that standardise wired interfaces for mobile and other connected ecosystems, today announced the formation of a Die-to-Die Birds of a Feather (BoF) Group to […] The post Die-To-Die Birds of a Feather Group formed appeared first on Electronics Weekly .",
+    "published": "2026-12-16T06:11:48+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/die-to-die-birds-of-a-feather-group-formed-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Renesas to convert old Sharp LCD plant into 300mm power semi line",
+    "source": "Electronics Weekly",
+    "snippet": "Renesas is to buy Sharp’s Kameyama Plant No. 2 (pictured) for $525 million and equip it to make power semiconductors, power MOSFETs, analogue ICs and memory interfaces on 300mm wafers. […] The post Renesas to convert old Sharp LCD plant into 300mm power semi line appeared first on Electronics Weekly",
+    "published": "2026-12-16T06:11:12+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/renesas-to-convert-old-sharp-lcd-plant-into-300mm-power-semi-line-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Q3 datacentre component cost up 202% YoY",
+    "source": "Electronics Weekly",
+    "snippet": "Q3 datacentre semiconductor and component revenue rose 202% YoY. DRAM and storage drive revenues increased sixfold and fourfold, respectively, primarily driven by sharply higher prices. “While memory and storage accounted […] The post Q3 datacentre component cost up 202% YoY appeared first on Electr",
+    "published": "2026-12-16T06:08:50+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Top Ten Auto IC Vendors In Q3",
+    "source": "Electronics Weekly",
+    "snippet": "Thanks to Mordor Intelligence for this one – the top ten IC vendors to the automotive industry in Q3 2026: Infineon NXP ST TI Renesas onsemi Bosch ADI Micron Qualcomm […] The post Top Ten Auto IC Vendors In Q3 appeared first on Electronics Weekly .",
+    "published": "2026-12-16T01:01:51+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-auto-ic-vendors-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Broadcom Bets on a Bigger Market for Custom AI Chips",
+    "source": "EE Times",
+    "snippet": "OpenAI’s Jalapeño shows why inference could drive growth in Broadcom’s custom accelerator business. The post Broadcom Bets on a Bigger Market for Custom AI Chips appeared first on EE Times .",
+    "published": "2026-12-15T23:00:00+00:00",
+    "authors": "Pat Brans",
+    "link": "https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs",
+    "source": "EE Times",
+    "snippet": "Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .",
+    "published": "2026-12-15T18:17:38+00:00",
+    "authors": "Yashasvini Razdan",
+    "link": "https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "What has Nasa done for the USA?",
+    "source": "Electronics Weekly",
+    "snippet": "What is the economic impact of Nasa’s work for the United States? The space agency’s own report answers that question with its most recent data, from 2025, for its Economic […] The post What has Nasa done for the USA? appeared first on Electronics Weekly .",
+    "published": "2026-12-15T16:22:43+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/what-has-nasa-done-for-the-usa-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge",
     "source": "Electronics Weekly",
     "snippet": "A group of students, dubbed Drawn up Drones, from Kilmarnock Academy in East Ayrshire, are champions of the 2026 RTX Quadcopter Challenge. The theme for this year’s challenge was “Innovators […] The post Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge appeared first on E",
@@ -81,15 +171,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C",
-    "source": "Electronics Weekly",
-    "snippet": "Bourns has released CRT-HV Series high voltage thin film chip resistors for applications requiring high-voltage handling and precise resistance stability in compact surface mount packages. The series provides maximum working […] The post Bourns resistors work up to 1,000 V with TCR options down to ±",
-    "published": "2026-12-15T11:15:13+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/passives/bourns-resistors-work-up-to-1000-v-with-tcr-options-down-to-%c2%b110-ppm-c-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "South Holland’s Quantum Ambition: Give the Science Room to Grow",
     "source": "EE Times",
     "snippet": "Talent, capital, and shared infrastructure underpin a regional effort to turn quantum research into an industry that matters to the Netherlands and Europe. The post South Holland’s Quantum Ambition: Give the Science Room to Grow appeared first on EE Times .",
@@ -106,60 +187,6 @@
     "authors": "TARSBOT",
     "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "UK tech raises $41bn – a snapshot",
-    "source": "Electronics Weekly",
-    "snippet": "UK tech companies raised $41 billion in 2026, up 114% from last year, even as the number of funding rounds fell 21% to 1,047. Late-stage funding more than doubled to […] The post UK tech raises $41bn – a snapshot appeared first on Electronics Weekly .",
-    "published": "2026-12-15T06:15:39+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/quick-guide-to-uk-tech-funding-in-2026-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Nscale merger talks end without a deal",
-    "source": "Electronics Weekly",
-    "snippet": "Nscale, the London neocloud which has Nick Clegg on the board, has been talking to other AI companies about possible deals now that it’s IPO has been put back until […] The post Nscale merger talks end without a deal appeared first on Electronics Weekly .",
-    "published": "2026-12-15T06:14:57+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/nscale-merger-talks-end-without-a-deal-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "2026 semi market to hit $1.9trn, says Omdia",
-    "source": "Electronics Weekly",
-    "snippet": "Semiconductor revenue is forecast to reach $1.9 trillion in 2026, says Omdia. The market reached another record high in 3Q26, rising nearly 19% QoQ to hit $521.2 billion. With the […] The post 2026 semi market to hit $1.9trn, says Omdia appeared first on Electronics Weekly .",
-    "published": "2026-12-15T06:12:49+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/2026-semi-market-to-hit-1-9trn-says-omdia-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Imec, Samsung and ASML advance curvilinear metal patterning for ångström-node technologies",
-    "source": "Electronics Weekly",
-    "snippet": "Imec, Samsung and ASML have made advances in curvilinear metal patterning for ångström-node technologies. An imec design-technology co-optimization (DTCO) study shows that curvilinear layouts in 18nm-pitch metal-0 layers enhance routing […] The post Imec, Samsung and ASML advance curvilinear metal p",
-    "published": "2026-12-15T06:12:24+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/imec-samsung-and-asml-advance-urvilinear-metal-patterning-for-angstrom-node-technologies-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Phone units to fall below 1bn next year",
-    "source": "Electronics Weekly",
-    "snippet": "Smartphone shipments are forecast to decline 8.4% YoYbto 982.5 million units in 2027, falling below 1 billion units for the first time since 2013, according to Omdia. The ASP of […] The post Phone units to fall below 1bn next year appeared first on Electronics Weekly .",
-    "published": "2026-12-15T06:07:50+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/phone-units-to-fall-below-1bn-next-year-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Silicon semiconductor device lab at Gem Mill",
-    "source": "Electronics Weekly",
-    "snippet": "A 3,000-SQ-FT. LABORATORY, devoted to proving the design and serviceability of silicon semiconductor devices, has been established by Ferranti Ltd., in their Gem Mill factory at Oldham, Lancashire. So, 65 […] The post Silicon semiconductor device lab at Gem Mill appeared first on Electronics Weekly ",
-    "published": "2026-12-15T01:01:45+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/ferranti-set-up-silicon-semiconductor-device-testing-lab-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
@@ -189,24 +216,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices",
-    "source": "EE Times",
-    "snippet": "Battery-powered devices are now expected to see, hear, and sense their surroundings all the time. Smart glasses should respond to a spoken command, a door lock should notice someone approaching, an asset tracker should know the moment a pallet is dropped, and a motor should flag a failing bearing be",
-    "published": "2026-12-14T14:00:00+00:00",
-    "authors": "Scott Smyser, Vice President of Sales and Marketing, EMASS",
-    "link": "https://www.eetimes.com/ces-2027-emass-shows-always-on-edge-ai-for-battery-powered-devices/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Arm Challenges x86’s CPU Dominance in the Agentic AI Era",
-    "source": "EE Times",
-    "snippet": "Agentic AI is reviving CPU demand in data centers, giving Arm new opportunities to challenge x86 through power efficiency and licensing flexibility. The post Arm Challenges x86’s CPU Dominance in the Agentic AI Era appeared first on EE Times .",
-    "published": "2026-12-14T13:47:25+00:00",
-    "authors": "Prakash Sangam",
-    "link": "https://www.eetimes.com/arm-challenges-x86-cpu-dominance-in-the-agentic-ai-era/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Dissecting a DisplayLink dock",
     "source": "EDN",
     "snippet": "The supported output combinations are modest at best, and the system interface is prior-gen. But it's still \"kosher\" for concept validation. The post Dissecting a DisplayLink dock appeared first on EDN .",
@@ -223,15 +232,6 @@
     "authors": "T.K. Hareendran",
     "link": "https://www.edn.com/beyond-silicon-how-optical-logic-gates-are-speeding-the-future/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
-    "source": "EE Times",
-    "snippet": "Lambda 51° chips for assisted driving, infotainment, and physical AI will be developed at Transparent Factory in Dresden. The post Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms appeared first on EE Times .",
-    "published": "2026-12-14T06:59:29+00:00",
-    "authors": "Majeed Ahmad",
-    "link": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
