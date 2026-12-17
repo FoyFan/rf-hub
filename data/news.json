@@ -1,5 +1,59 @@
 [
   {
+    "title": "Samsung to invest another $100bn in Texas",
+    "source": "Electronics Weekly",
+    "snippet": "Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the United States. Building on its decision to […] The post Samsung to invest another $100bn in Texas appeared first on Electronic",
+    "published": "2026-12-17T06:16:57+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
+    "source": "Electronics Weekly",
+    "snippet": "Anthropic, HHMI Janelia Research Campus and Arm aim to make the Model Hardware Standard (MHS) open source so anyone building hardware can connect their devices to AI agents. MHS is […] The post Anthropic, Arm pushing open sourced MHS for hardware agents appeared first on Electronics Weekly .",
+    "published": "2026-12-17T06:15:10+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York",
+    "source": "Electronics Weekly",
+    "snippet": "Bank of America and JPMorgan will participate in a loan of $21 billion to fund two Globalfoundries fabs in New York, reports the Nikkei. The funding will be shared equally […] The post JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York appeared first on Electronics Weekly .",
+    "published": "2026-12-17T06:14:20+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Siemens and Globalfoundries hook up to advance eMRAM",
+    "source": "Electronics Weekly",
+    "snippet": "Siemens and GlobalFoundries (GF) have joined up to advance production-ready test and repair for GF’s eMRAM. The collaboration brings together GF’s process technology and Siemens’ DFT software to support the […] The post Siemens and Globalfoundries hook up to advance eMRAM appeared first on Electroni",
+    "published": "2026-12-17T06:07:59+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "TrendForce’s 2027 Trends",
+    "source": "Electronics Weekly",
+    "snippet": "GPU-ASIC Competition Intensifies as AI Chip Liquid Cooling Penetration Set to Exceed 60% AI Memory Architectures Evolve as HBM4 Enters Large-Scale Deployment AI Server Rack Power Architectures Evolve as BESS […] The post TrendForce’s 2027 Trends appeared first on Electronics Weekly .",
+    "published": "2026-12-17T06:06:29+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/trendforces-2027-trends-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Intel Conundrum",
+    "source": "Electronics Weekly",
+    "snippet": "What on earth is going on at Intel? The headline story, I think, is that it is still trying to make headway in the foundry market by challenging TSMC in […] The post Intel Conundrum appeared first on Electronics Weekly .",
+    "published": "2026-12-17T01:01:36+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/delusions/intel-conundrum-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "IBM Explains How Quantum Will Make Billions by 2030",
     "source": "EE Times",
     "snippet": "IBM targets $5B in quantum business by 2030, citing quantum advantage, fault tolerance, and client demand. The post IBM Explains How Quantum Will Make Billions by 2030 appeared first on EE Times .",
@@ -178,60 +232,6 @@
     "authors": "Joshua Wright, Founder at jMachina and Technical Advisor to Yanhe Technology",
     "link": "https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "TSMC chooses Brazos, Texas for $22.6bn fab-site",
-    "source": "Electronics Weekly",
-    "snippet": "Yesterday, the Governor of Texas, Greg Abbott, announced that TSMC has selected Brazos County for a new $22.6 billion semiconductor manufacturing campus. The governor’s office says they investment will create […] The post TSMC chooses Brazos, Texas for $22.6bn fab-site appeared first on Electronics ",
-    "published": "2026-12-16T06:16:05+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/tsmc-chooses-brazos-texas-for-22-6bn-fab-site-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Microchip implementing NSA PQC strategy",
-    "source": "Electronics Weekly",
-    "snippet": "Microchip Technology is helping customers cope with the advisory issued by the US National Security Agency (NSA) which urged an immediate acceleration of the transition to post-quantum cryptography (PQC), citing […] The post Microchip implementing NSA PQC strategy appeared first on Electronics Weekl",
-    "published": "2026-12-16T06:12:31+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/microchip-implementing-nsa-pqc-strategy-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Die-To-Die Birds of a Feather Group formed",
-    "source": "Electronics Weekly",
-    "snippet": "The MIPI Alliance, which develops specifications that standardise wired interfaces for mobile and other connected ecosystems, today announced the formation of a Die-to-Die Birds of a Feather (BoF) Group to […] The post Die-To-Die Birds of a Feather Group formed appeared first on Electronics Weekly .",
-    "published": "2026-12-16T06:11:48+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/die-to-die-birds-of-a-feather-group-formed-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Renesas to convert old Sharp LCD plant into 300mm power semi line",
-    "source": "Electronics Weekly",
-    "snippet": "Renesas is to buy Sharp’s Kameyama Plant No. 2 (pictured) for $525 million and equip it to make power semiconductors, power MOSFETs, analogue ICs and memory interfaces on 300mm wafers. […] The post Renesas to convert old Sharp LCD plant into 300mm power semi line appeared first on Electronics Weekly",
-    "published": "2026-12-16T06:11:12+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/renesas-to-convert-old-sharp-lcd-plant-into-300mm-power-semi-line-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Q3 datacentre component cost up 202% YoY",
-    "source": "Electronics Weekly",
-    "snippet": "Q3 datacentre semiconductor and component revenue rose 202% YoY. DRAM and storage drive revenues increased sixfold and fourfold, respectively, primarily driven by sharply higher prices. “While memory and storage accounted […] The post Q3 datacentre component cost up 202% YoY appeared first on Electr",
-    "published": "2026-12-16T06:08:50+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Top Ten Auto IC Vendors In Q3",
-    "source": "Electronics Weekly",
-    "snippet": "Thanks to Mordor Intelligence for this one – the top ten IC vendors to the automotive industry in Q3 2026: Infineon NXP ST TI Renesas onsemi Bosch ADI Micron Qualcomm […] The post Top Ten Auto IC Vendors In Q3 appeared first on Electronics Weekly .",
-    "published": "2026-12-16T01:01:51+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-auto-ic-vendors-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Broadcom Bets on a Bigger Market for Custom AI Chips",
