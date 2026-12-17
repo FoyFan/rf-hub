@@ -382,6 +382,51 @@
   ],
   "news": [
     {
+      "title": "Wi-Fi 7 SoCs add Bluetooth and GNSS",
+      "source": "EDN",
+      "snippet": "Talaria 7 SoCs from InnoPhase combine dual- or tri-band Wi-Fi 7 with Bluetooth 6.3 connectivity and software-defined GNSS. The post Wi-Fi 7 SoCs add Bluetooth and GNSS appeared first on EDN .",
+      "published": "2026-12-16T19:39:18+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/wi-fi-7-socs-add-bluetooth-and-gnss/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Micron samples automotive-grade LPDDR6",
+      "source": "EDN",
+      "snippet": "Micron’s automotive LPDDR6 memory uses its 1-gamma process to deliver high bandwidth and power efficiency for software-defined vehicles. The post Micron samples automotive-grade LPDDR6 appeared first on EDN .",
+      "published": "2026-12-16T19:38:34+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/micron-samples-automotive-grade-lpddr6/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Ethernet switch links multiple pressure scanners",
+      "source": "EDN",
+      "snippet": "Chell Instruments’ microDAQ-INT-8F connects up to eight 64-channel pressure scanners to simplify multipoint pressure measurements. The post Ethernet switch links multiple pressure scanners appeared first on EDN .",
+      "published": "2026-12-16T19:37:31+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/ethernet-switch-links-multiple-pressure-scanners/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Defense-grade FPGA shrinks package size",
+      "source": "EDN",
+      "snippet": "Altera’s AGRW008 FPGA is the smallest device in the Agilex 9 Direct RF family for wideband RF computing in aerospace and defense systems. The post Defense-grade FPGA shrinks package size appeared first on EDN .",
+      "published": "2026-12-16T19:35:36+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/defense-grade-fpga-shrinks-package-size/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Efinix expands FPGA lineup for edge AI",
+      "source": "EDN",
+      "snippet": "The Efinix Ti70 joins the Titanium Edge family of FPGAs, bringing low-power programmable logic to imaging, vision, and edge AI applications. The post Efinix expands FPGA lineup for edge AI appeared first on EDN .",
+      "published": "2026-12-16T19:34:52+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/efinix-expands-fpga-lineup-for-edge-ai/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers",
       "source": "EDN",
       "snippet": "In this class taught by Chef de Cuisine Woodward, we'll be cooking up theme-appropriate (?) circuits for the Design Ideas kitchen. The post Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers appeared first on EDN .",
@@ -424,51 +469,6 @@
       "published": "2026-12-14T13:00:11+00:00",
       "authors": "Brian Dipert",
       "link": "https://www.edn.com/dissecting-a-displaylink-dock/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Beyond silicon: How optical logic gates are speeding the future",
-      "source": "EDN",
-      "snippet": "An optical logic gate performs the same binary operations as its electronic counterpart—AND, OR, NOT—but with beams of light. The post Beyond silicon: How optical logic gates are speeding the future appeared first on EDN .",
-      "published": "2026-12-14T07:12:24+00:00",
-      "authors": "T.K. Hareendran",
-      "link": "https://www.edn.com/beyond-silicon-how-optical-logic-gates-are-speeding-the-future/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Multiple views of measurements",
-      "source": "EDN",
-      "snippet": "The four domains available in a modern digital oscilloscope, each with strengths and contributions, aid in the analysis of acquired signals. The post Multiple views of measurements appeared first on EDN .",
-      "published": "2026-12-11T13:00:14+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/multiple-views-of-measurements/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill",
-      "source": "EDN",
-      "snippet": "Here is why datasheet does not set price of an inference token and what questions design engineers should ask in this regard. The post Two faces of AI compute revisited: Rated FLOPS, useful tokens, and the real bill appeared first on EDN .",
-      "published": "2026-12-11T09:46:29+00:00",
-      "authors": "Majeed Ahmad",
-      "link": "https://www.edn.com/two-faces-of-ai-compute-revisited-rated-flops-useful-tokens-and-the-real-bill/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "The whole-house generator: A good investment for the power-outage hater",
-      "source": "EDN",
-      "snippet": "Utility-fed electricity down? Thanks to a hefty hunk of equipment, you need not worry, as long as natural gas is still flowing, alternatively. The post The whole-house generator: A good investment for the power-outage hater appeared first on EDN .",
-      "published": "2026-12-10T13:00:23+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/the-whole-house-generator-a-good-investment-for-the-power-outage-hater/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Resistors: 10 interview questions for engineers seeking analog jobs",
-      "source": "EDN",
-      "snippet": "What does a resistor actually do? This simple, basic passive component has many roles in analog (and digital) circuitry. The post Resistors: 10 interview questions for engineers seeking analog jobs appeared first on EDN .",
-      "published": "2026-12-10T08:22:16+00:00",
-      "authors": "C aliou cisse",
-      "link": "https://www.edn.com/resistors-10-interview-questions-for-engineers-seeking-analog-jobs/",
       "category": "EDN 电子设计新闻"
     }
   ]
