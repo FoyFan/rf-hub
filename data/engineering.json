@@ -382,6 +382,15 @@
   ],
   "news": [
     {
+      "title": "Smart doorbells: Their power-source and ringtone options (and death knells)",
+      "source": "EDN",
+      "snippet": "Merging new and legacy technology is a longstanding challenge. But a 16-V output transformer is a first timer for this engineer. The post Smart doorbells: Their power-source and ringtone options (and death knells) appeared first on EDN .",
+      "published": "2026-12-17T13:00:23+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/smart-doorbells-their-power-source-and-ringtone-options-and-death-knells/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Wi-Fi 7 SoCs add Bluetooth and GNSS",
       "source": "EDN",
       "snippet": "Talaria 7 SoCs from InnoPhase combine dual- or tri-band Wi-Fi 7 with Bluetooth 6.3 connectivity and software-defined GNSS. The post Wi-Fi 7 SoCs add Bluetooth and GNSS appeared first on EDN .",
@@ -460,15 +469,6 @@
       "published": "2026-12-15T13:00:37+00:00",
       "authors": "Christopher Paul",
       "link": "https://www.edn.com/enhancing-your-micros-analog-to-digital-performance/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Dissecting a DisplayLink dock",
-      "source": "EDN",
-      "snippet": "The supported output combinations are modest at best, and the system interface is prior-gen. But it's still \"kosher\" for concept validation. The post Dissecting a DisplayLink dock appeared first on EDN .",
-      "published": "2026-12-14T13:00:11+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/dissecting-a-displaylink-dock/",
       "category": "EDN 电子设计新闻"
     }
   ]

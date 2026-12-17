@@ -1,8 +1,98 @@
 [
   {
+    "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
+    "published": "2026-12-17T14:00:01+00:00",
+    "authors": "Jackie Snow",
+    "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
+    "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
+    "source": "EE Times",
+    "snippet": "Enabling the Next Wave of AI Computing: BIWIN Brings High-Bandwidth Memory and High-Density Storage to CES 2027 BIWIN, a leading provider of memory and storage solutions, will showcase its latest technologies at CES 2027, January 6-9 in Las Vegas, Nevada. At SP3404, Level 3, Venetian Expo, BIWIN wil",
+    "published": "2026-12-17T14:00:00+00:00",
+    "authors": "BIWIN STORAGE TECHNOLOGY CO., LTD.",
+    "link": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "ASI Powering Implantable Medical Devices with Ultra-low-power ASICs",
+    "source": "EE Times",
+    "snippet": "ASI develops ultra-low-power mixed-signal ASICs for implantable devices that must operate reliably for decades. The post ASI Powering Implantable Medical Devices with Ultra-low-power ASICs appeared first on EE Times .",
+    "published": "2026-12-17T14:00:00+00:00",
+    "authors": "Stephen Las Marias",
+    "link": "https://www.eetimes.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Smart doorbells: Their power-source and ringtone options (and death knells)",
+    "source": "EDN",
+    "snippet": "Merging new and legacy technology is a longstanding challenge. But a 16-V output transformer is a first timer for this engineer. The post Smart doorbells: Their power-source and ringtone options (and death knells) appeared first on EDN .",
+    "published": "2026-12-17T13:00:23+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/smart-doorbells-their-power-source-and-ringtone-options-and-death-knells/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "DigiKey premieres three-part Aerospace and Exploration video series",
+    "source": "Electronics Weekly",
+    "snippet": "DigiKey is releasing a new video series, Aerospace and Exploration, covering the technologies driving developments in aerospace, defence and satellite communications. The series – which is sponsored by by Qorvo, […] The post DigiKey premieres three-part Aerospace and Exploration video series appeare",
+    "published": "2026-12-17T11:54:41+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal",
+    "source": "EE Times",
+    "snippet": "Micron will produce LPDDR5X memory chips for Apple’s in-house cellular modems at its Virginia fab. The post Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal appeared first on EE Times .",
+    "published": "2026-12-17T10:57:10+00:00",
+    "authors": "Majeed Ahmad",
+    "link": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Blue Origin gets New Glenn boost from $10 billion Series A funding",
+    "source": "Electronics Weekly",
+    "snippet": "Blue Origin’s first external financing round has raised $10 billion for the Jeff Bezos space company. The series A funding was lead by Coatue and Jeff Bezos himself. There was […] The post Blue Origin gets New Glenn boost from $10 billion Series A funding appeared first on Electronics Weekly .",
+    "published": "2026-12-17T10:44:03+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
+    "source": "EE Times",
+    "snippet": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .",
+    "published": "2026-12-17T10:23:34+00:00",
+    "authors": "Honeywell, Arrow Electronics",
+    "link": "https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S)",
+    "source": "EE Times",
+    "snippet": "Join this webinar to explore how NXP is helping advance building automation with its next-generation Single Pair Ethernet solution. The post Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S) appeared first on EE Times .",
+    "published": "2026-12-17T10:04:28+00:00",
+    "authors": "Arrow Electronics, NXP",
+    "link": "https://www.eetimes.com/building-smarter-more-secure-automation-networks-with-single-pair-ethernet-10base-t1s/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP",
+    "source": "EE Times",
+    "snippet": "Join us and explore how Analog Devices' digital signal processors bridge the gap between physical sensor inputs and real-time decisions. The post From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP appeared first on EE Times .",
+    "published": "2026-12-17T09:37:25+00:00",
+    "authors": "Analog Devices",
+    "link": "https://www.eetimes.com/from-sensors-to-decisions-building-deterministic-edge-intelligence-with-dsp/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Samsung to invest another $100bn in Texas",
     "source": "Electronics Weekly",
-    "snippet": "Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the United States. Building on its decision to […] The post Samsung to invest another $100bn in Texas appeared first on Electronic",
+    "snippet": "Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the US. Building on its decision to invest […] The post Samsung to invest another $100bn in Texas appeared first on Electronics We",
     "published": "2026-12-17T06:16:57+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/",
@@ -135,6 +225,15 @@
     "category": "计算 / 通信系统"
   },
   {
+    "title": "CHIIPS #42 – TI celebrating 70 years in Europe",
+    "source": "Electronics Weekly",
+    "snippet": "Be sure to catch latest episode of our Electronics Weekly podcast, CHIIPS. It features a discussion with three women executives at TI to celebrate the company’s 70 years of operation […] The post CHIIPS #42 – TI celebrating 70 years in Europe appeared first on Electronics Weekly .",
+    "published": "2026-12-16T15:06:05+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/chiips-42-ti-celebrating-70-years-in-europe-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
     "source": "EE Times",
     "snippet": "When a differential pair loses its balance, the symptoms show up late and expensively: closed eyes, failed EMC scans, and a board respin. This practical field guide gives high-speed PCB designers a clear framework for preventing those failures by keeping the two conductors of a pair electrically ide",
@@ -171,15 +270,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "What an AI-generated RTL draft does not teach a new engineer",
-    "source": "Electronics Weekly",
-    "snippet": "Figure 1: Illustrative timing sketch showing a clock signal (top), asynchronous reset release (middle), and state response (bottom). Routine digital simulation may not reveal recovery/removal timing or reset-domain-crossing risks. The […] The post What an AI-generated RTL draft does not teach a new ",
-    "published": "2026-12-16T12:00:28+00:00",
-    "authors": "EW Staff",
-    "link": "https://www.electronicsweekly.com/news/business/what-an-ai-generated-rtl-draft-does-not-teach-a-new-engineer-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "3 IP questions CPO designers should resolve before production",
     "source": "EDN",
     "snippet": "Here are three typical questions regarding IP use in co-packaged optics (CPO) that design teams must answer sooner than later. The post 3 IP questions CPO designers should resolve before production appeared first on EDN .",
@@ -189,69 +279,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "SGS Wins Top Security Platform Award",
-    "source": "EE Times",
-    "snippet": "SGS combines global cybersecurity resources with local testing expertise to help Taiwanese companies meet evolving international product security requirements. The post SGS Wins Top Security Platform Award appeared first on EE Times .",
-    "published": "2026-12-16T10:04:59+00:00",
-    "authors": "EE Times Taiwan",
-    "link": "https://www.eetimes.com/sgs-wins-top-security-platform-award/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Get the Gadget Master newsletter!",
-    "source": "Electronics Weekly",
-    "snippet": "Ensure you receive the latest and greatest Gadget Master posts, hot and fresh, straight into your inbox! The post Get the Gadget Master newsletter! appeared first on Electronics Weekly .",
-    "published": "2026-12-16T10:01:29+00:00",
-    "authors": "Staff",
-    "link": "https://www.electronicsweekly.com/blogs/gadget-master/general/sign-up-for-the-newsletter-2-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "ST extends InP supply deal with AWS",
-    "source": "Electronics Weekly",
-    "snippet": "ST today announced a further expanded strategic collaboration with Amazon Web Services (AWS) through a second multi-year, multi-billion USD commercial engagement serving AWS’s optical interconnect technology platform. ST will invest […] The post ST extends InP supply deal with AWS appeared first on ",
-    "published": "2026-12-16T09:01:06+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/st-extends-inp-supply-deal-with-aws-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
-    "source": "EE Times",
-    "snippet": "The potential for a photonic memory is huge, especially when combined with photonic compute platforms for AI. The post Dutch Photonic Memory Startup Raises Pre-Seed appeared first on EE Times .",
-    "published": "2026-12-16T09:00:00+00:00",
-    "authors": "Sally Ward-Foxton",
-    "link": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
-    "source": "EE Times",
-    "snippet": "Autonomy Over Streaming: Battery Maintenance-Free Edge Vision On a lab bench, photovoltaic-powered edge vision looks viable. Modern battery-powered vision nodes pair a low-power wireless MCU with a high-efficiency NPU to classify frames in tens of milliseconds for millijoules of compute. Put that AI",
-    "published": "2026-12-16T06:40:19+00:00",
-    "authors": "Joshua Wright, Founder at jMachina and Technical Advisor to Yanhe Technology",
-    "link": "https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Broadcom Bets on a Bigger Market for Custom AI Chips",
-    "source": "EE Times",
-    "snippet": "OpenAI’s Jalapeño shows why inference could drive growth in Broadcom’s custom accelerator business. The post Broadcom Bets on a Bigger Market for Custom AI Chips appeared first on EE Times .",
-    "published": "2026-12-15T23:00:00+00:00",
-    "authors": "Pat Brans",
-    "link": "https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs",
-    "source": "EE Times",
-    "snippet": "Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs appeared first on EE Times .",
-    "published": "2026-12-15T18:17:38+00:00",
-    "authors": "Yashasvini Razdan",
-    "link": "https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "What to consider before committing to an SoC architecture",
     "source": "EDN",
     "snippet": "Connecting IP blocks within an SoC introduces interactions that must be checked for address-mapping and coherence issues. The post What to consider before committing to an SoC architecture appeared first on EDN .",
@@ -259,15 +286,6 @@
     "authors": "Andy Nightingale",
     "link": "https://www.edn.com/what-to-consider-before-committing-to-an-soc-architecture/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
-    "source": "EE Times",
-    "snippet": "A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global reach and impact on China’s electronics sector. The post Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone” appeared first on EE Times .",
-    "published": "2026-12-15T14:28:33+00:00",
-    "authors": "Smith Song",
-    "link": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Enhancing your micro’s analog to digital performance",
@@ -295,15 +313,6 @@
     "authors": "Robert Schneider",
     "link": "https://spectrum.ieee.org/tryengineering-at-20",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Dissecting a DisplayLink dock",
-    "source": "EDN",
-    "snippet": "The supported output combinations are modest at best, and the system interface is prior-gen. But it's still \"kosher\" for concept validation. The post Dissecting a DisplayLink dock appeared first on EDN .",
-    "published": "2026-12-14T13:00:11+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/dissecting-a-displaylink-dock/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
@@ -1041,15 +1050,6 @@
     "published": "2026-07-02T11:00:02+00:00",
     "authors": "Lucas Laursen",
     "link": "https://spectrum.ieee.org/ai-chip-design-fab-ucla",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "The Lab Mistake That Might Revolutionize Computing",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "Today, you probably asked a question of a large language model, or accepted a connection suggestion on LinkedIn, or watched a recommended video on YouTube, or took a different route to work based on a traffic prediction from Google Maps. In other words, you probably used artificial intelligence. But",
-    "published": "2026-06-29T13:00:01+00:00",
-    "authors": "Mario Lanza",
-    "link": "https://spectrum.ieee.org/artificial-neurons-on-silicon-chips",
     "category": "半导体 / RFIC / 射频器件"
   },
   {
