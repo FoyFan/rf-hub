@@ -1,5 +1,50 @@
 [
   {
+    "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
+    "source": "EE Times",
+    "snippet": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
+    "published": "2026-12-17T19:10:12+00:00",
+    "authors": "Pat Brans",
+    "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Can thousands of slow optical links beat a few very fast ones?",
+    "source": "EDN",
+    "snippet": "Here is a closer look at architectural parallelism, physical engineering, manufacturing, and economics of AI-era optical connectivity. The post Can thousands of slow optical links beat a few very fast ones? appeared first on EDN .",
+    "published": "2026-12-17T16:58:09+00:00",
+    "authors": "Dr. Moh Kolbehdari",
+    "link": "https://www.edn.com/can-thousands-of-slow-optical-links-beat-a-few-very-fast-ones/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
+    "source": "EE Times",
+    "snippet": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
+    "published": "2026-12-17T15:30:09+00:00",
+    "authors": "Sally Ward-Foxton",
+    "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "De-Risk Electronics Design with Material Characterization",
+    "source": "EE Times",
+    "snippet": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia",
+    "published": "2026-12-17T15:00:00+00:00",
+    "authors": "Waters Materials Sciences",
+    "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
+    "source": "EE Times",
+    "snippet": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust. The post Trust Makes AI Acceleration Possible in Semiconductor Engineering appeared first on EE Times .",
+    "published": "2026-12-17T14:15:00+00:00",
+    "authors": "Juan Rey, Jim Shiely",
+    "link": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
     "source": "IEEE Spectrum 半导体",
     "snippet": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
@@ -36,15 +81,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "DigiKey premieres three-part Aerospace and Exploration video series",
-    "source": "Electronics Weekly",
-    "snippet": "DigiKey is releasing a new video series, Aerospace and Exploration, covering the technologies driving developments in aerospace, defence and satellite communications. The series – which is sponsored by by Qorvo, […] The post DigiKey premieres three-part Aerospace and Exploration video series appeare",
-    "published": "2026-12-17T11:54:41+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal",
     "source": "EE Times",
     "snippet": "Micron will produce LPDDR5X memory chips for Apple’s in-house cellular modems at its Virginia fab. The post Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal appeared first on EE Times .",
@@ -52,15 +88,6 @@
     "authors": "Majeed Ahmad",
     "link": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Blue Origin gets New Glenn boost from $10 billion Series A funding",
-    "source": "Electronics Weekly",
-    "snippet": "Blue Origin’s first external financing round has raised $10 billion for the Jeff Bezos space company. The series A funding was lead by Coatue and Jeff Bezos himself. There was […] The post Blue Origin gets New Glenn boost from $10 billion Series A funding appeared first on Electronics Weekly .",
-    "published": "2026-12-17T10:44:03+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
@@ -87,69 +114,6 @@
     "published": "2026-12-17T09:37:25+00:00",
     "authors": "Analog Devices",
     "link": "https://www.eetimes.com/from-sensors-to-decisions-building-deterministic-edge-intelligence-with-dsp/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Samsung to invest another $100bn in Texas",
-    "source": "Electronics Weekly",
-    "snippet": "Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the US. Building on its decision to invest […] The post Samsung to invest another $100bn in Texas appeared first on Electronics We",
-    "published": "2026-12-17T06:16:57+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
-    "source": "Electronics Weekly",
-    "snippet": "Anthropic, HHMI Janelia Research Campus and Arm aim to make the Model Hardware Standard (MHS) open source so anyone building hardware can connect their devices to AI agents. MHS is […] The post Anthropic, Arm pushing open sourced MHS for hardware agents appeared first on Electronics Weekly .",
-    "published": "2026-12-17T06:15:10+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York",
-    "source": "Electronics Weekly",
-    "snippet": "Bank of America and JPMorgan will participate in a loan of $21 billion to fund two Globalfoundries fabs in New York, reports the Nikkei. The funding will be shared equally […] The post JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York appeared first on Electronics Weekly .",
-    "published": "2026-12-17T06:14:20+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Siemens and Globalfoundries hook up to advance eMRAM",
-    "source": "Electronics Weekly",
-    "snippet": "Siemens and GlobalFoundries (GF) have joined up to advance production-ready test and repair for GF’s eMRAM. The collaboration brings together GF’s process technology and Siemens’ DFT software to support the […] The post Siemens and Globalfoundries hook up to advance eMRAM appeared first on Electroni",
-    "published": "2026-12-17T06:07:59+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "TrendForce’s 2027 Trends",
-    "source": "Electronics Weekly",
-    "snippet": "GPU-ASIC Competition Intensifies as AI Chip Liquid Cooling Penetration Set to Exceed 60% AI Memory Architectures Evolve as HBM4 Enters Large-Scale Deployment AI Server Rack Power Architectures Evolve as BESS […] The post TrendForce’s 2027 Trends appeared first on Electronics Weekly .",
-    "published": "2026-12-17T06:06:29+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/trendforces-2027-trends-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Intel Conundrum",
-    "source": "Electronics Weekly",
-    "snippet": "What on earth is going on at Intel? The headline story, I think, is that it is still trying to make headway in the foundry market by challenging TSMC in […] The post Intel Conundrum appeared first on Electronics Weekly .",
-    "published": "2026-12-17T01:01:36+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/delusions/intel-conundrum-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "IBM Explains How Quantum Will Make Billions by 2030",
-    "source": "EE Times",
-    "snippet": "IBM targets $5B in quantum business by 2030, citing quantum advantage, fault tolerance, and client demand. The post IBM Explains How Quantum Will Make Billions by 2030 appeared first on EE Times .",
-    "published": "2026-12-16T23:00:00+00:00",
-    "authors": "Alan Patterson",
-    "link": "https://www.eetimes.com/ibm-explains-how-quantum-will-make-billions-by-2030/",
     "category": "EE Times 行业新闻"
   },
   {
@@ -207,15 +171,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "TSMC to Build $22.6B Fab in Texas",
-    "source": "EE Times",
-    "snippet": "TSMC’s $22.6B Texas fab is pushing U.S. chipmaking deeper into AI-driven expansion alongside Samsung and SpaceX. The post TSMC to Build $22.6B Fab in Texas appeared first on EE Times .",
-    "published": "2026-12-16T18:37:46+00:00",
-    "authors": "Alan Patterson",
-    "link": "https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "The Solution to AI Slop Code May Be Formal Verification",
     "source": "IEEE Spectrum 计算",
     "snippet": "Step aside, vibe coding —software has entered its “ vericoding ” era. As generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code . AI models are also swiftly exposing hidden code vulnerabilities , while hackers increasingly expl",
@@ -223,42 +178,6 @@
     "authors": "Rina Diane Caballar",
     "link": "https://spectrum.ieee.org/formal-verification-code",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "CHIIPS #42 – TI celebrating 70 years in Europe",
-    "source": "Electronics Weekly",
-    "snippet": "Be sure to catch latest episode of our Electronics Weekly podcast, CHIIPS. It features a discussion with three women executives at TI to celebrate the company’s 70 years of operation […] The post CHIIPS #42 – TI celebrating 70 years in Europe appeared first on Electronics Weekly .",
-    "published": "2026-12-16T15:06:05+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/chiips-42-ti-celebrating-70-years-in-europe-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
-    "source": "EE Times",
-    "snippet": "When a differential pair loses its balance, the symptoms show up late and expensively: closed eyes, failed EMC scans, and a board respin. This practical field guide gives high-speed PCB designers a clear framework for preventing those failures by keeping the two conductors of a pair electrically ide",
-    "published": "2026-12-16T15:00:00+00:00",
-    "authors": "Cadence Design Systems, Inc",
-    "link": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "From Phase Noise to Jitter: Choosing a Clock Source for High-Speed Data Converters",
-    "source": "EE Times",
-    "snippet": "The clock that drives a high-speed data converter can set its performance limit, ahead of the converter itself. Timing error at the sampling instant becomes voltage error, and the effect grows with input frequency and resolution. Clock datasheets publish phase noise as a table of offsets, while conv",
-    "published": "2026-12-16T15:00:00+00:00",
-    "authors": "David Brown, President, Berkeley Nucleonics Corp.",
-    "link": "https://www.eetimes.com/from-phase-noise-to-jitter-choosing-a-clock-source-for-high-speed-data-converters/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Using Chatbots For Accessing News",
-    "source": "Electronics Weekly",
-    "snippet": "According to the Reuters Institute‘s latest Digital News Report, 10 percent of the more than 90,000 respondents surveyed globally use AI chatbots for news on a weekly basis, with the […] The post Using Chatbots For Accessing News appeared first on Electronics Weekly .",
-    "published": "2026-12-16T14:30:52+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/using-chatbots-for-accessing-news-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers",
@@ -285,15 +204,6 @@
     "published": "2026-12-15T14:32:17+00:00",
     "authors": "Andy Nightingale",
     "link": "https://www.edn.com/what-to-consider-before-committing-to-an-soc-architecture/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Enhancing your micro’s analog to digital performance",
-    "source": "EDN",
-    "snippet": "This ADC calibration method avoids the multiplication required and sample selection sensitivity exhibited by standard techniques. The post Enhancing your micro’s analog to digital performance appeared first on EDN .",
-    "published": "2026-12-15T13:00:37+00:00",
-    "authors": "Christopher Paul",
-    "link": "https://www.edn.com/enhancing-your-micros-analog-to-digital-performance/",
     "category": "EDN 电子设计新闻"
   },
   {

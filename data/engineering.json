@@ -382,6 +382,15 @@
   ],
   "news": [
     {
+      "title": "Can thousands of slow optical links beat a few very fast ones?",
+      "source": "EDN",
+      "snippet": "Here is a closer look at architectural parallelism, physical engineering, manufacturing, and economics of AI-era optical connectivity. The post Can thousands of slow optical links beat a few very fast ones? appeared first on EDN .",
+      "published": "2026-12-17T16:58:09+00:00",
+      "authors": "Dr. Moh Kolbehdari",
+      "link": "https://www.edn.com/can-thousands-of-slow-optical-links-beat-a-few-very-fast-ones/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Smart doorbells: Their power-source and ringtone options (and death knells)",
       "source": "EDN",
       "snippet": "Merging new and legacy technology is a longstanding challenge. But a 16-V output transformer is a first timer for this engineer. The post Smart doorbells: Their power-source and ringtone options (and death knells) appeared first on EDN .",
@@ -460,15 +469,6 @@
       "published": "2026-12-15T14:32:17+00:00",
       "authors": "Andy Nightingale",
       "link": "https://www.edn.com/what-to-consider-before-committing-to-an-soc-architecture/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Enhancing your micro’s analog to digital performance",
-      "source": "EDN",
-      "snippet": "This ADC calibration method avoids the multiplication required and sample selection sensitivity exhibited by standard techniques. The post Enhancing your micro’s analog to digital performance appeared first on EDN .",
-      "published": "2026-12-15T13:00:37+00:00",
-      "authors": "Christopher Paul",
-      "link": "https://www.edn.com/enhancing-your-micros-analog-to-digital-performance/",
       "category": "EDN 电子设计新闻"
     }
   ]
