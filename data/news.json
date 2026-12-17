@@ -27,6 +27,24 @@
     "category": "EE Times 行业新闻"
   },
   {
+    "title": "Silanna sampling its FirePower Octane laser-firing chipset for LiDAR",
+    "source": "Electronics Weekly",
+    "snippet": "Silanna is sampling its FirePower Octane, a matched laser-firing chipset for high-performance multi-channel LiDAR arrays. It targets time-of-flight ranging systems based on either VCSEL or EEL lasers. The company highlights […] The post Silanna sampling its FirePower Octane laser-firing chipset for ",
+    "published": "2026-12-17T15:23:19+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Micron to spend $25bn on HBM packaging plant in New York",
+    "source": "Electronics Weekly",
+    "snippet": "Micron plans to invest $25bn to build its first US advanced packaging site for HBM products at Marcy, New York, including packaging R&D and high-volume manufacturing. At full build out, […] The post Micron to spend $25bn on HBM packaging plant in New York appeared first on Electronics Weekly .",
+    "published": "2026-12-17T15:13:11+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "De-Risk Electronics Design with Material Characterization",
     "source": "EE Times",
     "snippet": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia",
@@ -34,6 +52,15 @@
     "authors": "Waters Materials Sciences",
     "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Fable: The CEO Who Created Value",
+    "source": "Electronics Weekly",
+    "snippet": "There was once a tech CEO who, in his 15 year tenure, presided over a rise in the company’s market cap of over $4.5 trillion. It represented an increase in […] The post Fable: The CEO Who Created Value appeared first on Electronics Weekly .",
+    "published": "2026-12-17T14:21:23+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
@@ -81,6 +108,15 @@
     "category": "EDN 电子设计新闻"
   },
   {
+    "title": "DigiKey premieres three-part Aerospace and Exploration video series",
+    "source": "Electronics Weekly",
+    "snippet": "DigiKey is releasing a new video series, Aerospace and Exploration, covering the technologies driving developments in aerospace, defence and satellite communications. The series – which is sponsored by by Qorvo, […] The post DigiKey premieres three-part Aerospace and Exploration video series appeare",
+    "published": "2026-12-17T11:54:41+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal",
     "source": "EE Times",
     "snippet": "Micron will produce LPDDR5X memory chips for Apple’s in-house cellular modems at its Virginia fab. The post Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal appeared first on EE Times .",
@@ -88,6 +124,15 @@
     "authors": "Majeed Ahmad",
     "link": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Blue Origin gets New Glenn boost from $10 billion Series A funding",
+    "source": "Electronics Weekly",
+    "snippet": "Blue Origin’s first external financing round has raised $10 billion for the Jeff Bezos space company. The series A funding was lead by Coatue and Jeff Bezos himself. There was […] The post Blue Origin gets New Glenn boost from $10 billion Series A funding appeared first on Electronics Weekly .",
+    "published": "2026-12-17T10:44:03+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
@@ -115,6 +160,51 @@
     "authors": "Analog Devices",
     "link": "https://www.eetimes.com/from-sensors-to-decisions-building-deterministic-edge-intelligence-with-dsp/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Samsung to invest another $100bn in Texas",
+    "source": "Electronics Weekly",
+    "snippet": "Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the US. Building on its decision to invest […] The post Samsung to invest another $100bn in Texas appeared first on Electronics We",
+    "published": "2026-12-17T06:16:57+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
+    "source": "Electronics Weekly",
+    "snippet": "Anthropic, HHMI Janelia Research Campus and Arm aim to make the Model Hardware Standard (MHS) open source so anyone building hardware can connect their devices to AI agents. MHS is […] The post Anthropic, Arm pushing open sourced MHS for hardware agents appeared first on Electronics Weekly .",
+    "published": "2026-12-17T06:15:10+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York",
+    "source": "Electronics Weekly",
+    "snippet": "Bank of America and JPMorgan will participate in a loan of $21 billion to fund two Globalfoundries fabs in New York, reports the Nikkei. The funding will be shared equally […] The post JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York appeared first on Electronics Weekly .",
+    "published": "2026-12-17T06:14:20+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Siemens and Globalfoundries hook up to advance eMRAM",
+    "source": "Electronics Weekly",
+    "snippet": "Siemens and GlobalFoundries (GF) have joined up to advance production-ready test and repair for GF’s eMRAM. The collaboration brings together GF’s process technology and Siemens’ DFT software to support the […] The post Siemens and Globalfoundries hook up to advance eMRAM appeared first on Electroni",
+    "published": "2026-12-17T06:07:59+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "TrendForce’s 2027 Trends",
+    "source": "Electronics Weekly",
+    "snippet": "GPU-ASIC Competition Intensifies as AI Chip Liquid Cooling Penetration Set to Exceed 60% AI Memory Architectures Evolve as HBM4 Enters Large-Scale Deployment AI Server Rack Power Architectures Evolve as BESS […] The post TrendForce’s 2027 Trends appeared first on Electronics Weekly .",
+    "published": "2026-12-17T06:06:29+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/trendforces-2027-trends-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Wi-Fi 7 SoCs add Bluetooth and GNSS",
