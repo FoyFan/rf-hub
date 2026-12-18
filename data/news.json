@@ -1,5 +1,59 @@
 [
   {
+    "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
+    "source": "EE Times",
+    "snippet": "Quantum systems are starting to go from labs to the enterprise, and that's when CIOs start to care. The post IBM, IonQ Make the Case for Enterprise Quantum Computing appeared first on EE Times .",
+    "published": "2026-12-18T08:45:00+00:00",
+    "authors": "Pablo Valerio",
+    "link": "https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "DRAM spot price continues to fall",
+    "source": "Electronics Weekly",
+    "snippet": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
+    "published": "2026-12-18T06:15:55+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Datacentre building boom to last through 2027",
+    "source": "Electronics Weekly",
+    "snippet": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
+    "published": "2026-12-18T06:12:09+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Navitas and X-Fab to invest $100m in SiC by 2030",
+    "source": "Electronics Weekly",
+    "snippet": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
+    "published": "2026-12-18T06:05:46+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Eicedriver 650V half-bridge gate driver ICs",
+    "source": "Electronics Weekly",
+    "snippet": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+    "published": "2026-12-18T06:03:22+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Innexis ANA now on Google Cloud",
+    "source": "Electronics Weekly",
+    "snippet": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
+    "published": "2026-12-18T06:02:13+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Who The F. is Alice?",
     "source": "Electronics Weekly",
     "snippet": "The US Congress is apparently very keen to find out the answer to this question. US Commerce Secretary Howard Lutnick says he expects Jensen’s inamorata Alice Huang to be indicted […] The post Who The F. is Alice? appeared first on Electronics Weekly .",
@@ -135,15 +189,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Blue Origin gets New Glenn boost from $10 billion Series A funding",
-    "source": "Electronics Weekly",
-    "snippet": "Blue Origin’s first external financing round has raised $10 billion for the Jeff Bezos space company. The series A funding was lead by Coatue and Jeff Bezos himself. There was […] The post Blue Origin gets New Glenn boost from $10 billion Series A funding appeared first on Electronics Weekly .",
-    "published": "2026-12-17T10:44:03+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
     "source": "EE Times",
     "snippet": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .",
@@ -160,51 +205,6 @@
     "authors": "Arrow Electronics, NXP",
     "link": "https://www.eetimes.com/building-smarter-more-secure-automation-networks-with-single-pair-ethernet-10base-t1s/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP",
-    "source": "EE Times",
-    "snippet": "Join us and explore how Analog Devices' digital signal processors bridge the gap between physical sensor inputs and real-time decisions. The post From Sensors to Decisions: Building Deterministic Edge Intelligence with DSP appeared first on EE Times .",
-    "published": "2026-12-17T09:37:25+00:00",
-    "authors": "Analog Devices",
-    "link": "https://www.eetimes.com/from-sensors-to-decisions-building-deterministic-edge-intelligence-with-dsp/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Samsung to invest another $100bn in Texas",
-    "source": "Electronics Weekly",
-    "snippet": "Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the US. Building on its decision to invest […] The post Samsung to invest another $100bn in Texas appeared first on Electronics We",
-    "published": "2026-12-17T06:16:57+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
-    "source": "Electronics Weekly",
-    "snippet": "Anthropic, HHMI Janelia Research Campus and Arm aim to make the Model Hardware Standard (MHS) open source so anyone building hardware can connect their devices to AI agents. MHS is […] The post Anthropic, Arm pushing open sourced MHS for hardware agents appeared first on Electronics Weekly .",
-    "published": "2026-12-17T06:15:10+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York",
-    "source": "Electronics Weekly",
-    "snippet": "Bank of America and JPMorgan will participate in a loan of $21 billion to fund two Globalfoundries fabs in New York, reports the Nikkei. The funding will be shared equally […] The post JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York appeared first on Electronics Weekly .",
-    "published": "2026-12-17T06:14:20+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Siemens and Globalfoundries hook up to advance eMRAM",
-    "source": "Electronics Weekly",
-    "snippet": "Siemens and GlobalFoundries (GF) have joined up to advance production-ready test and repair for GF’s eMRAM. The collaboration brings together GF’s process technology and Siemens’ DFT software to support the […] The post Siemens and Globalfoundries hook up to advance eMRAM appeared first on Electroni",
-    "published": "2026-12-17T06:07:59+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Wi-Fi 7 SoCs add Bluetooth and GNSS",
