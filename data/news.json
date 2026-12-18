@@ -1,5 +1,14 @@
 [
   {
+    "title": "Who The F. is Alice?",
+    "source": "Electronics Weekly",
+    "snippet": "The US Congress is apparently very keen to find out the answer to this question. US Commerce Secretary Howard Lutnick says he expects Jensen’s inamorata Alice Huang to be indicted […] The post Who The F. is Alice? appeared first on Electronics Weekly .",
+    "published": "2026-12-18T01:01:38+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
     "source": "EE Times",
     "snippet": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
@@ -195,15 +204,6 @@
     "published": "2026-12-17T06:07:59+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "TrendForce’s 2027 Trends",
-    "source": "Electronics Weekly",
-    "snippet": "GPU-ASIC Competition Intensifies as AI Chip Liquid Cooling Penetration Set to Exceed 60% AI Memory Architectures Evolve as HBM4 Enters Large-Scale Deployment AI Server Rack Power Architectures Evolve as BESS […] The post TrendForce’s 2027 Trends appeared first on Electronics Weekly .",
-    "published": "2026-12-17T06:06:29+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/trendforces-2027-trends-2026-12/",
     "category": "电子周刊"
   },
   {
