@@ -1,5 +1,23 @@
 [
   {
+    "title": "Spain Creates One Semiconductor Company Every Month",
+    "source": "EE Times",
+    "snippet": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .",
+    "published": "2026-12-18T21:00:00+00:00",
+    "authors": "Pablo Valerio",
+    "link": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Powering Progress With Renewable Energy",
+    "source": "IEEE Spectrum",
+    "snippet": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arl",
+    "published": "2026-12-18T19:00:01+00:00",
+    "authors": "Joanna Goodrich",
+    "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+    "category": "IEEE 综合新闻"
+  },
+  {
     "title": "The Hidden Cost of Idle Qubits",
     "source": "EE Times",
     "snippet": "Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times .",
@@ -16,6 +34,15 @@
     "authors": "Shaun Walsh",
     "link": "https://www.edn.com/the-fcc-is-flipping-the-dc-inverter-supply-chain/",
     "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Worries About UMTS",
+    "source": "Electronics Weekly",
+    "snippet": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
+    "published": "2026-12-18T14:22:24+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Why Tonga Is Betting on Underwater Volcano Power",
@@ -45,6 +72,69 @@
     "category": "EE Times 行业新闻"
   },
   {
+    "title": "DRAM spot price continues to fall",
+    "source": "Electronics Weekly",
+    "snippet": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
+    "published": "2026-12-18T06:15:55+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Datacentre building boom to last through 2027",
+    "source": "Electronics Weekly",
+    "snippet": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
+    "published": "2026-12-18T06:12:09+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Navitas and X-Fab to invest $100m in SiC by 2030",
+    "source": "Electronics Weekly",
+    "snippet": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
+    "published": "2026-12-18T06:05:46+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Eicedriver 650V half-bridge gate driver ICs",
+    "source": "Electronics Weekly",
+    "snippet": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
+    "published": "2026-12-18T06:03:22+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Innexis ANA now on Google Cloud",
+    "source": "Electronics Weekly",
+    "snippet": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
+    "published": "2026-12-18T06:02:13+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Who The F. is Alice?",
+    "source": "Electronics Weekly",
+    "snippet": "The US Congress is apparently very keen to find out the answer to this question. US Commerce Secretary Howard Lutnick says he expects Jensen’s inamorata Alice Huang to be indicted […] The post Who The F. is Alice? appeared first on Electronics Weekly .",
+    "published": "2026-12-18T01:01:38+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "The Backside of Future Chips Will Do More Than Deliver Power",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Electron Devices Meeting in San Francisco, researchers discussed early research that shows the potential of this promising idea. For the past year, Intel Foundry ha",
+    "published": "2026-12-17T19:26:05+00:00",
+    "authors": "Katherine Bourzac",
+    "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
     "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
     "source": "EE Times",
     "snippet": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
@@ -72,6 +162,24 @@
     "category": "EE Times 行业新闻"
   },
   {
+    "title": "Silanna sampling its FirePower Octane laser-firing chipset for LiDAR",
+    "source": "Electronics Weekly",
+    "snippet": "Silanna is sampling its FirePower Octane, a matched laser-firing chipset for high-performance multi-channel LiDAR arrays. It targets time-of-flight ranging systems based on either VCSEL or EEL lasers. The company highlights […] The post Silanna sampling its FirePower Octane laser-firing chipset for ",
+    "published": "2026-12-17T15:23:19+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Micron to spend $25bn on HBM packaging plant in New York",
+    "source": "Electronics Weekly",
+    "snippet": "Micron plans to invest $25bn to build its first US advanced packaging site for HBM products at Marcy, New York, including packaging R&D and high-volume manufacturing. At full build out, […] The post Micron to spend $25bn on HBM packaging plant in New York appeared first on Electronics Weekly .",
+    "published": "2026-12-17T15:13:11+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "De-Risk Electronics Design with Material Characterization",
     "source": "EE Times",
     "snippet": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia",
@@ -79,6 +187,15 @@
     "authors": "Waters Materials Sciences",
     "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Fable: The CEO Who Created Value",
+    "source": "Electronics Weekly",
+    "snippet": "There was once a tech CEO who, in his 15 year tenure, presided over a rise in the company’s market cap of over $4.5 trillion. It represented an increase in […] The post Fable: The CEO Who Created Value appeared first on Electronics Weekly .",
+    "published": "2026-12-17T14:21:23+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
@@ -132,15 +249,6 @@
     "published": "2026-12-17T10:57:10+00:00",
     "authors": "Majeed Ahmad",
     "link": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications",
-    "source": "EE Times",
-    "snippet": "Discover how Honeywell is making pressure sensing easier for engineers designing next-generation medical, industrial, and connected devices. The post Simplifying Sensor Selection, Accelerating Design, and Enabling Smarter Applications appeared first on EE Times .",
-    "published": "2026-12-17T10:23:34+00:00",
-    "authors": "Honeywell, Arrow Electronics",
-    "link": "https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications/",
     "category": "EE Times 行业新闻"
   },
   {
@@ -538,15 +646,6 @@
     "authors": "Eva Dou",
     "link": "https://spectrum.ieee.org/connected-cars-security",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "AI Is Giving Optical Computing Another Shot",
-    "source": "IEEE Spectrum",
-    "snippet": "The idea of computing with light has been around for over 70 years, but until recently it’s remained largely in the realm of research. Over the past few years, though, optical computing has emerged as a fast-growing industry: Market valuation of companies in this sector now totals US $2.22 billion, ",
-    "published": "2026-11-17T14:00:03+00:00",
-    "authors": "Dina Genkina",
-    "link": "https://spectrum.ieee.org/optical-computing-ai",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "AI Is Giving Optical Computing Another Shot",
@@ -951,15 +1050,6 @@
     "published": "2026-07-07T13:00:01+00:00",
     "authors": "Tereza Pultarova",
     "link": "https://spectrum.ieee.org/hybrid-phototransistor",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Chip R&D Is Accelerating to Keep Pace With AI",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "Semiconductor companies and universities are trying to shorten their feedback loop to meet the challenges of the AI era. In recent years, National Yang-Ming Chiao Tung University in Taiwan; the University of California, Berkeley ; Arizona State University ; Virginia Tech ; and others have been build",
-    "published": "2026-07-02T11:00:02+00:00",
-    "authors": "Lucas Laursen",
-    "link": "https://spectrum.ieee.org/ai-chip-design-fab-ucla",
     "category": "半导体 / RFIC / 射频器件"
   },
   {
