@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "The FCC Is flipping the DC inverter supply chain",
+      "source": "EDN",
+      "snippet": "New rules block foreign inverters, but the deeper supply chain risk sits in the layers beneath them, writes Shaun Walsh, CMO at Peak Nano. The post The FCC Is flipping the DC inverter supply chain appeared first on EDN .",
+      "published": "2026-12-18T14:40:34+00:00",
+      "authors": "Shaun Walsh",
+      "link": "https://www.edn.com/the-fcc-is-flipping-the-dc-inverter-supply-chain/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Recursive differential equations",
+      "source": "EDN",
+      "snippet": "This analysis method is applicable to any circuit translatable into first-order differential equation(s), then placeable into a software loop. The post Recursive differential equations appeared first on EDN .",
+      "published": "2026-12-18T13:00:10+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/recursive-differential-equations/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Can thousands of slow optical links beat a few very fast ones?",
       "source": "EDN",
       "snippet": "Here is a closer look at architectural parallelism, physical engineering, manufacturing, and economics of AI-era optical connectivity. The post Can thousands of slow optical links beat a few very fast ones? appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-16T13:00:28+00:00",
       "authors": "Brian Dipert",
       "link": "https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "3 IP questions CPO designers should resolve before production",
-      "source": "EDN",
-      "snippet": "Here are three typical questions regarding IP use in co-packaged optics (CPO) that design teams must answer sooner than later. The post 3 IP questions CPO designers should resolve before production appeared first on EDN .",
-      "published": "2026-12-16T10:49:42+00:00",
-      "authors": "Stephen J. Kudla",
-      "link": "https://www.edn.com/3-ip-questions-cpo-designers-should-resolve-before-production/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "What to consider before committing to an SoC architecture",
-      "source": "EDN",
-      "snippet": "Connecting IP blocks within an SoC introduces interactions that must be checked for address-mapping and coherence issues. The post What to consider before committing to an SoC architecture appeared first on EDN .",
-      "published": "2026-12-15T14:32:17+00:00",
-      "authors": "Andy Nightingale",
-      "link": "https://www.edn.com/what-to-consider-before-committing-to-an-soc-architecture/",
       "category": "EDN 电子设计新闻"
     }
   ]

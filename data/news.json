@@ -1,5 +1,41 @@
 [
   {
+    "title": "The Hidden Cost of Idle Qubits",
+    "source": "EE Times",
+    "snippet": "Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times .",
+    "published": "2026-12-18T16:44:45+00:00",
+    "authors": "Izhar Medalsy",
+    "link": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "The FCC Is flipping the DC inverter supply chain",
+    "source": "EDN",
+    "snippet": "New rules block foreign inverters, but the deeper supply chain risk sits in the layers beneath them, writes Shaun Walsh, CMO at Peak Nano. The post The FCC Is flipping the DC inverter supply chain appeared first on EDN .",
+    "published": "2026-12-18T14:40:34+00:00",
+    "authors": "Shaun Walsh",
+    "link": "https://www.edn.com/the-fcc-is-flipping-the-dc-inverter-supply-chain/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Why Tonga Is Betting on Underwater Volcano Power",
+    "source": "IEEE Spectrum",
+    "snippet": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to someth",
+    "published": "2026-12-18T14:00:01+00:00",
+    "authors": "Julia Tilton",
+    "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Recursive differential equations",
+    "source": "EDN",
+    "snippet": "This analysis method is applicable to any circuit translatable into first-order differential equation(s), then placeable into a software loop. The post Recursive differential equations appeared first on EDN .",
+    "published": "2026-12-18T13:00:10+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/recursive-differential-equations/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
     "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
     "source": "EE Times",
     "snippet": "Quantum systems are starting to go from labs to the enterprise, and that's when CIOs start to care. The post IBM, IonQ Make the Case for Enterprise Quantum Computing appeared first on EE Times .",
@@ -7,60 +43,6 @@
     "authors": "Pablo Valerio",
     "link": "https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "DRAM spot price continues to fall",
-    "source": "Electronics Weekly",
-    "snippet": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
-    "published": "2026-12-18T06:15:55+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Datacentre building boom to last through 2027",
-    "source": "Electronics Weekly",
-    "snippet": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
-    "published": "2026-12-18T06:12:09+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Navitas and X-Fab to invest $100m in SiC by 2030",
-    "source": "Electronics Weekly",
-    "snippet": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
-    "published": "2026-12-18T06:05:46+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Eicedriver 650V half-bridge gate driver ICs",
-    "source": "Electronics Weekly",
-    "snippet": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
-    "published": "2026-12-18T06:03:22+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Innexis ANA now on Google Cloud",
-    "source": "Electronics Weekly",
-    "snippet": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
-    "published": "2026-12-18T06:02:13+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Who The F. is Alice?",
-    "source": "Electronics Weekly",
-    "snippet": "The US Congress is apparently very keen to find out the answer to this question. US Commerce Secretary Howard Lutnick says he expects Jensen’s inamorata Alice Huang to be indicted […] The post Who The F. is Alice? appeared first on Electronics Weekly .",
-    "published": "2026-12-18T01:01:38+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
@@ -90,24 +72,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Silanna sampling its FirePower Octane laser-firing chipset for LiDAR",
-    "source": "Electronics Weekly",
-    "snippet": "Silanna is sampling its FirePower Octane, a matched laser-firing chipset for high-performance multi-channel LiDAR arrays. It targets time-of-flight ranging systems based on either VCSEL or EEL lasers. The company highlights […] The post Silanna sampling its FirePower Octane laser-firing chipset for ",
-    "published": "2026-12-17T15:23:19+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Micron to spend $25bn on HBM packaging plant in New York",
-    "source": "Electronics Weekly",
-    "snippet": "Micron plans to invest $25bn to build its first US advanced packaging site for HBM products at Marcy, New York, including packaging R&D and high-volume manufacturing. At full build out, […] The post Micron to spend $25bn on HBM packaging plant in New York appeared first on Electronics Weekly .",
-    "published": "2026-12-17T15:13:11+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "De-Risk Electronics Design with Material Characterization",
     "source": "EE Times",
     "snippet": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia",
@@ -115,15 +79,6 @@
     "authors": "Waters Materials Sciences",
     "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Fable: The CEO Who Created Value",
-    "source": "Electronics Weekly",
-    "snippet": "There was once a tech CEO who, in his 15 year tenure, presided over a rise in the company’s market cap of over $4.5 trillion. It represented an increase in […] The post Fable: The CEO Who Created Value appeared first on Electronics Weekly .",
-    "published": "2026-12-17T14:21:23+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
@@ -171,15 +126,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "DigiKey premieres three-part Aerospace and Exploration video series",
-    "source": "Electronics Weekly",
-    "snippet": "DigiKey is releasing a new video series, Aerospace and Exploration, covering the technologies driving developments in aerospace, defence and satellite communications. The series – which is sponsored by by Qorvo, […] The post DigiKey premieres three-part Aerospace and Exploration video series appeare",
-    "published": "2026-12-17T11:54:41+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal",
     "source": "EE Times",
     "snippet": "Micron will produce LPDDR5X memory chips for Apple’s in-house cellular modems at its Virginia fab. The post Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal appeared first on EE Times .",
@@ -195,15 +141,6 @@
     "published": "2026-12-17T10:23:34+00:00",
     "authors": "Honeywell, Arrow Electronics",
     "link": "https://www.eetimes.com/simplifying-sensor-selection-accelerating-design-and-enabling-smarter-applications/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S)",
-    "source": "EE Times",
-    "snippet": "Join this webinar to explore how NXP is helping advance building automation with its next-generation Single Pair Ethernet solution. The post Building Smarter, More Secure Automation Networks with Single Pair Ethernet (10BASE-T1S) appeared first on EE Times .",
-    "published": "2026-12-17T10:04:28+00:00",
-    "authors": "Arrow Electronics, NXP",
-    "link": "https://www.eetimes.com/building-smarter-more-secure-automation-networks-with-single-pair-ethernet-10base-t1s/",
     "category": "EE Times 行业新闻"
   },
   {
@@ -276,24 +213,6 @@
     "published": "2026-12-16T13:00:28+00:00",
     "authors": "Brian Dipert",
     "link": "https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "3 IP questions CPO designers should resolve before production",
-    "source": "EDN",
-    "snippet": "Here are three typical questions regarding IP use in co-packaged optics (CPO) that design teams must answer sooner than later. The post 3 IP questions CPO designers should resolve before production appeared first on EDN .",
-    "published": "2026-12-16T10:49:42+00:00",
-    "authors": "Stephen J. Kudla",
-    "link": "https://www.edn.com/3-ip-questions-cpo-designers-should-resolve-before-production/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "What to consider before committing to an SoC architecture",
-    "source": "EDN",
-    "snippet": "Connecting IP blocks within an SoC introduces interactions that must be checked for address-mapping and coherence issues. The post What to consider before committing to an SoC architecture appeared first on EDN .",
-    "published": "2026-12-15T14:32:17+00:00",
-    "authors": "Andy Nightingale",
-    "link": "https://www.edn.com/what-to-consider-before-committing-to-an-soc-architecture/",
     "category": "EDN 电子设计新闻"
   },
   {
@@ -637,15 +556,6 @@
     "authors": "Dina Genkina",
     "link": "https://spectrum.ieee.org/optical-computing-ai",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Understand How Satellite Links Shape IoT Device Design and Testing",
-    "source": "IEEE Spectrum",
-    "snippet": "How 3GPP Releases 15, 16, and 17 brought satellite access into 5G NR, NB-IoT, and eMTC. Why satellite links suit IoT devices that send small, infrequent, and delay-tolerant messages. Where non-terrestrial networks (NTN) add value, including asset tracking, agriculture, public safety, and offshore op",
-    "published": "2026-11-17T11:00:04+00:00",
-    "authors": "Anritsu",
-    "link": "https://content.knowledgehub.wiley.com/5g-nr-ntn-design-and-test-challenges-for-satellite-connected-iot/",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "Advanced Metrology for Defect Detection, Tool Health, and Semiconductor Yield Enhancement",
