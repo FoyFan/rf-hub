@@ -1,5 +1,14 @@
 [
   {
+    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $10",
+    "published": "2026-12-19T14:00:01+00:00",
+    "authors": "Lucas Laursen",
+    "link": "https://spectrum.ieee.org/california-deepfake-law",
+    "category": "计算 / 通信系统"
+  },
+  {
     "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
     "source": "EE Times",
     "snippet": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times .",
@@ -906,15 +915,6 @@
     "published": "2026-09-22T12:22:50+00:00",
     "authors": "CoolIT, an Ecolab Company",
     "link": "https://spectrum.ieee.org/fanless-liquid-cooled-ai-servers-coolit",
-    "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Nvidia Brings Generative AI to Video Game Lighting",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "On 1 September, Nvidia launched a new generative AI approach to rendering video game graphics that CEO Jensen Huang has previously hailed as a “GPT moment for graphics.” Instead of forcing graphics processors to calculate the material physics and lighting of virtual surfaces pixel-by-pixel to achiev",
-    "published": "2026-09-21T16:07:11+00:00",
-    "authors": "Stephen Cousins",
-    "link": "https://spectrum.ieee.org/neural-rendering-nvidia-dlss-5",
     "category": "计算 / 通信系统"
   },
   {
