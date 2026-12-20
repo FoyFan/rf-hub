@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Top 5 Computing Stories of 2026",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "If 2025 was the year AI learned to code, 2026 was the year the industry had to figure out how to deal with that reality. AI data centers shifted from mostly training new models to serving existing ones to users, forcing a re-design of the chips, memory, and data center hardware. Top-of-the-line AI c",
+    "published": "2026-12-20T14:00:02+00:00",
+    "authors": "Dina Genkina",
+    "link": "https://spectrum.ieee.org/top-computing-news-stories-2026",
+    "category": "计算 / 通信系统"
+  },
+  {
     "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
     "source": "IEEE Spectrum",
     "snippet": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $10",
@@ -907,15 +916,6 @@
     "authors": "Rachel Berkowitz",
     "link": "https://spectrum.ieee.org/ultrafast-lasers-europe",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "The Future Is Fanless: 100% Heat Capture for Liquid Cooled AI Servers",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "This article is brought to you by CoolIT, an Ecolab Company . Beyond 250 kW a server rack can no longer be cooled by a hybrid approach of liquid and air. At this density a 70/30 liquid-air split leaves 75 kW of air load. The air cooling system needed to move it brings cost and complexity few operato",
-    "published": "2026-09-22T12:22:50+00:00",
-    "authors": "CoolIT, an Ecolab Company",
-    "link": "https://spectrum.ieee.org/fanless-liquid-cooled-ai-servers-coolit",
-    "category": "计算 / 通信系统"
   },
   {
     "title": "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
