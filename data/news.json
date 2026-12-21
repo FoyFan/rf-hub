@@ -1,5 +1,68 @@
 [
   {
+    "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
+    "source": "EE Times",
+    "snippet": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .",
+    "published": "2026-12-21T07:01:06+00:00",
+    "authors": "Majeed Ahmad",
+    "link": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Founders Fund backs Vertical $15m seed round",
+    "source": "Electronics Weekly",
+    "snippet": "Vertical, a London AI company, came out of stealth on 17 December 2026 with about $15 million in seed money. Founders Fund, Peter Thiel’s VC unit, led the round alongside […] The post Founders Fund backs Vertical $15m seed round appeared first on Electronics Weekly .",
+    "published": "2026-12-21T06:14:12+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/founders-fund-backs-vertical-15m-seed-round-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Renesas buys Aras for $2.25bn",
+    "source": "Electronics Weekly",
+    "snippet": "Renesas is to buy Aras – a U.S.-based provider of product lifecycle management (PLM) and digital thread solutions. Aras’ flagship platform, Aras Innovator, provides configurable applications and workflows for managing […] The post Renesas buys Aras for $2.25bn appeared first on Electronics Weekly .",
+    "published": "2026-12-21T06:12:59+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/renesas-buys-aras-for-2-25bn-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "81% QoQ rise for top ten fabless companies",
+    "source": "Electronics Weekly",
+    "snippet": "Q3 revenue of the top ten fabless IC design houses grew 81% to $168.57 billion, says TrendForce. NVIDIA saw revenue grow 104% to $109.08 billion bringing its share of the […] The post 81% QoQ rise for top ten fabless companies appeared first on Electronics Weekly .",
+    "published": "2026-12-21T06:08:05+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/81-qoq-rise-for-top-ten-fabless-companies-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "65% semi growth in 2027, says IDC",
+    "source": "Electronics Weekly",
+    "snippet": "IDC forecasts that global semiconductor revenue will grow a 65% in 2027, heading straight for a record US$2.9 trillion. IDC predicts the global semiconductor market will show the following ten […] The post 65% semi growth in 2027, says IDC appeared first on Electronics Weekly .",
+    "published": "2026-12-21T06:07:36+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/65-semi-growth-in-2027-says-idc-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Analogue-output isolation amplifiers for motor drive systems",
+    "source": "Electronics Weekly",
+    "snippet": "Toshiba has introduced the DCA121x02 series of analogue-output isolation amplifiers for motor drive systems in industrial equipment, including servo amplifiers and industrial robots. The DCA121002 and DCA121102 enable low-noise current […] The post Analogue-output isolation amplifiers for motor driv",
+    "published": "2026-12-21T06:06:43+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/products/analogue-linear-mixed-signal-ics/analogue-output-isolation-amplifiers-for-motor-drive-systems-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Ed Sees Opportunity In The Threat-Fest",
+    "source": "Electronics Weekly",
+    "snippet": "Another day another warning of horrors to come – it seems like everyone is queueing up to give vague warnings of undefined catastrophic events, Ed confides to his diary. I […] The post Ed Sees Opportunity In The Threat-Fest appeared first on Electronics Weekly .",
+    "published": "2026-12-21T01:10:08+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-spots-an-opportunity-in-the-threat-fest-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "The Top 5 Computing Stories of 2026",
     "source": "IEEE Spectrum 计算",
     "snippet": "If 2025 was the year AI learned to code, 2026 was the year the industry had to figure out how to deal with that reality. AI data centers shifted from mostly training new models to serving existing ones to users, forcing a re-design of the chips, memory, and data center hardware. Top-of-the-line AI c",
@@ -135,33 +198,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "Eicedriver 650V half-bridge gate driver ICs",
-    "source": "Electronics Weekly",
-    "snippet": "Infineon has introduced two EiceDRIVER 650V half-bridge gate driver ICs for IGBTs, silicon MOSFETs and CoolSiC MOSFETs. The devices are the industry’s first 650V half-bridge gate driver ICs to integrate […] The post Eicedriver 650V half-bridge gate driver ICs appeared first on Electronics Weekly .",
-    "published": "2026-12-18T06:03:22+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/products/eicedriver-650v-half-bridge-gate-driver-ics-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Innexis ANA now on Google Cloud",
-    "source": "Electronics Weekly",
-    "snippet": "Siemens has announced that Innexis Architecture Native Acceleration (ANA) software now supports deployment on Google Cloud, enabling earlier software development and validation for physical AI systems including SDVs, robotics and […] The post Innexis ANA now on Google Cloud appeared first on Electro",
-    "published": "2026-12-18T06:02:13+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/innexis-ana-now-on-google-cloud-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Who The F. is Alice?",
-    "source": "Electronics Weekly",
-    "snippet": "The US Congress is apparently very keen to find out the answer to this question. US Commerce Secretary Howard Lutnick says he expects Jensen’s inamorata Alice Huang to be indicted […] The post Who The F. is Alice? appeared first on Electronics Weekly .",
-    "published": "2026-12-18T01:01:38+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "The Backside of Future Chips Will Do More Than Deliver Power",
     "source": "IEEE Spectrum 半导体",
     "snippet": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Electron Devices Meeting in San Francisco, researchers discussed early research that shows the potential of this promising idea. For the past year, Intel Foundry ha",
@@ -198,24 +234,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Silanna sampling its FirePower Octane laser-firing chipset for LiDAR",
-    "source": "Electronics Weekly",
-    "snippet": "Silanna is sampling its FirePower Octane, a matched laser-firing chipset for high-performance multi-channel LiDAR arrays. It targets time-of-flight ranging systems based on either VCSEL or EEL lasers. The company highlights […] The post Silanna sampling its FirePower Octane laser-firing chipset for ",
-    "published": "2026-12-17T15:23:19+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Micron to spend $25bn on HBM packaging plant in New York",
-    "source": "Electronics Weekly",
-    "snippet": "Micron plans to invest $25bn to build its first US advanced packaging site for HBM products at Marcy, New York, including packaging R&D and high-volume manufacturing. At full build out, […] The post Micron to spend $25bn on HBM packaging plant in New York appeared first on Electronics Weekly .",
-    "published": "2026-12-17T15:13:11+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "De-Risk Electronics Design with Material Characterization",
     "source": "EE Times",
     "snippet": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia",
@@ -223,15 +241,6 @@
     "authors": "Waters Materials Sciences",
     "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Fable: The CEO Who Created Value",
-    "source": "Electronics Weekly",
-    "snippet": "There was once a tech CEO who, in his 15 year tenure, presided over a rise in the company’s market cap of over $4.5 trillion. It represented an increase in […] The post Fable: The CEO Who Created Value appeared first on Electronics Weekly .",
-    "published": "2026-12-17T14:21:23+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
@@ -258,15 +267,6 @@
     "published": "2026-12-17T14:00:00+00:00",
     "authors": "BIWIN STORAGE TECHNOLOGY CO., LTD.",
     "link": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "ASI Powering Implantable Medical Devices with Ultra-low-power ASICs",
-    "source": "EE Times",
-    "snippet": "ASI develops ultra-low-power mixed-signal ASICs for implantable devices that must operate reliably for decades. The post ASI Powering Implantable Medical Devices with Ultra-low-power ASICs appeared first on EE Times .",
-    "published": "2026-12-17T14:00:00+00:00",
-    "authors": "Stephen Las Marias",
-    "link": "https://www.eetimes.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/",
     "category": "EE Times 行业新闻"
   },
   {
