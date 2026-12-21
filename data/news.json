@@ -1,5 +1,167 @@
 [
   {
+    "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+    "source": "EE Times",
+    "snippet": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half. The post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times .",
+    "published": "2026-12-21T16:19:49+00:00",
+    "authors": "News Desk",
+    "link": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "The Top 6 Tech Policy Stories of 2026",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address i",
+    "published": "2026-12-21T16:00:02+00:00",
+    "authors": "Lucas Laursen",
+    "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
+    "title": "Link the Supply Chain for Shared Resilience",
+    "source": "EE Times",
+    "snippet": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhibitors from around the world took part in a packed program of high-quality events. Discussions spann",
+    "published": "2026-12-21T15:30:45+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Smarter Chip for A Clearer View Ahead",
+    "source": "EE Times",
+    "snippet": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, tech",
+    "published": "2026-12-21T15:15:20+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+    "source": "IEEE Spectrum",
+    "snippet": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory i",
+    "published": "2026-12-21T15:00:02+00:00",
+    "authors": "Matthew S. Smith",
+    "link": "https://spectrum.ieee.org/chinese-memory-industry",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory i",
+    "published": "2026-12-21T15:00:02+00:00",
+    "authors": "Matthew S. Smith",
+    "link": "https://spectrum.ieee.org/chinese-memory-industry",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
+    "title": "Should We Join The AI Race? Or Not?",
+    "source": "Electronics Weekly",
+    "snippet": "One of the main arguments against AI regulation is the fear that rules and guardrails would slow down AI development and put domestic AI labs and tech companies at a […] The post Should We Join The AI Race? Or Not? appeared first on Electronics Weekly .",
+    "published": "2026-12-21T14:30:17+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/should-we-join-the-ai-race-or-not-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "GPX10 Pro makes continuous safety intelligence practical for wearable health monitor",
+    "source": "Electronics Weekly",
+    "snippet": "MAI is an AI-powered, screenless wrist-worn wearable that can continuously monitor health while providing a safety layer that remains available when needed most, write Saharsh Singhania and Nithin Jetty. Wearable technology […] The post GPX10 Pro makes continuous safety intelligence practical for we",
+    "published": "2026-12-21T14:00:42+00:00",
+    "authors": "EW Staff",
+    "link": "https://www.electronicsweekly.com/news/business/gpx10-pro-makes-continuous-safety-intelligence-practical-for-wearable-health-monitor-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Companies Race to Make Their Cochlear Implants Invisible",
+    "source": "IEEE Spectrum",
+    "snippet": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss.",
+    "published": "2026-12-21T14:00:01+00:00",
+    "authors": "Edd Gent",
+    "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Charging Infrastructure: The Key to the Next Phase of Industrial Electrification",
+    "source": "EE Times",
+    "snippet": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments. The post Charging Infrastructure: The Key to the Next Phase of Industrial Electrification appeared first on EE Times .",
+    "published": "2026-12-21T14:00:00+00:00",
+    "authors": "Delta Electronics, Inc.",
+    "link": "https://www.eetimes.com/charging-infrastructure-the-key-to-the-next-phase-of-industrial-electrification/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth",
+    "source": "EE Times",
+    "snippet": "Agentic AI can accelerate silicon and system engineering, but trusted EDA and physics solvers remain the ground truth. The post Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth appeared first on EE Times .",
+    "published": "2026-12-21T13:05:07+00:00",
+    "authors": "Shankar Krishnamoorthy",
+    "link": "https://www.eetimes.com/agentic-ai-in-silicon-and-systems-engineering-multiple-paths-one-ground-truth/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Analyzing an auto adapter with an unsanctioned video factor",
+    "source": "EDN",
+    "snippet": "Android Auto and CarPlay adapters aren’t supposed to play video when the vehicle is in motion. But this device gets around the restriction. The post Analyzing an auto adapter with an unsanctioned video factor appeared first on EDN .",
+    "published": "2026-12-21T13:00:24+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/analyzing-an-auto-adapter-with-an-unsanctioned-video-factor/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applications",
+    "source": "Electronics Weekly",
+    "snippet": "Imec and its industrial partners have presented high-voltage FinFET devices that deliver on the key metrics for 3D NAND flash peripheral applications: >30V off-state breakdown voltage, high drive current per […] The post Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applicat",
+    "published": "2026-12-21T12:08:24+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/imec-hv-finfet-devices-with-the-key-metrics-for-3d-nand-flash-peripheral-applications-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
+    "source": "Electronics Weekly",
+    "snippet": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
+    "published": "2026-12-21T12:01:02+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "SIM9650W module targets intelligent edge devices",
+    "source": "Electronics Weekly",
+    "snippet": "SIMCom is introducing its SIM9650W, an AI smart module designed to bridge the gap between complex data processing and wireless communication. Powered by the Qualcomm QCS6490 platform, and running Android […] The post SIM9650W module targets intelligent edge devices appeared first on Electronics Week",
+    "published": "2026-12-21T11:18:27+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/sim9650w-module-targets-intelligent-edge-devices-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Collapse of part of Nscale datacentre",
+    "source": "Electronics Weekly",
+    "snippet": "Nscale, the london neocloud with Nick Clegg on the board, had part of the Monarch datacentre it was building in West Virginia collapse shortly before the company announced it was […] The post Collapse of part of Nscale datacentre appeared first on Electronics Weekly .",
+    "published": "2026-12-21T10:53:49+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/collapse-of-part-of-nscale-datatacentre-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Fundamentals first: Time-domain reflectometry (TDR)",
+    "source": "EDN",
+    "snippet": "TDR turns scope screen into a magic mirror, revealing hidden locations of every bad connector, kink, and impedance mismatch. The post Fundamentals first: Time-domain reflectometry (TDR) appeared first on EDN .",
+    "published": "2026-12-21T10:21:00+00:00",
+    "authors": "T. K. Hareendran",
+    "link": "https://www.edn.com/fundamentals-first-time-domain-reflectometry-tdr/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Thales Alenia studies HERAS satellite communications system for ESA",
+    "source": "Electronics Weekly",
+    "snippet": "Thales Alenia Space has been chosen by the European Space Agency (ESA) to conduct a study related to HERAS (High-altitude Elliptical Resilient Access satellite System). This is a satellite architecture […] The post Thales Alenia studies HERAS satellite communications system for ESA appeared first on",
+    "published": "2026-12-21T10:16:53+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/thales-alenia-studies-heras-satellite-communications-for-esa-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
     "source": "EE Times",
     "snippet": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .",
@@ -11,7 +173,7 @@
   {
     "title": "Founders Fund backs Vertical $15m seed round",
     "source": "Electronics Weekly",
-    "snippet": "Vertical, a London AI company, came out of stealth on 17 December 2026 with about $15 million in seed money. Founders Fund, Peter Thiel’s VC unit, led the round alongside […] The post Founders Fund backs Vertical $15m seed round appeared first on Electronics Weekly .",
+    "snippet": "Vertical, a London AI company, came out of stealth on 17 December 2026 with about $15m in seed money. Founders Fund, Peter Thiel’s venture capital unit, led the round alongside […] The post Founders Fund backs Vertical $15m seed round appeared first on Electronics Weekly .",
     "published": "2026-12-21T06:14:12+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/founders-fund-backs-vertical-15m-seed-round-2026-12/",
@@ -20,46 +182,19 @@
   {
     "title": "Renesas buys Aras for $2.25bn",
     "source": "Electronics Weekly",
-    "snippet": "Renesas is to buy Aras – a U.S.-based provider of product lifecycle management (PLM) and digital thread solutions. Aras’ flagship platform, Aras Innovator, provides configurable applications and workflows for managing […] The post Renesas buys Aras for $2.25bn appeared first on Electronics Weekly .",
+    "snippet": "Renesas is to buy Aras – a US-based provider of product lifecycle management (PLM) and digital thread solutions. Aras’ flagship platform, Aras Innovator, provides configurable applications and workflows for managing […] The post Renesas buys Aras for $2.25bn appeared first on Electronics Weekly .",
     "published": "2026-12-21T06:12:59+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/renesas-buys-aras-for-2-25bn-2026-12/",
     "category": "电子周刊"
   },
   {
-    "title": "81% QoQ rise for top ten fabless companies",
+    "title": "QoQ rise of 81% for top 10 fabless companies",
     "source": "Electronics Weekly",
-    "snippet": "Q3 revenue of the top ten fabless IC design houses grew 81% to $168.57 billion, says TrendForce. NVIDIA saw revenue grow 104% to $109.08 billion bringing its share of the […] The post 81% QoQ rise for top ten fabless companies appeared first on Electronics Weekly .",
+    "snippet": "Q3 revenue of the top 10 fabless IC design houses grew 81% to $168.57bn, says TrendForce. Nvidia saw revenue grow 104% to $109.08bn, bringing its share of the top 10 […] The post QoQ rise of 81% for top 10 fabless companies appeared first on Electronics Weekly .",
     "published": "2026-12-21T06:08:05+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/81-qoq-rise-for-top-ten-fabless-companies-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "65% semi growth in 2027, says IDC",
-    "source": "Electronics Weekly",
-    "snippet": "IDC forecasts that global semiconductor revenue will grow a 65% in 2027, heading straight for a record US$2.9 trillion. IDC predicts the global semiconductor market will show the following ten […] The post 65% semi growth in 2027, says IDC appeared first on Electronics Weekly .",
-    "published": "2026-12-21T06:07:36+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/65-semi-growth-in-2027-says-idc-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Analogue-output isolation amplifiers for motor drive systems",
-    "source": "Electronics Weekly",
-    "snippet": "Toshiba has introduced the DCA121x02 series of analogue-output isolation amplifiers for motor drive systems in industrial equipment, including servo amplifiers and industrial robots. The DCA121002 and DCA121102 enable low-noise current […] The post Analogue-output isolation amplifiers for motor driv",
-    "published": "2026-12-21T06:06:43+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/products/analogue-linear-mixed-signal-ics/analogue-output-isolation-amplifiers-for-motor-drive-systems-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Ed Sees Opportunity In The Threat-Fest",
-    "source": "Electronics Weekly",
-    "snippet": "Another day another warning of horrors to come – it seems like everyone is queueing up to give vague warnings of undefined catastrophic events, Ed confides to his diary. I […] The post Ed Sees Opportunity In The Threat-Fest appeared first on Electronics Weekly .",
-    "published": "2026-12-21T01:10:08+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-spots-an-opportunity-in-the-threat-fest-2026-12/",
     "category": "电子周刊"
   },
   {
@@ -135,15 +270,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Worries About UMTS",
-    "source": "Electronics Weekly",
-    "snippet": "30 years ago senior mobile phone executives were worrying about the problems ahead in creating a global standard out of the third generation digital mobile phone proposal UMTS. “To have […] The post Worries About UMTS appeared first on Electronics Weekly .",
-    "published": "2026-12-18T14:22:24+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/worries-about-umts-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Why Tonga Is Betting on Underwater Volcano Power",
     "source": "IEEE Spectrum",
     "snippet": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to someth",
@@ -171,33 +297,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "DRAM spot price continues to fall",
-    "source": "Electronics Weekly",
-    "snippet": "Overall demand has shown no improvement, leaving the market without buying support, said TrendForce yesterday. ‘Most suppliers have stopped quoting proactively to wait and see how conditions develop, resulting in […] The post DRAM spot price continues to fall appeared first on Electronics Weekly .",
-    "published": "2026-12-18T06:15:55+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Datacentre building boom to last through 2027",
-    "source": "Electronics Weekly",
-    "snippet": "Q3 Datacentre Physical Infrastructure (DCPI) manufacturer revenues grew 39% YoY to $17.5 billion, says Dell’Oro, as demand for AI datacentre capacity shows no sign of softening. “Financial markets may be […] The post Datacentre building boom to last through 2027 appeared first on Electronics Weekly ",
-    "published": "2026-12-18T06:12:09+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Navitas and X-Fab to invest $100m in SiC by 2030",
-    "source": "Electronics Weekly",
-    "snippet": "Navitas Semiconductor, the power semiconductor specialist, and X‑FAB, the foundry company, are to invest $100 million by 2030 in SiC technology development and manufacturing capacity at X-Fab’s Lubbock Texas fab (pictured). […] The post Navitas and X-Fab to invest $100m in SiC by 2030 appeared first",
-    "published": "2026-12-18T06:05:46+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/navigate-and-x-fab-to-invest-100m-in-sic-by-2030-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "The Backside of Future Chips Will Do More Than Deliver Power",
     "source": "IEEE Spectrum 半导体",
     "snippet": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Electron Devices Meeting in San Francisco, researchers discussed early research that shows the potential of this promising idea. For the past year, Intel Foundry ha",
@@ -205,15 +304,6 @@
     "authors": "Katherine Bourzac",
     "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
-    "source": "EE Times",
-    "snippet": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS. The post STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI appeared first on EE Times .",
-    "published": "2026-12-17T19:10:12+00:00",
-    "authors": "Pat Brans",
-    "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Can thousands of slow optical links beat a few very fast ones?",
@@ -225,33 +315,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-    "source": "EE Times",
-    "snippet": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The post Nordic Plugs Into Edge AI’s Silent Revolution appeared first on EE Times .",
-    "published": "2026-12-17T15:30:09+00:00",
-    "authors": "Sally Ward-Foxton",
-    "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "De-Risk Electronics Design with Material Characterization",
-    "source": "EE Times",
-    "snippet": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits. Optimize processing and assembly conditions Streamline product development with informed materia",
-    "published": "2026-12-17T15:00:00+00:00",
-    "authors": "Waters Materials Sciences",
-    "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
-    "source": "EE Times",
-    "snippet": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust. The post Trust Makes AI Acceleration Possible in Semiconductor Engineering appeared first on EE Times .",
-    "published": "2026-12-17T14:15:00+00:00",
-    "authors": "Juan Rey, Jim Shiely",
-    "link": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
     "source": "IEEE Spectrum 半导体",
     "snippet": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry lead",
@@ -259,15 +322,6 @@
     "authors": "Jackie Snow",
     "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
-    "source": "EE Times",
-    "snippet": "Enabling the Next Wave of AI Computing: BIWIN Brings High-Bandwidth Memory and High-Density Storage to CES 2027 BIWIN, a leading provider of memory and storage solutions, will showcase its latest technologies at CES 2027, January 6-9 in Las Vegas, Nevada. At SP3404, Level 3, Venetian Expo, BIWIN wil",
-    "published": "2026-12-17T14:00:00+00:00",
-    "authors": "BIWIN STORAGE TECHNOLOGY CO., LTD.",
-    "link": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Smart doorbells: Their power-source and ringtone options (and death knells)",
@@ -315,15 +369,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Efinix expands FPGA lineup for edge AI",
-    "source": "EDN",
-    "snippet": "The Efinix Ti70 joins the Titanium Edge family of FPGAs, bringing low-power programmable logic to imaging, vision, and edge AI applications. The post Efinix expands FPGA lineup for edge AI appeared first on EDN .",
-    "published": "2026-12-16T19:34:52+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/efinix-expands-fpga-lineup-for-edge-ai/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
     "source": "IEEE Spectrum",
     "snippet": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Cha",
@@ -340,15 +385,6 @@
     "authors": "Rina Diane Caballar",
     "link": "https://spectrum.ieee.org/formal-verification-code",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers",
-    "source": "EDN",
-    "snippet": "In this class taught by Chef de Cuisine Woodward, we'll be cooking up theme-appropriate (?) circuits for the Design Ideas kitchen. The post Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers appeared first on EDN .",
-    "published": "2026-12-16T13:00:28+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -389,7 +425,7 @@
   {
     "title": "Humans Have Rights. Machines Do Not.",
     "source": "IEEE Spectrum",
-    "snippet": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments.",
+    "snippet": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a 14-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, ",
     "published": "2026-12-11T13:06:01+00:00",
     "authors": "Allison Stanger",
     "link": "https://spectrum.ieee.org/human-vs-machine-rights",
@@ -636,24 +672,6 @@
     "published": "2026-11-19T19:00:02+00:00",
     "authors": "Willie D. Jones",
     "link": "https://spectrum.ieee.org/ai-tools-for-rural-communities",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Why a Computer Scientist Thinks Superintelligence Won’t Happen",
-    "source": "IEEE Spectrum",
-    "snippet": "Many people were caught off guard this past summer when employees of one of the world’s leading AI companies began casually debating whether their products would lead to human extinction. It started when Anthropic researcher Jacob Coxon announced his resignation, warning that his employer and OpenAI",
-    "published": "2026-11-19T12:00:03+00:00",
-    "authors": "Cal Newport",
-    "link": "https://spectrum.ieee.org/ai-superintelligence-debate",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Build a Personal Brand to Help Employers Find You",
-    "source": "IEEE Spectrum",
-    "snippet": "This article is crossposted from IEEE Spectrum ’s careers newsletter. Sign up now to get insider tips, expert advice, and practical strategies, written i n partnership with tech career development company Parsity and delivered to your inbox for free! In one year, the number of developers working for",
-    "published": "2026-11-18T17:33:26+00:00",
-    "authors": "Brian Jenney",
-    "link": "https://spectrum.ieee.org/personal-branding-for-engineers",
     "category": "IEEE 综合新闻"
   },
   {
@@ -1032,24 +1050,6 @@
     "published": "2026-07-14T13:00:01+00:00",
     "authors": "Matthew S. Smith",
     "link": "https://spectrum.ieee.org/high-bandwidth-flash",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Stacking Chips Sideways Gives AI More Memory",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "GPUs and other big AI chips just can’t get enough memory. Today’s data center computers stack DRAM 12 dies high. But as memory makers try to build higher stacks to pack in more bits and bandwidth, experts worry this high bandwidth-memory (HBM) will trap enough heat to cook itself into oblivion. That",
-    "published": "2026-07-08T10:00:02+00:00",
-    "authors": "Samuel K. Moore",
-    "link": "https://spectrum.ieee.org/stacking-chips-sideways",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Brain-Inspired Light Sensor Could Speed AI Image Processing",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "A new type of imaging sensor inspired by the functioning of the human brain can detect light and store data at the same time. What’s more, the device can forget the data it no longer needs, paving the way for future breakthroughs in robotic-vision efficiency. Today’s digital cameras rely on compleme",
-    "published": "2026-07-07T13:00:01+00:00",
-    "authors": "Tereza Pultarova",
-    "link": "https://spectrum.ieee.org/hybrid-phototransistor",
     "category": "半导体 / RFIC / 射频器件"
   },
   {

@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "Analyzing an auto adapter with an unsanctioned video factor",
+      "source": "EDN",
+      "snippet": "Android Auto and CarPlay adapters aren’t supposed to play video when the vehicle is in motion. But this device gets around the restriction. The post Analyzing an auto adapter with an unsanctioned video factor appeared first on EDN .",
+      "published": "2026-12-21T13:00:24+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/analyzing-an-auto-adapter-with-an-unsanctioned-video-factor/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Fundamentals first: Time-domain reflectometry (TDR)",
+      "source": "EDN",
+      "snippet": "TDR turns scope screen into a magic mirror, revealing hidden locations of every bad connector, kink, and impedance mismatch. The post Fundamentals first: Time-domain reflectometry (TDR) appeared first on EDN .",
+      "published": "2026-12-21T10:21:00+00:00",
+      "authors": "T. K. Hareendran",
+      "link": "https://www.edn.com/fundamentals-first-time-domain-reflectometry-tdr/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "The FCC Is flipping the DC inverter supply chain",
       "source": "EDN",
       "snippet": "New rules block foreign inverters, but the deeper supply chain risk sits in the layers beneath them, writes Shaun Walsh, CMO at Peak Nano. The post The FCC Is flipping the DC inverter supply chain appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-16T19:35:36+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/defense-grade-fpga-shrinks-package-size/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Efinix expands FPGA lineup for edge AI",
-      "source": "EDN",
-      "snippet": "The Efinix Ti70 joins the Titanium Edge family of FPGAs, bringing low-power programmable logic to imaging, vision, and edge AI applications. The post Efinix expands FPGA lineup for edge AI appeared first on EDN .",
-      "published": "2026-12-16T19:34:52+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/efinix-expands-fpga-lineup-for-edge-ai/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers",
-      "source": "EDN",
-      "snippet": "In this class taught by Chef de Cuisine Woodward, we'll be cooking up theme-appropriate (?) circuits for the Design Ideas kitchen. The post Simple 60 Hz-referenced 1, 2, and 3 minute digital egg timers appeared first on EDN .",
-      "published": "2026-12-16T13:00:28+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/simple-60-hz-referenced-1-2-and-3-minute-digital-egg-timers/",
       "category": "EDN 电子设计新闻"
     }
   ]
