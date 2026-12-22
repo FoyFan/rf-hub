@@ -1,8 +1,62 @@
 [
   {
+    "title": "US Congress votes for tough tech export controls",
+    "source": "Electronics Weekly",
+    "snippet": "Yesterday, the US Congress approved the Export Control Modernization Act following a 331-0 majority in the House of Representatives. The Act was passed by the Senate on Sunday. The Act […] The post US Congress votes for tough tech export controls appeared first on Electronics Weekly .",
+    "published": "2026-12-22T06:16:46+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "TSMC unveils 1.4nm (A14) process",
+    "source": "Electronics Weekly",
+    "snippet": "TSMC’s 1.4nm (A14) process has a sub-0.017 µm² SRAM cell and full-node gains over N2 and targeted for 2028 volume production. Comparisons with N2: Speed (same powe) +10% to 15% […] The post TSMC unveils 1.4nm (A14) process appeared first on Electronics Weekly .",
+    "published": "2026-12-22T06:15:47+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Iran bans GTA6",
+    "source": "Electronics Weekly",
+    "snippet": "Iran’s Committee for Determining Instances of Criminal Content has banned the sale and distribution of Grand Theft Auto VI (GTA 6) citing concerns over violence and nudity. Reza Ahmadi, deputy […] The post Iran bans GTA6 appeared first on Electronics Weekly .",
+    "published": "2026-12-22T06:13:46+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/iran-bans-gta6-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "US to block Chinese car imports",
+    "source": "Electronics Weekly",
+    "snippet": "US car drivers will soon lose access to Chinese cars until at least 2042. The US Connected Vehicle Security Act was passed by 405 votes to 7 by the US […] The post US to block Chinese car imports appeared first on Electronics Weekly .",
+    "published": "2026-12-22T06:13:20+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/us-to-block-chinese-ev-imports-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Q3 vendor server revenue hits record $227.6bn",
+    "source": "Electronics Weekly",
+    "snippet": "Q3 vendor server revenue reached $227.6 billion, says IDC, overtaking the previous record high of $166.3 billion in Q2 2026 and representing a 97.3% YoY increase over the $115.4 billion […] The post Q3 vendor server revenue hits record $227.6bn appeared first on Electronics Weekly .",
+    "published": "2026-12-22T06:08:43+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/q3-vendor-server-revenue-hits-record-227-6bn-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Aussie airlines compelled to carry flight recorders",
+    "source": "Electronics Weekly",
+    "snippet": "AUSTRALIAN airlines are to be compelled to carry flight recorders. The Minister for Civil Aviation, Senator Paltridge, said that he believed Australia would be the – first country to require […] The post Aussie airlines compelled to carry flight recorders appeared first on Electronics Weekly .",
+    "published": "2026-12-22T01:01:50+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/aussie-airlines-to-carry-flight-recorders-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
     "source": "EE Times",
-    "snippet": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Pus",
+    "snippet": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border P",
     "published": "2026-12-21T23:00:00+00:00",
     "authors": "Gary Hilson",
     "link": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
@@ -72,6 +126,24 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
+    "title": "Should We Join The AI Race? Or Not?",
+    "source": "Electronics Weekly",
+    "snippet": "One of the main arguments against AI regulation is the fear that rules and guardrails would slow down AI development and put domestic AI labs and tech companies at a […] The post Should We Join The AI Race? Or Not? appeared first on Electronics Weekly .",
+    "published": "2026-12-21T14:30:17+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/should-we-join-the-ai-race-or-not-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "GPX10 Pro makes continuous safety intelligence practical for wearable health monitor",
+    "source": "Electronics Weekly",
+    "snippet": "MAI is an AI-powered, screenless wrist-worn wearable that can continuously monitor health while providing a safety layer that remains available when needed most, write Saharsh Singhania and Nithin Jetty. Wearable technology […] The post GPX10 Pro makes continuous safety intelligence practical for we",
+    "published": "2026-12-21T14:00:42+00:00",
+    "authors": "EW Staff",
+    "link": "https://www.electronicsweekly.com/news/business/gpx10-pro-makes-continuous-safety-intelligence-practical-for-wearable-health-monitor-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Companies Race to Make Their Cochlear Implants Invisible",
     "source": "IEEE Spectrum",
     "snippet": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss.",
@@ -106,6 +178,24 @@
     "authors": "Brian Dipert",
     "link": "https://www.edn.com/analyzing-an-auto-adapter-with-an-unsanctioned-video-factor/",
     "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applications",
+    "source": "Electronics Weekly",
+    "snippet": "Imec and its industrial partners have presented high-voltage FinFET devices that deliver on the key metrics for 3D NAND flash peripheral applications: >30V off-state breakdown voltage, high drive current per […] The post Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applicat",
+    "published": "2026-12-21T12:08:24+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/imec-hv-finfet-devices-with-the-key-metrics-for-3d-nand-flash-peripheral-applications-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
+    "source": "Electronics Weekly",
+    "snippet": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
+    "published": "2026-12-21T12:01:02+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Fundamentals first: Time-domain reflectometry (TDR)",
