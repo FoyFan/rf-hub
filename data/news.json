@@ -1,5 +1,23 @@
 [
   {
+    "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+    "source": "EE Times",
+    "snippet": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Pus",
+    "published": "2026-12-21T23:00:00+00:00",
+    "authors": "Gary Hilson",
+    "link": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+    "source": "IEEE Spectrum",
+    "snippet": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals",
+    "published": "2026-12-21T19:00:02+00:00",
+    "authors": "Abir Chermiti",
+    "link": "https://spectrum.ieee.org/career",
+    "category": "IEEE 综合新闻"
+  },
+  {
     "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
     "source": "EE Times",
     "snippet": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half. The post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times .",
@@ -54,24 +72,6 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
-    "title": "Should We Join The AI Race? Or Not?",
-    "source": "Electronics Weekly",
-    "snippet": "One of the main arguments against AI regulation is the fear that rules and guardrails would slow down AI development and put domestic AI labs and tech companies at a […] The post Should We Join The AI Race? Or Not? appeared first on Electronics Weekly .",
-    "published": "2026-12-21T14:30:17+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/should-we-join-the-ai-race-or-not-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "GPX10 Pro makes continuous safety intelligence practical for wearable health monitor",
-    "source": "Electronics Weekly",
-    "snippet": "MAI is an AI-powered, screenless wrist-worn wearable that can continuously monitor health while providing a safety layer that remains available when needed most, write Saharsh Singhania and Nithin Jetty. Wearable technology […] The post GPX10 Pro makes continuous safety intelligence practical for we",
-    "published": "2026-12-21T14:00:42+00:00",
-    "authors": "EW Staff",
-    "link": "https://www.electronicsweekly.com/news/business/gpx10-pro-makes-continuous-safety-intelligence-practical-for-wearable-health-monitor-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Companies Race to Make Their Cochlear Implants Invisible",
     "source": "IEEE Spectrum",
     "snippet": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss.",
@@ -108,42 +108,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applications",
-    "source": "Electronics Weekly",
-    "snippet": "Imec and its industrial partners have presented high-voltage FinFET devices that deliver on the key metrics for 3D NAND flash peripheral applications: >30V off-state breakdown voltage, high drive current per […] The post Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applicat",
-    "published": "2026-12-21T12:08:24+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/imec-hv-finfet-devices-with-the-key-metrics-for-3d-nand-flash-peripheral-applications-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-    "source": "Electronics Weekly",
-    "snippet": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-    "published": "2026-12-21T12:01:02+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "SIM9650W module targets intelligent edge devices",
-    "source": "Electronics Weekly",
-    "snippet": "SIMCom is introducing its SIM9650W, an AI smart module designed to bridge the gap between complex data processing and wireless communication. Powered by the Qualcomm QCS6490 platform, and running Android […] The post SIM9650W module targets intelligent edge devices appeared first on Electronics Week",
-    "published": "2026-12-21T11:18:27+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/sim9650w-module-targets-intelligent-edge-devices-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Collapse of part of Nscale datacentre",
-    "source": "Electronics Weekly",
-    "snippet": "Nscale, the london neocloud with Nick Clegg on the board, had part of the Monarch datacentre it was building in West Virginia collapse shortly before the company announced it was […] The post Collapse of part of Nscale datacentre appeared first on Electronics Weekly .",
-    "published": "2026-12-21T10:53:49+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/collapse-of-part-of-nscale-datatacentre-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Fundamentals first: Time-domain reflectometry (TDR)",
     "source": "EDN",
     "snippet": "TDR turns scope screen into a magic mirror, revealing hidden locations of every bad connector, kink, and impedance mismatch. The post Fundamentals first: Time-domain reflectometry (TDR) appeared first on EDN .",
@@ -151,15 +115,6 @@
     "authors": "T. K. Hareendran",
     "link": "https://www.edn.com/fundamentals-first-time-domain-reflectometry-tdr/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Thales Alenia studies HERAS satellite communications system for ESA",
-    "source": "Electronics Weekly",
-    "snippet": "Thales Alenia Space has been chosen by the European Space Agency (ESA) to conduct a study related to HERAS (High-altitude Elliptical Resilient Access satellite System). This is a satellite architecture […] The post Thales Alenia studies HERAS satellite communications system for ESA appeared first on",
-    "published": "2026-12-21T10:16:53+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/thales-alenia-studies-heras-satellite-communications-for-esa-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
@@ -171,36 +126,9 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Founders Fund backs Vertical $15m seed round",
-    "source": "Electronics Weekly",
-    "snippet": "Vertical, a London AI company, came out of stealth on 17 December 2026 with about $15m in seed money. Founders Fund, Peter Thiel’s venture capital unit, led the round alongside […] The post Founders Fund backs Vertical $15m seed round appeared first on Electronics Weekly .",
-    "published": "2026-12-21T06:14:12+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/founders-fund-backs-vertical-15m-seed-round-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Renesas buys Aras for $2.25bn",
-    "source": "Electronics Weekly",
-    "snippet": "Renesas is to buy Aras – a US-based provider of product lifecycle management (PLM) and digital thread solutions. Aras’ flagship platform, Aras Innovator, provides configurable applications and workflows for managing […] The post Renesas buys Aras for $2.25bn appeared first on Electronics Weekly .",
-    "published": "2026-12-21T06:12:59+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/renesas-buys-aras-for-2-25bn-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "QoQ rise of 81% for top 10 fabless companies",
-    "source": "Electronics Weekly",
-    "snippet": "Q3 revenue of the top 10 fabless IC design houses grew 81% to $168.57bn, says TrendForce. Nvidia saw revenue grow 104% to $109.08bn, bringing its share of the top 10 […] The post QoQ rise of 81% for top 10 fabless companies appeared first on Electronics Weekly .",
-    "published": "2026-12-21T06:08:05+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/81-qoq-rise-for-top-ten-fabless-companies-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "The Top 5 Computing Stories of 2026",
     "source": "IEEE Spectrum 计算",
-    "snippet": "If 2025 was the year AI learned to code, 2026 was the year the industry had to figure out how to deal with that reality. AI data centers shifted from mostly training new models to serving existing ones to users, forcing a re-design of the chips, memory, and data center hardware. Top-of-the-line AI c",
+    "snippet": "If 2025 was the year AI learned to code, 2026 was the year the industry had to figure out how to deal with that reality. AI data centers shifted from mostly training new models to serving existing ones to users, forcing a redesign of the chips, memory, and data center hardware. Top-of-the-line AI co",
     "published": "2026-12-20T14:00:02+00:00",
     "authors": "Dina Genkina",
     "link": "https://spectrum.ieee.org/top-computing-news-stories-2026",
@@ -286,15 +214,6 @@
     "authors": "Brian Dipert",
     "link": "https://www.edn.com/recursive-differential-equations/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
-    "source": "EE Times",
-    "snippet": "Quantum systems are starting to go from labs to the enterprise, and that's when CIOs start to care. The post IBM, IonQ Make the Case for Enterprise Quantum Computing appeared first on EE Times .",
-    "published": "2026-12-18T08:45:00+00:00",
-    "authors": "Pablo Valerio",
-    "link": "https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "The Backside of Future Chips Will Do More Than Deliver Power",
@@ -664,15 +583,6 @@
     "authors": "Harry Goldstein",
     "link": "https://spectrum.ieee.org/it-outage",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Community-Focused Academic Brings AI Tools to Colorado Farmers",
-    "source": "IEEE Spectrum",
-    "snippet": "Many farmers and ranchers in eastern Colorado are curious about artificial intelligence, but they don’t have a local tech-savvy person to show them how to use it. Xue “Alice” Dong has made that her job. Dong, an IEEE senior member, is an extension regional specialist with the Colorado State Universi",
-    "published": "2026-11-19T19:00:02+00:00",
-    "authors": "Willie D. Jones",
-    "link": "https://spectrum.ieee.org/ai-tools-for-rural-communities",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "These Engineers Are Cleaning Up Connected Cars’ Security Flaws",
