@@ -1,5 +1,104 @@
 [
   {
+    "title": "Rigol DM5068 Digital Multimeter measures smart manufacturing",
+    "source": "Electronics Weekly",
+    "snippet": "Saelig is distributing the Rigol DM5068 6½-Digit Digital Multimeter, built on Rigol’s DM5000 platform. It’s aimed at R&D, smart manufacturing, system integration, and new-energy applications. The DM5068 pairs 30 ppm […] The post Rigol DM5068 Digital Multimeter measures smart manufacturing appeared f",
+    "published": "2026-12-22T15:06:29+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/rigol-dm5068-digital-multimeter-measures-smart-manufacturing-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Warnings Mount",
+    "source": "Electronics Weekly",
+    "snippet": "Microsoft President Brad Smith warns that AI is slipping beyond human control as security experts struggle to keep up with the pace of AI advances. He cites multiple failures in […] The post Warnings Mount appeared first on Electronics Weekly .",
+    "published": "2026-12-22T14:30:44+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/warnings-mount-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit",
+    "source": "EE Times",
+    "snippet": "Mottronix is positioning its low-power Mott-RAM for in-memory computing at the edge rather than the data center. The post Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit appeared first on EE Times .",
+    "published": "2026-12-22T14:14:32+00:00",
+    "authors": "Gary Hilson",
+    "link": "https://www.eetimes.com/mottronix-taps-cea-leti-to-scale-mott-ram-to-1-mbit/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "AI’s Next New Thing Could Be an Old Idea",
+    "source": "IEEE Spectrum",
+    "snippet": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. Accor",
+    "published": "2026-12-22T14:00:01+00:00",
+    "authors": "Matthew Hutson",
+    "link": "https://spectrum.ieee.org/recurrent-neural-network",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "AI’s Next New Thing Could Be an Old Idea",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. Accor",
+    "published": "2026-12-22T14:00:01+00:00",
+    "authors": "Matthew Hutson",
+    "link": "https://spectrum.ieee.org/recurrent-neural-network",
+    "category": "计算 / 通信系统"
+  },
+  {
+    "title": "Maybe these walls can’t talk…but they can harvest energy",
+    "source": "EDN",
+    "snippet": "Energy harvesting takes on many interesting approaches, even if the actual yield is miniscule. Every little bit counts, right? The post Maybe these walls can’t talk…but they can harvest energy appeared first on EDN .",
+    "published": "2026-12-22T13:00:49+00:00",
+    "authors": "C aliou cisse",
+    "link": "https://www.edn.com/maybe-these-walls-cant-talkbut-they-can-harvest-energy/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "India’s Voter Roll Digitization Tests the Limits of Trust in Tech",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "Youth-led protests across India in recent months have focused on concerns about the integrity of the country’s recent voter roll revisions . Political parties have asked that the so-called Special Intensive Revision (SIR) be scrapped, and critics have claimed that the SIR is a ploy to disenfranchise",
+    "published": "2026-12-22T13:00:01+00:00",
+    "authors": "Ananya",
+    "link": "https://spectrum.ieee.org/india-sir-voter-rolls-algorithms",
+    "category": "计算 / 通信系统"
+  },
+  {
+    "title": "How storage design can reduce exposure to rising NAND costs",
+    "source": "Electronics Weekly",
+    "snippet": "When a qualified, lower-capacity eMMC device reaches end of life, manufacturers may have to buy more storage than their product needs, requiring them to weigh the higher component cost against […] The post How storage design can reduce exposure to rising NAND costs appeared first on Electronics Week",
+    "published": "2026-12-22T12:00:29+00:00",
+    "authors": "EW Staff",
+    "link": "https://www.electronicsweekly.com/news/business/how-storage-design-can-reduce-exposure-to-rising-nand-costs-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Imperial College London announces 2027 Robotics Summer School",
+    "source": "Electronics Weekly",
+    "snippet": "Imperial College London has announced the launch of its 2027 Robotics Summer School. The Imperial College Robotics Forum is again inviting students and early career researchers from around the world […] The post Imperial College London announces 2027 Robotics Summer School appeared first on Electron",
+    "published": "2026-12-22T11:37:31+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/design/stem/imperial-college-london-announces-2027-robotics-summer-school-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Dr Becky Smethurst wins BCS Society Medal 2026",
+    "source": "Electronics Weekly",
+    "snippet": "The winner of this year’s BCS Society Medal has been announced. Dr Becky Smethurst of the University of Oxford – an award-winning astrophysicist and creator of the very popular YouTube […] The post Dr Becky Smethurst wins BCS Society Medal 2026 appeared first on Electronics Weekly .",
+    "published": "2026-12-22T10:53:58+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/news/design/stem/dr-becky-smethurst-wins-bcs-society-medal-2026-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
+    "source": "EE Times",
+    "snippet": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW. The post PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery appeared first on EE Times .",
+    "published": "2026-12-22T08:55:46+00:00",
+    "authors": "Yashasvini Razdan",
+    "link": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "US Congress votes for tough tech export controls",
     "source": "Electronics Weekly",
     "snippet": "Yesterday, the US Congress approved the Export Control Modernization Act following a 331-0 majority in the House of Representatives. The Act was passed by the Senate on Sunday. The Act […] The post US Congress votes for tough tech export controls appeared first on Electronics Weekly .",
@@ -42,15 +141,6 @@
     "published": "2026-12-22T06:08:43+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/q3-vendor-server-revenue-hits-record-227-6bn-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Aussie airlines compelled to carry flight recorders",
-    "source": "Electronics Weekly",
-    "snippet": "AUSTRALIAN airlines are to be compelled to carry flight recorders. The Minister for Civil Aviation, Senator Paltridge, said that he believed Australia would be the – first country to require […] The post Aussie airlines compelled to carry flight recorders appeared first on Electronics Weekly .",
-    "published": "2026-12-22T01:01:50+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/aussie-airlines-to-carry-flight-recorders-2026-12/",
     "category": "电子周刊"
   },
   {
@@ -126,24 +216,6 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
-    "title": "Should We Join The AI Race? Or Not?",
-    "source": "Electronics Weekly",
-    "snippet": "One of the main arguments against AI regulation is the fear that rules and guardrails would slow down AI development and put domestic AI labs and tech companies at a […] The post Should We Join The AI Race? Or Not? appeared first on Electronics Weekly .",
-    "published": "2026-12-21T14:30:17+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/should-we-join-the-ai-race-or-not-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "GPX10 Pro makes continuous safety intelligence practical for wearable health monitor",
-    "source": "Electronics Weekly",
-    "snippet": "MAI is an AI-powered, screenless wrist-worn wearable that can continuously monitor health while providing a safety layer that remains available when needed most, write Saharsh Singhania and Nithin Jetty. Wearable technology […] The post GPX10 Pro makes continuous safety intelligence practical for we",
-    "published": "2026-12-21T14:00:42+00:00",
-    "authors": "EW Staff",
-    "link": "https://www.electronicsweekly.com/news/business/gpx10-pro-makes-continuous-safety-intelligence-practical-for-wearable-health-monitor-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Companies Race to Make Their Cochlear Implants Invisible",
     "source": "IEEE Spectrum",
     "snippet": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss.",
@@ -178,24 +250,6 @@
     "authors": "Brian Dipert",
     "link": "https://www.edn.com/analyzing-an-auto-adapter-with-an-unsanctioned-video-factor/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applications",
-    "source": "Electronics Weekly",
-    "snippet": "Imec and its industrial partners have presented high-voltage FinFET devices that deliver on the key metrics for 3D NAND flash peripheral applications: >30V off-state breakdown voltage, high drive current per […] The post Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applicat",
-    "published": "2026-12-21T12:08:24+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/imec-hv-finfet-devices-with-the-key-metrics-for-3d-nand-flash-peripheral-applications-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-    "source": "Electronics Weekly",
-    "snippet": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-    "published": "2026-12-21T12:01:02+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Fundamentals first: Time-domain reflectometry (TDR)",
@@ -252,15 +306,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Spain Creates One Semiconductor Company Every Month",
-    "source": "EE Times",
-    "snippet": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain. The post Spain Creates One Semiconductor Company Every Month appeared first on EE Times .",
-    "published": "2026-12-18T21:00:00+00:00",
-    "authors": "Pablo Valerio",
-    "link": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Powering Progress With Renewable Energy",
     "source": "IEEE Spectrum",
     "snippet": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arl",
@@ -268,15 +313,6 @@
     "authors": "Joanna Goodrich",
     "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "The Hidden Cost of Idle Qubits",
-    "source": "EE Times",
-    "snippet": "Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times .",
-    "published": "2026-12-18T16:44:45+00:00",
-    "authors": "Izhar Medalsy",
-    "link": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "The FCC Is flipping the DC inverter supply chain",
@@ -366,15 +402,6 @@
     "published": "2026-12-16T19:37:31+00:00",
     "authors": "Susan Nordyk",
     "link": "https://www.edn.com/ethernet-switch-links-multiple-pressure-scanners/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Defense-grade FPGA shrinks package size",
-    "source": "EDN",
-    "snippet": "Altera’s AGRW008 FPGA is the smallest device in the Agilex 9 Direct RF family for wideband RF computing in aerospace and defense systems. The post Defense-grade FPGA shrinks package size appeared first on EDN .",
-    "published": "2026-12-16T19:35:36+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/defense-grade-fpga-shrinks-package-size/",
     "category": "EDN 电子设计新闻"
   },
   {
@@ -649,15 +676,6 @@
   },
   {
     "title": "I Don’t Trust Visual Recordings Anymore. But One Day I Will Again",
-    "source": "IEEE Spectrum",
-    "snippet": "In March of this year, a flurry of emails and text messages from a half dozen reporters around the world disrupted my quiet Saturday morning. An Iranian news agency had aired a week-old video of what appeared to be a U.S.-made Tomahawk missile hitting a school. News reports claimed that the strike k",
-    "published": "2026-11-20T14:00:03+00:00",
-    "authors": "Hany Farid",
-    "link": "https://spectrum.ieee.org/fighting-back-against-deep-fakes",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "I Don’t Trust Visual Recordings Anymore. But One Day I Will Again",
     "source": "IEEE Spectrum 计算",
     "snippet": "In March of this year, a flurry of emails and text messages from a half dozen reporters around the world disrupted my quiet Saturday morning. An Iranian news agency had aired a week-old video of what appeared to be a U.S.-made Tomahawk missile hitting a school. News reports claimed that the strike k",
     "published": "2026-11-20T14:00:03+00:00",
@@ -900,15 +918,6 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
-    "title": "A Brief History of the Bloomberg Terminal",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "Financial markets have always relied on timely information, and the drive for timeliness has always adapted to the latest technology. From clipper ships transiting the oceans to telegraph wires connecting cities to fiber-optic cables conducting trades in microseconds , traders have embraced any adva",
-    "published": "2026-09-30T13:00:02+00:00",
-    "authors": "Allison Marsh",
-    "link": "https://spectrum.ieee.org/bloomberg-terminal",
-    "category": "计算 / 通信系统"
-  },
-  {
     "title": "Unveiling IC-STAR: Full-Flow Autonomy from Digital to Analog",
     "source": "IEEE Spectrum 半导体",
     "snippet": "Learn how engineers can shift from manually managing tools and handoffs to defining objectives and supervising AI-driven execution across the silicon development lifecycle. Key Takeaways Explore four critical technologies enabling silicon design autonomy Understand how autonomous AI accelerates comp",
@@ -916,15 +925,6 @@
     "authors": "ChipAgents",
     "link": "https://event.on24.com/wcc/r/5507421/A45CEFBA43BC7B2A43F265520AFDBA32",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Poetry for Engineers: The UI Designer’s Dream",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "My job is to translate dry and unrelenting code into a user interface of surpassing beauty. With my mouse, I roll one pixel after another up the vast anthill of the internet. My dream is to translate the visions of the holy ones into a communication protocol of universal wonderment. I want to launch",
-    "published": "2026-09-27T13:00:03+00:00",
-    "authors": "Ralph Earle",
-    "link": "https://spectrum.ieee.org/poetry-user-interface-design",
-    "category": "计算 / 通信系统"
   },
   {
     "title": "EU Tech Push Boosts Ultrafast Laser Startups",

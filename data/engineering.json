@@ -382,6 +382,15 @@
   ],
   "news": [
     {
+      "title": "Maybe these walls can’t talk…but they can harvest energy",
+      "source": "EDN",
+      "snippet": "Energy harvesting takes on many interesting approaches, even if the actual yield is miniscule. Every little bit counts, right? The post Maybe these walls can’t talk…but they can harvest energy appeared first on EDN .",
+      "published": "2026-12-22T13:00:49+00:00",
+      "authors": "C aliou cisse",
+      "link": "https://www.edn.com/maybe-these-walls-cant-talkbut-they-can-harvest-energy/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Analyzing an auto adapter with an unsanctioned video factor",
       "source": "EDN",
       "snippet": "Android Auto and CarPlay adapters aren’t supposed to play video when the vehicle is in motion. But this device gets around the restriction. The post Analyzing an auto adapter with an unsanctioned video factor appeared first on EDN .",
@@ -460,15 +469,6 @@
       "published": "2026-12-16T19:37:31+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/ethernet-switch-links-multiple-pressure-scanners/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Defense-grade FPGA shrinks package size",
-      "source": "EDN",
-      "snippet": "Altera’s AGRW008 FPGA is the smallest device in the Agilex 9 Direct RF family for wideband RF computing in aerospace and defense systems. The post Defense-grade FPGA shrinks package size appeared first on EDN .",
-      "published": "2026-12-16T19:35:36+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/defense-grade-fpga-shrinks-package-size/",
       "category": "EDN 电子设计新闻"
     }
   ]
