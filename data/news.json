@@ -1,5 +1,41 @@
 [
   {
+    "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
+    "source": "EE Times",
+    "snippet": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today. The post Vicfuse at electronica 2026: Powering the Future of Circuit Protection appeared first on EE Times .",
+    "published": "2026-12-22T20:02:17+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Solving Supply Chain Challenges",
+    "source": "EE Times",
+    "snippet": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times .",
+    "published": "2026-12-22T19:52:24+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/solving-supply-chain-challenges/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
+    "source": "EE Times",
+    "snippet": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times .",
+    "published": "2026-12-22T19:41:22+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus",
+    "source": "Electronics Weekly",
+    "snippet": "Cool. The first seven images from Nasa’s Nancy Grace Roman Space Telescope were recently beaming across London’s Piccadilly Circus. The DOOH (Digital Out of Home) screen, on the north-east side, […] The post Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus appeared first o",
+    "published": "2026-12-22T16:38:51+00:00",
+    "authors": "Alun Williams",
+    "link": "https://www.electronicsweekly.com/blogs/gadget-master/picture-of-the-day/picture-of-the-day-nasa-brings-the-universes-history-to-piccadilly-circus-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Rigol DM5068 Digital Multimeter measures smart manufacturing",
     "source": "Electronics Weekly",
     "snippet": "Saelig is distributing the Rigol DM5068 6½-Digit Digital Multimeter, built on Rigol’s DM5000 platform. It’s aimed at R&D, smart manufacturing, system integration, and new-energy applications. The DM5068 pairs 30 ppm […] The post Rigol DM5068 Digital Multimeter measures smart manufacturing appeared f",
@@ -135,15 +171,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "Q3 vendor server revenue hits record $227.6bn",
-    "source": "Electronics Weekly",
-    "snippet": "Q3 vendor server revenue reached $227.6 billion, says IDC, overtaking the previous record high of $166.3 billion in Q2 2026 and representing a 97.3% YoY increase over the $115.4 billion […] The post Q3 vendor server revenue hits record $227.6bn appeared first on Electronics Weekly .",
-    "published": "2026-12-22T06:08:43+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/q3-vendor-server-revenue-hits-record-227-6bn-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
     "source": "EE Times",
     "snippet": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border P",
@@ -234,15 +261,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth",
-    "source": "EE Times",
-    "snippet": "Agentic AI can accelerate silicon and system engineering, but trusted EDA and physics solvers remain the ground truth. The post Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth appeared first on EE Times .",
-    "published": "2026-12-21T13:05:07+00:00",
-    "authors": "Shankar Krishnamoorthy",
-    "link": "https://www.eetimes.com/agentic-ai-in-silicon-and-systems-engineering-multiple-paths-one-ground-truth/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Analyzing an auto adapter with an unsanctioned video factor",
     "source": "EDN",
     "snippet": "Android Auto and CarPlay adapters aren’t supposed to play video when the vehicle is in motion. But this device gets around the restriction. The post Analyzing an auto adapter with an unsanctioned video factor appeared first on EDN .",
@@ -259,15 +277,6 @@
     "authors": "T. K. Hareendran",
     "link": "https://www.edn.com/fundamentals-first-time-domain-reflectometry-tdr/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
-    "source": "EE Times",
-    "snippet": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm appeared first on EE Times .",
-    "published": "2026-12-21T07:01:06+00:00",
-    "authors": "Majeed Ahmad",
-    "link": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "The Top 5 Computing Stories of 2026",
@@ -295,15 +304,6 @@
     "authors": "Lucas Laursen",
     "link": "https://spectrum.ieee.org/california-deepfake-law",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
-    "source": "EE Times",
-    "snippet": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times .",
-    "published": "2026-12-19T01:00:00+00:00",
-    "authors": "Moshe Zalcberg",
-    "link": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Powering Progress With Renewable Energy",
@@ -344,7 +344,7 @@
   {
     "title": "The Backside of Future Chips Will Do More Than Deliver Power",
     "source": "IEEE Spectrum 半导体",
-    "snippet": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Electron Devices Meeting in San Francisco, researchers discussed early research that shows the potential of this promising idea. For the past year, Intel Foundry ha",
+    "snippet": "Today’s chips are getting congested. So why not flip the wafer over and double the available area? This week at the IEEE International Electron Devices Meeting in San Francisco, researchers discussed early research that shows the potential of this promising idea. For the past year, Intel Foundry has",
     "published": "2026-12-17T19:26:05+00:00",
     "authors": "Katherine Bourzac",
     "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
