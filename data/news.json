@@ -1,5 +1,23 @@
 [
   {
+    "title": "Top Ten PC Vendors In Q3",
+    "source": "Electronics Weekly",
+    "snippet": "Thanks to AGS Devices for this one – the top ten PC vendors in Q3 2026: Lenovo Lenovo HP Dell Apple Apple Asus Saver Microsoft Samsung MSI Huawei The post Top Ten PC Vendors In Q3 appeared first on Electronics Weekly .",
+    "published": "2026-12-23T01:02:11+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-pc-cendors-in-q3-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Four Giants and a Wedding",
+    "source": "EE Times",
+    "snippet": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Four Giants and a Wedding appeared first on EE Times .",
+    "published": "2026-12-23T01:00:00+00:00",
+    "authors": "Moshe Zalcberg",
+    "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
     "source": "EE Times",
     "snippet": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today. The post Vicfuse at electronica 2026: Powering the Future of Circuit Protection appeared first on EE Times .",
@@ -162,15 +180,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "US to block Chinese car imports",
-    "source": "Electronics Weekly",
-    "snippet": "US car drivers will soon lose access to Chinese cars until at least 2042. The US Connected Vehicle Security Act was passed by 405 votes to 7 by the US […] The post US to block Chinese car imports appeared first on Electronics Weekly .",
-    "published": "2026-12-22T06:13:20+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/us-to-block-chinese-ev-imports-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
     "source": "EE Times",
     "snippet": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border P",
@@ -250,15 +259,6 @@
     "authors": "Edd Gent",
     "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Charging Infrastructure: The Key to the Next Phase of Industrial Electrification",
-    "source": "EE Times",
-    "snippet": "Industrial electrification thrives, but energy infrastructure is now the critical constraint in automated environments. The post Charging Infrastructure: The Key to the Next Phase of Industrial Electrification appeared first on EE Times .",
-    "published": "2026-12-21T14:00:00+00:00",
-    "authors": "Delta Electronics, Inc.",
-    "link": "https://www.eetimes.com/charging-infrastructure-the-key-to-the-next-phase-of-industrial-electrification/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Analyzing an auto adapter with an unsanctioned video factor",
