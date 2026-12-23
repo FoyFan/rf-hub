@@ -1,5 +1,50 @@
 [
   {
+    "title": "Italy doubtful on backing EU-subsidised datacentre",
+    "source": "Electronics Weekly",
+    "snippet": "The future of an EU-subsidised datacentre in Italy is looking problematical as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by December […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly .",
+    "published": "2026-12-23T06:14:07+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Infineon secures 200mm SiC supply",
+    "source": "Electronics Weekly",
+    "snippet": "Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon’s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for […] The post Infineon secures 200mm SiC supply appeared first on Electronics Weekly ",
+    "published": "2026-12-23T06:09:11+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Japanese satellite to monitor killer satellites",
+    "source": "Electronics Weekly",
+    "snippet": "Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance […] The post Japanese satellite to monitor killer satellites appeared first on Electronics Weekly .",
+    "published": "2026-12-23T06:08:35+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Accelerated transition to PQC.",
+    "source": "Electronics Weekly",
+    "snippet": "AI advances have prompted cybersecurity authorities like the UK’s National Cyber Security Centre (NCSC), the U.S. National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information Security […] The post Accelerated transition to PQC. appeared first on Electronics Week",
+    "published": "2026-12-23T06:04:04+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Upgraded PQC certification for Marvell module",
+    "source": "Electronics Weekly",
+    "snippet": "The Marvell LiquidSecurity 2 (LS2) hardware security module (HSM) has been certified by the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms through its […] The post Upgraded PQC certification for Marvell module appeared first on Electronics",
+    "published": "2026-12-23T06:02:09+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Top Ten PC Vendors In Q3",
     "source": "Electronics Weekly",
     "snippet": "Thanks to AGS Devices for this one – the top ten PC vendors in Q3 2026: Lenovo Lenovo HP Dell Apple Apple Asus Saver Microsoft Samsung MSI Huawei The post Top Ten PC Vendors In Q3 appeared first on Electronics Weekly .",
@@ -126,24 +171,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "Imperial College London announces 2027 Robotics Summer School",
-    "source": "Electronics Weekly",
-    "snippet": "Imperial College London has announced the launch of its 2027 Robotics Summer School. The Imperial College Robotics Forum is again inviting students and early career researchers from around the world […] The post Imperial College London announces 2027 Robotics Summer School appeared first on Electron",
-    "published": "2026-12-22T11:37:31+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/design/stem/imperial-college-london-announces-2027-robotics-summer-school-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Dr Becky Smethurst wins BCS Society Medal 2026",
-    "source": "Electronics Weekly",
-    "snippet": "The winner of this year’s BCS Society Medal has been announced. Dr Becky Smethurst of the University of Oxford – an award-winning astrophysicist and creator of the very popular YouTube […] The post Dr Becky Smethurst wins BCS Society Medal 2026 appeared first on Electronics Weekly .",
-    "published": "2026-12-22T10:53:58+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/design/stem/dr-becky-smethurst-wins-bcs-society-medal-2026-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
     "source": "EE Times",
     "snippet": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW. The post PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery appeared first on EE Times .",
@@ -151,33 +178,6 @@
     "authors": "Yashasvini Razdan",
     "link": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "US Congress votes for tough tech export controls",
-    "source": "Electronics Weekly",
-    "snippet": "Yesterday, the US Congress approved the Export Control Modernization Act following a 331-0 majority in the House of Representatives. The Act was passed by the Senate on Sunday. The Act […] The post US Congress votes for tough tech export controls appeared first on Electronics Weekly .",
-    "published": "2026-12-22T06:16:46+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "TSMC unveils 1.4nm (A14) process",
-    "source": "Electronics Weekly",
-    "snippet": "TSMC’s 1.4nm (A14) process has a sub-0.017 µm² SRAM cell and full-node gains over N2 and targeted for 2028 volume production. Comparisons with N2: Speed (same powe) +10% to 15% […] The post TSMC unveils 1.4nm (A14) process appeared first on Electronics Weekly .",
-    "published": "2026-12-22T06:15:47+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Iran bans GTA6",
-    "source": "Electronics Weekly",
-    "snippet": "Iran’s Committee for Determining Instances of Criminal Content has banned the sale and distribution of Grand Theft Auto VI (GTA 6) citing concerns over violence and nudity. Reza Ahmadi, deputy […] The post Iran bans GTA6 appeared first on Electronics Weekly .",
-    "published": "2026-12-22T06:13:46+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/iran-bans-gta6-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
