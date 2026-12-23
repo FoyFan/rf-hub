@@ -382,6 +382,51 @@
   ],
   "news": [
     {
+      "title": "EVK explores programmable depth sensing in robots",
+      "source": "EDN",
+      "snippet": "A kit from Lumotive pairs optical beamforming with iToF depth sensing to evaluate programmable 3D sensing for autonomous robots. The post EVK explores programmable depth sensing in robots appeared first on EDN .",
+      "published": "2026-12-23T19:57:44+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/evk-explores-programmable-depth-sensing-in-robots/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Automotive detectors diagnose voltage faults",
+      "source": "EDN",
+      "snippet": "S-191F automotive voltage detectors from ABLIC monitor power-rail undervoltage and overvoltage conditions within defined voltage thresholds. The post Automotive detectors diagnose voltage faults appeared first on EDN .",
+      "published": "2026-12-23T19:57:06+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/automotive-detectors-diagnose-voltage-faults/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Four-channel IC consolidates power rail data",
+      "source": "EDN",
+      "snippet": "The AOZ73456QV four-channel IC from AOS simplifies power rail monitoring for AI servers, graphics cards, and notebooks. The post Four-channel IC consolidates power rail data appeared first on EDN .",
+      "published": "2026-12-23T19:54:58+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/four-channel-ic-consolidates-power-rail-data/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "GNSS chip brings low-power positioning to wearables",
+      "source": "EDN",
+      "snippet": "Synaptics’ SYN4780 dual-frequency GNSS IC brings precise positioning to wearables and other battery-powered devices. The post GNSS chip brings low-power positioning to wearables appeared first on EDN .",
+      "published": "2026-12-23T19:54:17+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/gnss-chip-brings-low-power-positioning-to-wearables/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "SECO extends Linux support for industrial devices",
+      "source": "EDN",
+      "snippet": "SECO has announced Clea OS 3.0, describing it as a major release of its embedded Linux operating system for industrial connected devices. The post SECO extends Linux support for industrial devices appeared first on EDN .",
+      "published": "2026-12-23T19:52:55+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/seco-extends-linux-support-for-industrial-devices/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Here’s another circuit that’s ESD diode conduction-reliant",
       "source": "EDN",
       "snippet": "An ON Semiconductor app note showcasing multi-mA input current also leverages the technique...big time, in fact. The post Here’s another circuit that’s ESD diode conduction-reliant appeared first on EDN .",
@@ -424,51 +469,6 @@
       "published": "2026-12-18T14:40:34+00:00",
       "authors": "Shaun Walsh",
       "link": "https://www.edn.com/the-fcc-is-flipping-the-dc-inverter-supply-chain/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Recursive differential equations",
-      "source": "EDN",
-      "snippet": "This analysis method is applicable to any circuit translatable into first-order differential equation(s), then placeable into a software loop. The post Recursive differential equations appeared first on EDN .",
-      "published": "2026-12-18T13:00:10+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/recursive-differential-equations/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Can thousands of slow optical links beat a few very fast ones?",
-      "source": "EDN",
-      "snippet": "Here is a closer look at architectural parallelism, physical engineering, manufacturing, and economics of AI-era optical connectivity. The post Can thousands of slow optical links beat a few very fast ones? appeared first on EDN .",
-      "published": "2026-12-17T16:58:09+00:00",
-      "authors": "Dr. Moh Kolbehdari",
-      "link": "https://www.edn.com/can-thousands-of-slow-optical-links-beat-a-few-very-fast-ones/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Smart doorbells: Their power-source and ringtone options (and death knells)",
-      "source": "EDN",
-      "snippet": "Merging new and legacy technology is a longstanding challenge. But a 16-V output transformer is a first timer for this engineer. The post Smart doorbells: Their power-source and ringtone options (and death knells) appeared first on EDN .",
-      "published": "2026-12-17T13:00:23+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/smart-doorbells-their-power-source-and-ringtone-options-and-death-knells/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Wi-Fi 7 SoCs add Bluetooth and GNSS",
-      "source": "EDN",
-      "snippet": "Talaria 7 SoCs from InnoPhase combine dual- or tri-band Wi-Fi 7 with Bluetooth 6.3 connectivity and software-defined GNSS. The post Wi-Fi 7 SoCs add Bluetooth and GNSS appeared first on EDN .",
-      "published": "2026-12-16T19:39:18+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/wi-fi-7-socs-add-bluetooth-and-gnss/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Micron samples automotive-grade LPDDR6",
-      "source": "EDN",
-      "snippet": "Micron’s automotive LPDDR6 memory uses its 1-gamma process to deliver high bandwidth and power efficiency for software-defined vehicles. The post Micron samples automotive-grade LPDDR6 appeared first on EDN .",
-      "published": "2026-12-16T19:38:34+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/micron-samples-automotive-grade-lpddr6/",
       "category": "EDN 电子设计新闻"
     }
   ]
