@@ -382,6 +382,15 @@
   ],
   "news": [
     {
+      "title": "Here’s another circuit that’s ESD diode conduction-reliant",
+      "source": "EDN",
+      "snippet": "An ON Semiconductor app note showcasing multi-mA input current also leverages the technique...big time, in fact. The post Here’s another circuit that’s ESD diode conduction-reliant appeared first on EDN .",
+      "published": "2026-12-23T13:00:42+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/heres-another-circuit-thats-esd-diode-conduction-reliant/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Maybe these walls can’t talk…but they can harvest energy",
       "source": "EDN",
       "snippet": "Energy harvesting takes on many interesting approaches, even if the actual yield is miniscule. Every little bit counts, right? The post Maybe these walls can’t talk…but they can harvest energy appeared first on EDN .",
@@ -460,15 +469,6 @@
       "published": "2026-12-16T19:38:34+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/micron-samples-automotive-grade-lpddr6/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Ethernet switch links multiple pressure scanners",
-      "source": "EDN",
-      "snippet": "Chell Instruments’ microDAQ-INT-8F connects up to eight 64-channel pressure scanners to simplify multipoint pressure measurements. The post Ethernet switch links multiple pressure scanners appeared first on EDN .",
-      "published": "2026-12-16T19:37:31+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/ethernet-switch-links-multiple-pressure-scanners/",
       "category": "EDN 电子设计新闻"
     }
   ]

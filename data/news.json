@@ -1,8 +1,71 @@
 [
   {
+    "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
+    "source": "EE Times",
+    "snippet": "Ever since Bluetooth® 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth® LE) has remained capped at 2 Mbps. After accounting for fixed overhead such as inter-frame space, packet headers, and acknowledgments, actual application throughput has hovered around 1.4 ",
+    "published": "2026-12-23T15:13:55+00:00",
+    "authors": "Telink",
+    "link": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Coal Use Rising",
+    "source": "Electronics Weekly",
+    "snippet": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly .",
+    "published": "2026-12-23T14:22:59+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Guarding the Planet from Solar Storms",
+    "source": "IEEE Spectrum",
+    "snippet": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be",
+    "published": "2026-12-23T14:00:01+00:00",
+    "authors": "Tereza Pultarova",
+    "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Here’s another circuit that’s ESD diode conduction-reliant",
+    "source": "EDN",
+    "snippet": "An ON Semiconductor app note showcasing multi-mA input current also leverages the technique...big time, in fact. The post Here’s another circuit that’s ESD diode conduction-reliant appeared first on EDN .",
+    "published": "2026-12-23T13:00:42+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/heres-another-circuit-thats-esd-diode-conduction-reliant/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
+    "source": "EE Times",
+    "snippet": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication. The post Canada’s FABrIC Funding Pushes Projects from Prototype to Production appeared first on EE Times .",
+    "published": "2026-12-23T13:00:00+00:00",
+    "authors": "Gary Hilson",
+    "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+    "source": "IEEE Spectrum",
+    "snippet": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enou",
+    "published": "2026-12-23T12:17:45+00:00",
+    "authors": "The Lee Company",
+    "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enou",
+    "published": "2026-12-23T12:17:45+00:00",
+    "authors": "The Lee Company",
+    "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+    "category": "计算 / 通信系统"
+  },
+  {
     "title": "Italy doubtful on backing EU-subsidised datacentre",
     "source": "Electronics Weekly",
-    "snippet": "The future of an EU-subsidised datacentre in Italy is looking problematical as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by December […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly .",
+    "snippet": "The future of an EU-subsidised datacentre in Italy is looking problematic as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by 31 […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly .",
     "published": "2026-12-23T06:14:07+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
@@ -27,9 +90,9 @@
     "category": "电子周刊"
   },
   {
-    "title": "Accelerated transition to PQC.",
+    "title": "Accelerated transition to PQC",
     "source": "Electronics Weekly",
-    "snippet": "AI advances have prompted cybersecurity authorities like the UK’s National Cyber Security Centre (NCSC), the U.S. National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information Security […] The post Accelerated transition to PQC. appeared first on Electronics Week",
+    "snippet": "AI advances have prompted cybersecurity authorities such as the UK’s National Cyber Security Centre (NCSC), the US National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information […] The post Accelerated transition to PQC appeared first on Electronics Weekly .",
     "published": "2026-12-23T06:04:04+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
@@ -162,15 +225,6 @@
     "category": "计算 / 通信系统"
   },
   {
-    "title": "How storage design can reduce exposure to rising NAND costs",
-    "source": "Electronics Weekly",
-    "snippet": "When a qualified, lower-capacity eMMC device reaches end of life, manufacturers may have to buy more storage than their product needs, requiring them to weigh the higher component cost against […] The post How storage design can reduce exposure to rising NAND costs appeared first on Electronics Week",
-    "published": "2026-12-22T12:00:29+00:00",
-    "authors": "EW Staff",
-    "link": "https://www.electronicsweekly.com/news/business/how-storage-design-can-reduce-exposure-to-rising-nand-costs-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
     "source": "EE Times",
     "snippet": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW. The post PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery appeared first on EE Times .",
@@ -214,24 +268,6 @@
     "authors": "Lucas Laursen",
     "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Link the Supply Chain for Shared Resilience",
-    "source": "EE Times",
-    "snippet": "SHENZHEN, China —The two-day International IC & Component Exhibition and Conference (IIC Shenzhen 2026) concluded successfully on December 10, 2026, at the Sheraton Shenzhen Futian Hotel. Leading exhibitors from around the world took part in a packed program of high-quality events. Discussions spann",
-    "published": "2026-12-21T15:30:45+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Smarter Chip for A Clearer View Ahead",
-    "source": "EE Times",
-    "snippet": "SHENZHEN, China —The International IC & Component Exhibition and Conference (IIC Shenzhen 2026), organized by AspenCore, a leading global media network in electronic technology, opened today at the Sheraton Shenzhen Futian Hotel. The two-day event features an annual innovation product showcase, tech",
-    "published": "2026-12-21T15:15:20+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/smarter-chip-for-a-clearer-view-ahead/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
@@ -393,15 +429,6 @@
     "published": "2026-12-16T19:38:34+00:00",
     "authors": "Susan Nordyk",
     "link": "https://www.edn.com/micron-samples-automotive-grade-lpddr6/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Ethernet switch links multiple pressure scanners",
-    "source": "EDN",
-    "snippet": "Chell Instruments’ microDAQ-INT-8F connects up to eight 64-channel pressure scanners to simplify multipoint pressure measurements. The post Ethernet switch links multiple pressure scanners appeared first on EDN .",
-    "published": "2026-12-16T19:37:31+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/ethernet-switch-links-multiple-pressure-scanners/",
     "category": "EDN 电子设计新闻"
   },
   {
@@ -648,24 +675,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
-    "source": "IEEE Spectrum",
-    "snippet": "The trajectory from researcher to top executive at a leading R&D organization doesn’t happen overnight. It took Anthony Vetro nearly 30 years to climb the corporate ladder at Mitsubishi Electric Research Laboratories , in Cambridge, Mass. He joined MERL in 1996, right out of college, and he has work",
-    "published": "2026-11-24T19:00:01+00:00",
-    "authors": "Kathy Pretz",
-    "link": "https://spectrum.ieee.org/mitsubishi-electric-research-lab-ceo",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
-    "source": "IEEE Spectrum",
-    "snippet": "What you will learn about: How 3GPP standards from Release 15 to Release 19 built the foundation of NR-NTN, and why NTN extends 5G coverage to oceans, rural regions, and disaster zones. How transparent and regenerative satellite payload architectures differ, and what each choice means for round trip",
-    "published": "2026-11-23T14:08:53+00:00",
-    "authors": "Rohde & Schwarz",
-    "link": "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/",
-    "category": "IEEE 综合新闻"
-  },
-  {
     "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
     "source": "IEEE Spectrum 半导体",
     "snippet": "Pat Gelsinger is familiar with the graveyard of failed memory technologies. “We haven’t had a new memory for three decades,” says the former Intel CEO. SRAM, DRAM, and flash memory still dominate. Gelsinger has witnessed the rise and fall of several potential alternatives—most recently Optane , Inte",
@@ -898,15 +907,6 @@
     "authors": "Knvul Sheikh",
     "link": "https://spectrum.ieee.org/anderon-quantum-fab",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "The U.S. Just Bet $1 Billion on Quantum Chip Manufacturing",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "The U.S. Department of Commerce has finalized a CHIPS and Science Act R&D award of up to $1 billion for Anderon, a quantum foundry IBM established earlier this year. The 16 September announcement backs a manufacturing service for IBM and other quantum-hardware developers. IBM is matching the award w",
-    "published": "2026-10-07T13:09:13+00:00",
-    "authors": "Knvul Sheikh",
-    "link": "https://spectrum.ieee.org/anderon-quantum-fab",
-    "category": "计算 / 通信系统"
   },
   {
     "title": "Engineering Multipole Resonances in Dielectric Metasurfaces for Transmission, Reflection, and Absorption Control",
