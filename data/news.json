@@ -1,5 +1,14 @@
 [
   {
+    "title": "What Do You Want to Build This Holiday?",
+    "source": "EE Times",
+    "snippet": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
+    "published": "2026-12-24T17:16:22+00:00",
+    "authors": "Moshe Zalcberg",
+    "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Post-quantum cryptography (PQC): A 2026 progress report",
     "source": "EDN",
     "snippet": "Hardware-based security chipmakers are accelerating the development of PQC-enabled silicon to counter AI-driven cybersecurity threats. The post Post-quantum cryptography (PQC): A 2026 progress report appeared first on EDN .",
@@ -276,15 +285,6 @@
     "published": "2026-12-22T19:41:22+00:00",
     "authors": "EE Times",
     "link": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit",
-    "source": "EE Times",
-    "snippet": "Mottronix is positioning its low-power Mott-RAM for in-memory computing at the edge rather than the data center. The post Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit appeared first on EE Times .",
-    "published": "2026-12-22T14:14:32+00:00",
-    "authors": "Gary Hilson",
-    "link": "https://www.eetimes.com/mottronix-taps-cea-leti-to-scale-mott-ram-to-1-mbit/",
     "category": "EE Times 行业新闻"
   },
   {
