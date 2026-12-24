@@ -1,5 +1,23 @@
 [
   {
+    "title": "European Tourism Out-Growing the Economy",
+    "source": "Electronics Weekly",
+    "snippet": "In spring 2020, hotels across the world had few guests, fewer bookings and no idea when, or if, business would ever return to the heights of 2019. Six years on, […] The post European Tourism Out-Growing the Economy appeared first on Electronics Weekly .",
+    "published": "2026-12-24T01:01:17+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/european-tourism-out-growing-the-economy-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+    "source": "EE Times",
+    "snippet": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
+    "published": "2026-12-23T23:00:00+00:00",
+    "authors": "Pat Brans",
+    "link": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "EVK explores programmable depth sensing in robots",
     "source": "EDN",
     "snippet": "A kit from Lumotive pairs optical beamforming with iToF depth sensing to evaluate programmable 3D sensing for autonomous robots. The post EVK explores programmable depth sensing in robots appeared first on EDN .",
@@ -216,15 +234,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "Warnings Mount",
-    "source": "Electronics Weekly",
-    "snippet": "Microsoft President Brad Smith warns that AI is slipping beyond human control as security experts struggle to keep up with the pace of AI advances. He cites multiple failures in […] The post Warnings Mount appeared first on Electronics Weekly .",
-    "published": "2026-12-22T14:30:44+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/warnings-mount-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit",
     "source": "EE Times",
     "snippet": "Mottronix is positioning its low-power Mott-RAM for in-memory computing at the edge rather than the data center. The post Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit appeared first on EE Times .",
@@ -295,15 +304,6 @@
     "authors": "Abir Chermiti",
     "link": "https://spectrum.ieee.org/career",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
-    "source": "EE Times",
-    "snippet": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half. The post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times .",
-    "published": "2026-12-21T16:19:49+00:00",
-    "authors": "News Desk",
-    "link": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "The Top 6 Tech Policy Stories of 2026",
