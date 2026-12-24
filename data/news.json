@@ -1,5 +1,68 @@
 [
   {
+    "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
+    "source": "EE Times",
+    "snippet": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
+    "published": "2026-12-24T09:00:00+00:00",
+    "authors": "Microchip Technology Inc.",
+    "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Renesas and Atom hook up for humanoid robot ICs",
+    "source": "Electronics Weekly",
+    "snippet": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+    "published": "2026-12-24T08:56:55+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "USA confronting electricity shortages",
+    "source": "Electronics Weekly",
+    "snippet": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+    "published": "2026-12-24T06:16:21+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "The role of MRSS in 6G",
+    "source": "Electronics Weekly",
+    "snippet": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+    "published": "2026-12-24T06:10:06+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Qubits running on photons",
+    "source": "Electronics Weekly",
+    "snippet": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+    "published": "2026-12-24T06:09:18+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "EPC in mass production of eGaN FET for power conversion applications",
+    "source": "Electronics Weekly",
+    "snippet": "Efficient Power Conversion (EPC) has announced the start of mass production of the EPC2375, a 100 V eGaN FET that for high-current power conversion applications, including AI data centre power […] The post EPC in mass production of eGaN FET for power conversion applications appeared first on Electro",
+    "published": "2026-12-24T06:09:15+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/epc-in-mass-production-for-versatile-egan-fet-for-power-conversion-applications-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Panmesia hooks up with AMD on CXL",
+    "source": "Electronics Weekly",
+    "snippet": "Panmnesia, the Korean CXL specialist, is to collaborate with AMD on CXL-based memory expansion for AI datacentres. The two companies will explore various opportunities for collaboration involving Panmnesia’s PCIe 6.4-CXL […] The post Panmesia hooks up with AMD on CXL appeared first on Electronics We",
+    "published": "2026-12-24T06:04:50+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/panmesia-hooks-up-with-amd-on-cxl-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "European Tourism Out-Growing the Economy",
     "source": "Electronics Weekly",
     "snippet": "In spring 2020, hotels across the world had few guests, fewer bookings and no idea when, or if, business would ever return to the heights of 2019. Six years on, […] The post European Tourism Out-Growing the Economy appeared first on Electronics Weekly .",
@@ -144,42 +207,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "Japanese satellite to monitor killer satellites",
-    "source": "Electronics Weekly",
-    "snippet": "Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance […] The post Japanese satellite to monitor killer satellites appeared first on Electronics Weekly .",
-    "published": "2026-12-23T06:08:35+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Accelerated transition to PQC",
-    "source": "Electronics Weekly",
-    "snippet": "AI advances have prompted cybersecurity authorities such as the UK’s National Cyber Security Centre (NCSC), the US National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information […] The post Accelerated transition to PQC appeared first on Electronics Weekly .",
-    "published": "2026-12-23T06:04:04+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Upgraded PQC certification for Marvell module",
-    "source": "Electronics Weekly",
-    "snippet": "The Marvell LiquidSecurity 2 (LS2) hardware security module (HSM) has been certified by the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms through its […] The post Upgraded PQC certification for Marvell module appeared first on Electronics",
-    "published": "2026-12-23T06:02:09+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Top Ten PC Vendors In Q3",
-    "source": "Electronics Weekly",
-    "snippet": "Thanks to AGS Devices for this one – the top ten PC vendors in Q3 2026: Lenovo Lenovo HP Dell Apple Apple Asus Saver Microsoft Samsung MSI Huawei The post Top Ten PC Vendors In Q3 appeared first on Electronics Weekly .",
-    "published": "2026-12-23T01:02:11+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-pc-cendors-in-q3-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Four Giants and a Wedding",
     "source": "EE Times",
     "snippet": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Four Giants and a Wedding appeared first on EE Times .",
@@ -214,24 +241,6 @@
     "authors": "EE Times",
     "link": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus",
-    "source": "Electronics Weekly",
-    "snippet": "Cool. The first seven images from Nasa’s Nancy Grace Roman Space Telescope were recently beaming across London’s Piccadilly Circus. The DOOH (Digital Out of Home) screen, on the north-east side, […] The post Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus appeared first o",
-    "published": "2026-12-22T16:38:51+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/blogs/gadget-master/picture-of-the-day/picture-of-the-day-nasa-brings-the-universes-history-to-piccadilly-circus-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Rigol DM5068 Digital Multimeter measures smart manufacturing",
-    "source": "Electronics Weekly",
-    "snippet": "Saelig is distributing the Rigol DM5068 6½-Digit Digital Multimeter, built on Rigol’s DM5000 platform. It’s aimed at R&D, smart manufacturing, system integration, and new-energy applications. The DM5068 pairs 30 ppm […] The post Rigol DM5068 Digital Multimeter measures smart manufacturing appeared f",
-    "published": "2026-12-22T15:06:29+00:00",
-    "authors": "Alun Williams",
-    "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/rigol-dm5068-digital-multimeter-measures-smart-manufacturing-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit",
@@ -285,15 +294,6 @@
     "published": "2026-12-22T08:55:46+00:00",
     "authors": "Yashasvini Razdan",
     "link": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
-    "source": "EE Times",
-    "snippet": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction. The post U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border P",
-    "published": "2026-12-21T23:00:00+00:00",
-    "authors": "Gary Hilson",
-    "link": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
     "category": "EE Times 行业新闻"
   },
   {
