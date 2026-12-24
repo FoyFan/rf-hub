@@ -1,5 +1,59 @@
 [
   {
+    "title": "Post-quantum cryptography (PQC): A 2026 progress report",
+    "source": "EDN",
+    "snippet": "Hardware-based security chipmakers are accelerating the development of PQC-enabled silicon to counter AI-driven cybersecurity threats. The post Post-quantum cryptography (PQC): A 2026 progress report appeared first on EDN .",
+    "published": "2026-12-24T14:41:40+00:00",
+    "authors": "Majeed Ahmad",
+    "link": "https://www.edn.com/post-quantum-cryptography-pqc-a-2026-progress-report/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Fable: Lincolnshire Logic",
+    "source": "Electronics Weekly",
+    "snippet": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+    "published": "2026-12-24T14:05:45+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Humanoid Robots Take a Step Back From Legs",
+    "source": "IEEE Spectrum",
+    "snippet": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-sc",
+    "published": "2026-12-24T14:00:03+00:00",
+    "authors": "Evan Ackerman",
+    "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "AI training data “scraping” and service casualties: RSS",
+    "source": "EDN",
+    "snippet": "The “tragedy of the commons” has come for Internet-published content, and the inevitable depletion outcome will be to our joint detriment. The post AI training data “scraping” and service casualties: RSS appeared first on EDN .",
+    "published": "2026-12-24T13:00:29+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/ai-training-data-scraping-and-services-casualties-rss/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+    "source": "EE Times",
+    "snippet": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared",
+    "published": "2026-12-24T12:05:53+00:00",
+    "authors": "Pablo Valerio",
+    "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Merry Christmas! But the Web never sleeps…",
+    "source": "Electronics Weekly",
+    "snippet": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+    "published": "2026-12-24T12:00:00+00:00",
+    "authors": "Staff",
+    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
     "source": "EE Times",
     "snippet": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
@@ -189,24 +243,6 @@
     "category": "计算 / 通信系统"
   },
   {
-    "title": "Italy doubtful on backing EU-subsidised datacentre",
-    "source": "Electronics Weekly",
-    "snippet": "The future of an EU-subsidised datacentre in Italy is looking problematic as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by 31 […] The post Italy doubtful on backing EU-subsidised datacentre appeared first on Electronics Weekly .",
-    "published": "2026-12-23T06:14:07+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Infineon secures 200mm SiC supply",
-    "source": "Electronics Weekly",
-    "snippet": "Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon’s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for […] The post Infineon secures 200mm SiC supply appeared first on Electronics Weekly ",
-    "published": "2026-12-23T06:09:11+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Four Giants and a Wedding",
     "source": "EE Times",
     "snippet": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Four Giants and a Wedding appeared first on EE Times .",
@@ -288,15 +324,6 @@
     "category": "计算 / 通信系统"
   },
   {
-    "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
-    "source": "EE Times",
-    "snippet": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack loads near 1 MW. The post PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery appeared first on EE Times .",
-    "published": "2026-12-22T08:55:46+00:00",
-    "authors": "Yashasvini Razdan",
-    "link": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
     "source": "IEEE Spectrum",
     "snippet": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals",
@@ -351,15 +378,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Fundamentals first: Time-domain reflectometry (TDR)",
-    "source": "EDN",
-    "snippet": "TDR turns scope screen into a magic mirror, revealing hidden locations of every bad connector, kink, and impedance mismatch. The post Fundamentals first: Time-domain reflectometry (TDR) appeared first on EDN .",
-    "published": "2026-12-21T10:21:00+00:00",
-    "authors": "T. K. Hareendran",
-    "link": "https://www.edn.com/fundamentals-first-time-domain-reflectometry-tdr/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "The Top 5 Computing Stories of 2026",
     "source": "IEEE Spectrum 计算",
     "snippet": "If 2025 was the year AI learned to code, 2026 was the year the industry had to figure out how to deal with that reality. AI data centers shifted from mostly training new models to serving existing ones to users, forcing a redesign of the chips, memory, and data center hardware. Top-of-the-line AI co",
@@ -394,15 +412,6 @@
     "authors": "Joanna Goodrich",
     "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "The FCC Is flipping the DC inverter supply chain",
-    "source": "EDN",
-    "snippet": "New rules block foreign inverters, but the deeper supply chain risk sits in the layers beneath them, writes Shaun Walsh, CMO at Peak Nano. The post The FCC Is flipping the DC inverter supply chain appeared first on EDN .",
-    "published": "2026-12-18T14:40:34+00:00",
-    "authors": "Shaun Walsh",
-    "link": "https://www.edn.com/the-fcc-is-flipping-the-dc-inverter-supply-chain/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "Why Tonga Is Betting on Underwater Volcano Power",
@@ -663,15 +672,6 @@
     "published": "2026-11-27T14:00:01+00:00",
     "authors": "Jackie Snow",
     "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
-    "source": "IEEE Spectrum",
-    "snippet": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell o",
-    "published": "2026-11-26T14:00:02+00:00",
-    "authors": "Stephen Cass",
-    "link": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
     "category": "IEEE 综合新闻"
   },
   {

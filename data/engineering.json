@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "Post-quantum cryptography (PQC): A 2026 progress report",
+      "source": "EDN",
+      "snippet": "Hardware-based security chipmakers are accelerating the development of PQC-enabled silicon to counter AI-driven cybersecurity threats. The post Post-quantum cryptography (PQC): A 2026 progress report appeared first on EDN .",
+      "published": "2026-12-24T14:41:40+00:00",
+      "authors": "Majeed Ahmad",
+      "link": "https://www.edn.com/post-quantum-cryptography-pqc-a-2026-progress-report/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "AI training data “scraping” and service casualties: RSS",
+      "source": "EDN",
+      "snippet": "The “tragedy of the commons” has come for Internet-published content, and the inevitable depletion outcome will be to our joint detriment. The post AI training data “scraping” and service casualties: RSS appeared first on EDN .",
+      "published": "2026-12-24T13:00:29+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/ai-training-data-scraping-and-services-casualties-rss/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "EVK explores programmable depth sensing in robots",
       "source": "EDN",
       "snippet": "A kit from Lumotive pairs optical beamforming with iToF depth sensing to evaluate programmable 3D sensing for autonomous robots. The post EVK explores programmable depth sensing in robots appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-21T13:00:24+00:00",
       "authors": "Brian Dipert",
       "link": "https://www.edn.com/analyzing-an-auto-adapter-with-an-unsanctioned-video-factor/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Fundamentals first: Time-domain reflectometry (TDR)",
-      "source": "EDN",
-      "snippet": "TDR turns scope screen into a magic mirror, revealing hidden locations of every bad connector, kink, and impedance mismatch. The post Fundamentals first: Time-domain reflectometry (TDR) appeared first on EDN .",
-      "published": "2026-12-21T10:21:00+00:00",
-      "authors": "T. K. Hareendran",
-      "link": "https://www.edn.com/fundamentals-first-time-domain-reflectometry-tdr/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "The FCC Is flipping the DC inverter supply chain",
-      "source": "EDN",
-      "snippet": "New rules block foreign inverters, but the deeper supply chain risk sits in the layers beneath them, writes Shaun Walsh, CMO at Peak Nano. The post The FCC Is flipping the DC inverter supply chain appeared first on EDN .",
-      "published": "2026-12-18T14:40:34+00:00",
-      "authors": "Shaun Walsh",
-      "link": "https://www.edn.com/the-fcc-is-flipping-the-dc-inverter-supply-chain/",
       "category": "EDN 电子设计新闻"
     }
   ]
