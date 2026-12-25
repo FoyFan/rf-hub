@@ -382,6 +382,15 @@
   ],
   "news": [
     {
+      "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
+      "source": "EDN",
+      "snippet": "LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .",
+      "published": "2026-12-25T13:00:10+00:00",
+      "authors": "Benjamin Lough",
+      "link": "https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Post-quantum cryptography (PQC): A 2026 progress report",
       "source": "EDN",
       "snippet": "Hardware-based security chipmakers are accelerating the development of PQC-enabled silicon to counter AI-driven cybersecurity threats. The post Post-quantum cryptography (PQC): A 2026 progress report appeared first on EDN .",
@@ -460,15 +469,6 @@
       "published": "2026-12-22T13:00:49+00:00",
       "authors": "C aliou cisse",
       "link": "https://www.edn.com/maybe-these-walls-cant-talkbut-they-can-harvest-energy/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Analyzing an auto adapter with an unsanctioned video factor",
-      "source": "EDN",
-      "snippet": "Android Auto and CarPlay adapters aren’t supposed to play video when the vehicle is in motion. But this device gets around the restriction. The post Analyzing an auto adapter with an unsanctioned video factor appeared first on EDN .",
-      "published": "2026-12-21T13:00:24+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/analyzing-an-auto-adapter-with-an-unsanctioned-video-factor/",
       "category": "EDN 电子设计新闻"
     }
   ]
