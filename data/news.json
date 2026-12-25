@@ -9,6 +9,15 @@
     "category": "EDN 电子设计新闻"
   },
   {
+    "title": "IEEE Commemorates 150 Years of the Telephone",
+    "source": "IEEE Spectrum",
+    "snippet": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Grah",
+    "published": "2026-12-24T19:00:03+00:00",
+    "authors": "Joanna Goodrich",
+    "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "category": "IEEE 综合新闻"
+  },
+  {
     "title": "What Do You Want to Build This Holiday?",
     "source": "EE Times",
     "snippet": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
@@ -25,6 +34,15 @@
     "authors": "Majeed Ahmad",
     "link": "https://www.edn.com/post-quantum-cryptography-pqc-a-2026-progress-report/",
     "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Fable: Lincolnshire Logic",
+    "source": "Electronics Weekly",
+    "snippet": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
+    "published": "2026-12-24T14:05:45+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Humanoid Robots Take a Step Back From Legs",
@@ -54,6 +72,15 @@
     "category": "EE Times 行业新闻"
   },
   {
+    "title": "Merry Christmas! But the Web never sleeps…",
+    "source": "Electronics Weekly",
+    "snippet": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
+    "published": "2026-12-24T12:00:00+00:00",
+    "authors": "Staff",
+    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
     "source": "EE Times",
     "snippet": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
@@ -61,6 +88,69 @@
     "authors": "Microchip Technology Inc.",
     "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Renesas and Atom hook up for humanoid robot ICs",
+    "source": "Electronics Weekly",
+    "snippet": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
+    "published": "2026-12-24T08:56:55+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "USA confronting electricity shortages",
+    "source": "Electronics Weekly",
+    "snippet": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
+    "published": "2026-12-24T06:16:21+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "The role of MRSS in 6G",
+    "source": "Electronics Weekly",
+    "snippet": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
+    "published": "2026-12-24T06:10:06+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Qubits running on photons",
+    "source": "Electronics Weekly",
+    "snippet": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
+    "published": "2026-12-24T06:09:18+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "EPC in mass production of eGaN FET for power conversion applications",
+    "source": "Electronics Weekly",
+    "snippet": "Efficient Power Conversion (EPC) has announced the start of mass production of the EPC2375, a 100 V eGaN FET that for high-current power conversion applications, including AI data centre power […] The post EPC in mass production of eGaN FET for power conversion applications appeared first on Electro",
+    "published": "2026-12-24T06:09:15+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/epc-in-mass-production-for-versatile-egan-fet-for-power-conversion-applications-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Panmesia hooks up with AMD on CXL",
+    "source": "Electronics Weekly",
+    "snippet": "Panmnesia, the Korean CXL specialist, is to collaborate with AMD on CXL-based memory expansion for AI datacentres. The two companies will explore various opportunities for collaboration involving Panmnesia’s PCIe 6.4-CXL […] The post Panmesia hooks up with AMD on CXL appeared first on Electronics We",
+    "published": "2026-12-24T06:04:50+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/panmesia-hooks-up-with-amd-on-cxl-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "European Tourism Out-Growing the Economy",
+    "source": "Electronics Weekly",
+    "snippet": "In spring 2020, hotels across the world had few guests, fewer bookings and no idea when, or if, business would ever return to the heights of 2019. Six years on, […] The post European Tourism Out-Growing the Economy appeared first on Electronics Weekly .",
+    "published": "2026-12-24T01:01:17+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/european-tourism-out-growing-the-economy-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -124,6 +214,15 @@
     "authors": "Telink",
     "link": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Coal Use Rising",
+    "source": "Electronics Weekly",
+    "snippet": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly .",
+    "published": "2026-12-23T14:22:59+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "Guarding the Planet from Solar Storms",
@@ -573,15 +672,6 @@
     "published": "2026-11-28T14:00:01+00:00",
     "authors": "Danica Radovanović",
     "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-    "source": "IEEE Spectrum",
-    "snippet": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the bes",
-    "published": "2026-11-27T14:00:01+00:00",
-    "authors": "Jackie Snow",
-    "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
     "category": "IEEE 综合新闻"
   },
   {
