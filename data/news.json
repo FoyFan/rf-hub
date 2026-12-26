@@ -1,5 +1,14 @@
 [
   {
+    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
+    "published": "2026-12-26T15:00:02+00:00",
+    "authors": "Rahul Rao",
+    "link": "https://spectrum.ieee.org/analog-ai-chips",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
     "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
     "source": "EDN",
     "snippet": "LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .",
@@ -1041,15 +1050,6 @@
     "published": "2026-07-20T13:00:01+00:00",
     "authors": "Paul Bogard",
     "link": "https://spectrum.ieee.org/led-light-pollution",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "The Memory in Your Thumb Drive Could Fix AI’s Big Problem",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "Large Language Models (LLMs) demand immense amounts of memory, and the more people use them, the more memory is required. Memory makers responded by accelerating plans to build new memory fabs, with a focus on High Bandwidth Memory (HBM) and DRAM, the first of which is scheduled to start production ",
-    "published": "2026-07-14T13:00:01+00:00",
-    "authors": "Matthew S. Smith",
-    "link": "https://spectrum.ieee.org/high-bandwidth-flash",
     "category": "半导体 / RFIC / 射频器件"
   },
   {
