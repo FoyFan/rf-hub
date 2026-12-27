@@ -1,6 +1,15 @@
 [
   {
     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+    "source": "IEEE Spectrum",
+    "snippet": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
+    "published": "2026-12-26T15:00:02+00:00",
+    "authors": "Rahul Rao",
+    "link": "https://spectrum.ieee.org/analog-ai-chips",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
     "source": "IEEE Spectrum 半导体",
     "snippet": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
     "published": "2026-12-26T15:00:02+00:00",
@@ -672,15 +681,6 @@
     "published": "2026-11-29T14:00:01+00:00",
     "authors": "Stephen Cass",
     "link": "https://spectrum.ieee.org/hands-on-diy-2678501503",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
-    "source": "IEEE Spectrum",
-    "snippet": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers t",
-    "published": "2026-11-28T14:00:01+00:00",
-    "authors": "Danica Radovanović",
-    "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
     "category": "IEEE 综合新闻"
   },
   {
