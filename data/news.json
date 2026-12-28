@@ -1,5 +1,14 @@
 [
   {
+    "title": "Ed The Caribbean Grifter",
+    "source": "Electronics Weekly",
+    "snippet": "I am still in the Caribbean after spending Christmas at the Sandy Lane hotel in Barbados courtesy of one of HMG‘s AI software contractors – these guys have loads of […] The post Ed The Caribbean Grifter appeared first on Electronics Weekly .",
+    "published": "2026-12-28T01:01:39+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-goes-grifting-in-the-caribbean-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
     "source": "IEEE Spectrum",
     "snippet": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
@@ -232,15 +241,6 @@
     "authors": "Telink",
     "link": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Coal Use Rising",
-    "source": "Electronics Weekly",
-    "snippet": "Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still […] The post Coal Use Rising appeared first on Electronics Weekly .",
-    "published": "2026-12-23T14:22:59+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Guarding the Planet from Solar Storms",
