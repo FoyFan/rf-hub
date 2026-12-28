@@ -1,5 +1,122 @@
 [
   {
+    "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+    "source": "EE Times",
+    "snippet": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
+    "published": "2026-12-28T16:00:00+00:00",
+    "authors": "Yashasvini Razdan",
+    "link": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+    "source": "IEEE Spectrum",
+    "snippet": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new m",
+    "published": "2026-12-28T15:00:03+00:00",
+    "authors": "Dina Genkina",
+    "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new m",
+    "published": "2026-12-28T15:00:03+00:00",
+    "authors": "Dina Genkina",
+    "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
+    "category": "计算 / 通信系统"
+  },
+  {
+    "title": "Where Tourists Matter",
+    "source": "Electronics Weekly",
+    "snippet": "Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small […] The post Where Tourists Matter appeared first on Electronics Weekly .",
+    "published": "2026-12-28T14:25:24+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "The Top 5 Semiconductor Stories of 2026",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting",
+    "published": "2026-12-28T14:00:02+00:00",
+    "authors": "Samuel K. Moore",
+    "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
+    "title": "Disassembling an SFP module tailored for long haul",
+    "source": "EDN",
+    "snippet": "Multi-Gbps data transmission as far as 120 km. “Boggles the mind,” so says this engineer. What say the readers? The post Disassembling an SFP module tailored for long haul appeared first on EDN .",
+    "published": "2026-12-28T13:00:28+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/disassembling-a-sfp-module-tailored-for-the-long-haul/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+    "source": "EE Times",
+    "snippet": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement appeared first on EE Times .",
+    "published": "2026-12-28T09:15:42+00:00",
+    "authors": "Ron Honig",
+    "link": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Seeing sound: Demystifying the design of acoustic cameras",
+    "source": "EDN",
+    "snippet": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
+    "published": "2026-12-28T07:39:25+00:00",
+    "authors": "T.K. Hareendran",
+    "link": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "HBM4E moves into mass production early",
+    "source": "Electronics Weekly",
+    "snippet": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
+    "published": "2026-12-28T06:16:00+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Trump says he won’t sign tech export bill but it will become law",
+    "source": "Electronics Weekly",
+    "snippet": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
+    "published": "2026-12-28T06:15:50+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "AI pushing network ICs towards chiplet architectures",
+    "source": "Electronics Weekly",
+    "snippet": "AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps […] The post AI pushing network ICs towards chiplet architectures appeared first on Electroni",
+    "published": "2026-12-28T06:09:27+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "SK Hynix to set up $10bn tech investment fund",
+    "source": "Electronics Weekly",
+    "snippet": "SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be […] The post SK Hynix to set up $10bn tech investment fund appeared first on Electronics Weekly .",
+    "published": "2026-12-28T06:09:03+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Samsung to retake DRAM crown",
+    "source": "Electronics Weekly",
+    "snippet": "Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung […] The post Samsung to retake DRAM crown appeared first on Electronics Weekly .",
+    "published": "2026-12-28T06:04:03+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Ed The Caribbean Grifter",
     "source": "Electronics Weekly",
     "snippet": "I am still in the Caribbean after spending Christmas at the Sandy Lane hotel in Barbados courtesy of one of HMG‘s AI software contractors – these guys have loads of […] The post Ed The Caribbean Grifter appeared first on Electronics Weekly .",
@@ -7,6 +124,15 @@
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-goes-grifting-in-the-caribbean-2026-12/",
     "category": "电子周刊"
+  },
+  {
+    "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+    "source": "IEEE Spectrum",
+    "snippet": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end o",
+    "published": "2026-12-27T15:00:02+00:00",
+    "authors": "Willie D. Jones",
+    "link": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+    "category": "IEEE 综合新闻"
   },
   {
     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -126,60 +252,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "USA confronting electricity shortages",
-    "source": "Electronics Weekly",
-    "snippet": "PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has […] The post USA confronting electricity shortages appeared first on Electronics Weekly .",
-    "published": "2026-12-24T06:16:21+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "The role of MRSS in 6G",
-    "source": "Electronics Weekly",
-    "snippet": "Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS […] The post The role of MRSS in 6G appeared first on Electronics Weekly .",
-    "published": "2026-12-24T06:10:06+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Qubits running on photons",
-    "source": "Electronics Weekly",
-    "snippet": "In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. […] The post Qubits running on photons appeared first on Electronics Weekly .",
-    "published": "2026-12-24T06:09:18+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "EPC in mass production of eGaN FET for power conversion applications",
-    "source": "Electronics Weekly",
-    "snippet": "Efficient Power Conversion (EPC) has announced the start of mass production of the EPC2375, a 100 V eGaN FET that for high-current power conversion applications, including AI data centre power […] The post EPC in mass production of eGaN FET for power conversion applications appeared first on Electro",
-    "published": "2026-12-24T06:09:15+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/epc-in-mass-production-for-versatile-egan-fet-for-power-conversion-applications-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Panmesia hooks up with AMD on CXL",
-    "source": "Electronics Weekly",
-    "snippet": "Panmnesia, the Korean CXL specialist, is to collaborate with AMD on CXL-based memory expansion for AI datacentres. The two companies will explore various opportunities for collaboration involving Panmnesia’s PCIe 6.4-CXL […] The post Panmesia hooks up with AMD on CXL appeared first on Electronics We",
-    "published": "2026-12-24T06:04:50+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/panmesia-hooks-up-with-amd-on-cxl-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "European Tourism Out-Growing the Economy",
-    "source": "Electronics Weekly",
-    "snippet": "In spring 2020, hotels across the world had few guests, fewer bookings and no idea when, or if, business would ever return to the heights of 2019. Six years on, […] The post European Tourism Out-Growing the Economy appeared first on Electronics Weekly .",
-    "published": "2026-12-24T01:01:17+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/european-tourism-out-growing-the-economy-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
     "source": "EE Times",
     "snippet": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
@@ -252,15 +324,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "Here’s another circuit that’s ESD diode conduction-reliant",
-    "source": "EDN",
-    "snippet": "An ON Semiconductor app note showcasing multi-mA input current also leverages the technique...big time, in fact. The post Here’s another circuit that’s ESD diode conduction-reliant appeared first on EDN .",
-    "published": "2026-12-23T13:00:42+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/heres-another-circuit-thats-esd-diode-conduction-reliant/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
     "source": "EE Times",
     "snippet": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication. The post Canada’s FABrIC Funding Pushes Projects from Prototype to Production appeared first on EE Times .",
@@ -306,24 +369,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Solving Supply Chain Challenges",
-    "source": "EE Times",
-    "snippet": "Learn how Fusion Worldwide helps OEMs, EMS providers, and distributors reduce supply chain risk, manage inventory, and maintain continuity. The post Solving Supply Chain Challenges appeared first on EE Times .",
-    "published": "2026-12-22T19:52:24+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/solving-supply-chain-challenges/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure",
-    "source": "EE Times",
-    "snippet": "Explore how Wolfspeed’s silicon carbide innovations aim to boost AI data centers and grid infrastructure efficiency—watch the discussion. The post Wolfspeed at Electronica 2026: Powering the Future of AI Data Centers and Grid Infrastructure appeared first on EE Times .",
-    "published": "2026-12-22T19:41:22+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/wolfspeed-at-electronica-2026-powering-the-future-of-ai-data-centers-and-grid-infrastructure/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "AI’s Next New Thing Could Be an Old Idea",
     "source": "IEEE Spectrum",
     "snippet": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. Accor",
@@ -340,15 +385,6 @@
     "authors": "Matthew Hutson",
     "link": "https://spectrum.ieee.org/recurrent-neural-network",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Maybe these walls can’t talk…but they can harvest energy",
-    "source": "EDN",
-    "snippet": "Energy harvesting takes on many interesting approaches, even if the actual yield is miniscule. Every little bit counts, right? The post Maybe these walls can’t talk…but they can harvest energy appeared first on EDN .",
-    "published": "2026-12-22T13:00:49+00:00",
-    "authors": "C aliou cisse",
-    "link": "https://www.edn.com/maybe-these-walls-cant-talkbut-they-can-harvest-energy/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "India’s Voter Roll Digitization Tests the Limits of Trust in Tech",
@@ -658,30 +694,12 @@
   },
   {
     "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
-    "source": "IEEE Spectrum",
-    "snippet": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacki",
-    "published": "2026-12-01T14:00:01+00:00",
-    "authors": "Harry Goldstein",
-    "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
     "source": "IEEE Spectrum 半导体",
     "snippet": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacki",
     "published": "2026-12-01T14:00:01+00:00",
     "authors": "Harry Goldstein",
     "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
-    "source": "IEEE Spectrum",
-    "snippet": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum . Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics software and pulled out the top 25 perc",
-    "published": "2026-11-29T14:00:01+00:00",
-    "authors": "Stephen Cass",
-    "link": "https://spectrum.ieee.org/hands-on-diy-2678501503",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
@@ -900,15 +918,6 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
-    "title": "Learning to Play Like a Pro: Adaptive Motion Planning and Tracking for Humanoid Robots",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "This White Paper provides roboticists and control engineers with a comprehensive overview of how motion planning and motion tracking can be decoupled to preserve professional athletic style in humanoid robots, and why adaptive, speed-aware control is essential for closing the gap between simulation ",
-    "published": "2026-10-12T10:00:03+00:00",
-    "authors": "Noitom Robotics",
-    "link": "https://content.knowledgehub.wiley.com/learning-to-play-like-a-pro-adaptive-motion-planning-and-tracking-for-humanoid-robots/",
-    "category": "计算 / 通信系统"
-  },
-  {
     "title": "The U.S. Just Bet $1 Billion on Quantum Chip Manufacturing",
     "source": "IEEE Spectrum 半导体",
     "snippet": "The U.S. Department of Commerce has finalized a CHIPS and Science Act R&D award of up to $1 billion for Anderon, a quantum foundry IBM established earlier this year. The 16 September announcement backs a manufacturing service for IBM and other quantum-hardware developers. IBM is matching the award w",
@@ -1041,15 +1050,6 @@
     "published": "2026-07-20T15:55:00+00:00",
     "authors": "Zeiss",
     "link": "https://event.on24.com/wcc/r/5418459/287E3D5B99470D34C830D69A24B3B207",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "We’re Squandering LEDs’ Potential to Save Our Night Skies",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "In the chill of a London spring night, under overcast skies, iconic Trafalgar Square opens around me. Admiral Nelson rises on his pedestal, the National Gallery rests behind, the church of St Martin-in-the-Fields sits nearby. From the 13th century, the site served as the Royal Mews for hawks and the",
-    "published": "2026-07-20T13:00:01+00:00",
-    "authors": "Paul Bogard",
-    "link": "https://spectrum.ieee.org/led-light-pollution",
     "category": "半导体 / RFIC / 射频器件"
   },
   {
