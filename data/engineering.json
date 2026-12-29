@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "A Medieval Checksum",
+      "source": "EDN",
+      "snippet": "da Vinci's arithmetic checks out...like we had any doubt? This engineer did, or maybe his curiosity just got the better of him. The post A Medieval Checksum appeared first on EDN .",
+      "published": "2026-12-29T13:00:03+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/a-medieval-checksum/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Where waveguides and their designs stand in 2026",
+      "source": "EDN",
+      "snippet": "Although less well known than coaxial cables, waveguides are energy-transfer conduits with a long track record and very attractive attributes. The post Where waveguides and their designs stand in 2026 appeared first on EDN .",
+      "published": "2026-12-29T09:08:10+00:00",
+      "authors": "C aliou cisse",
+      "link": "https://www.edn.com/where-waveguides-and-their-designs-stand-in-2026/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "Disassembling an SFP module tailored for long haul",
       "source": "EDN",
       "snippet": "Multi-Gbps data transmission as far as 120 km. “Boggles the mind,” so says this engineer. What say the readers? The post Disassembling an SFP module tailored for long haul appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-23T19:54:58+00:00",
       "authors": "Susan Nordyk",
       "link": "https://www.edn.com/four-channel-ic-consolidates-power-rail-data/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "GNSS chip brings low-power positioning to wearables",
-      "source": "EDN",
-      "snippet": "Synaptics’ SYN4780 dual-frequency GNSS IC brings precise positioning to wearables and other battery-powered devices. The post GNSS chip brings low-power positioning to wearables appeared first on EDN .",
-      "published": "2026-12-23T19:54:17+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/gnss-chip-brings-low-power-positioning-to-wearables/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "SECO extends Linux support for industrial devices",
-      "source": "EDN",
-      "snippet": "SECO has announced Clea OS 3.0, describing it as a major release of its embedded Linux operating system for industrial connected devices. The post SECO extends Linux support for industrial devices appeared first on EDN .",
-      "published": "2026-12-23T19:52:55+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/seco-extends-linux-support-for-industrial-devices/",
       "category": "EDN 电子设计新闻"
     }
   ]

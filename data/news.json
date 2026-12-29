@@ -1,5 +1,104 @@
 [
   {
+    "title": "Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate?",
+    "source": "EE Times",
+    "snippet": "A Wells Fargo test showed how a certificate change can expose dependencies engineers hadn’t counted on. The post Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate? appeared first on EE Times .",
+    "published": "2026-12-29T16:00:00+00:00",
+    "authors": "Pat Brans",
+    "link": "https://www.eetimes.com/post-quantum-deadlines-are-moving-up-how-fast-can-systems-migrate/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Kitchen Costs",
+    "source": "Electronics Weekly",
+    "snippet": "Over the next 12 months, rising energy prices are seen as the most important external economic factor affecting commercial kitchens. 67% of hotels and restaurants cite them. Inflation and the […] The post Kitchen Costs appeared first on Electronics Weekly .",
+    "published": "2026-12-29T14:20:13+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/kitchen-costs-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "A Medieval Checksum",
+    "source": "EDN",
+    "snippet": "da Vinci's arithmetic checks out...like we had any doubt? This engineer did, or maybe his curiosity just got the better of him. The post A Medieval Checksum appeared first on EDN .",
+    "published": "2026-12-29T13:00:03+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/a-medieval-checksum/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Where waveguides and their designs stand in 2026",
+    "source": "EDN",
+    "snippet": "Although less well known than coaxial cables, waveguides are energy-transfer conduits with a long track record and very attractive attributes. The post Where waveguides and their designs stand in 2026 appeared first on EDN .",
+    "published": "2026-12-29T09:08:10+00:00",
+    "authors": "C aliou cisse",
+    "link": "https://www.edn.com/where-waveguides-and-their-designs-stand-in-2026/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
+    "source": "EE Times",
+    "snippet": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers. The post AI Demand Pushes Lead Times for Motion Control Components to 12 Months appeared first on EE Times .",
+    "published": "2026-12-29T09:00:00+00:00",
+    "authors": "Yashasvini Razdan",
+    "link": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Pentagon takes CXMT off military list",
+    "source": "Electronics Weekly",
+    "snippet": "Yesterday the Pentagon took CXMT, the Chinese DRAM supplier, off its 1260H list of designated military suppliers. The main consequence is that US federal agencies and defence contractors can now […] The post Pentagon takes CXMT off military list appeared first on Electronics Weekly .",
+    "published": "2026-12-29T06:14:00+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/pentagon-takes-cxmt-off-military-list-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Samsung mass producing ISOCELL HPU",
+    "source": "Electronics Weekly",
+    "snippet": "Samsung is in mass production of its largest 200MP mobile camera sensor to date – the ISOCELL HPU. Measuring nearly 1-inch, it is designed to capture substantially more light and […] The post Samsung mass producing ISOCELL HPU appeared first on Electronics Weekly .",
+    "published": "2026-12-29T06:11:37+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/samsung-mass-producing-isocell-hpu-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Elucidating how molecules are accommodated within disordered materials.",
+    "source": "Electronics Weekly",
+    "snippet": "Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp […] The post Elucidating how molecules are accommodated within disordered materials. appeared first ",
+    "published": "2026-12-29T06:05:21+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/elucidating-how-molecules-are-accommodated-within-disordered-materials-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Gartner’s Tech Trends",
+    "source": "Electronics Weekly",
+    "snippet": "Organisations have spent the past several years experimenting with AI, deploying agents and modernizing digital capabilities. In 2027, the conversation shifts from adoption to governance. The Gartner Top 10 Strategic […] The post Gartner’s Tech Trends appeared first on Electronics Weekly .",
+    "published": "2026-12-29T06:01:18+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/gartners-tech-trends-for-cios-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensors",
+    "source": "Electronics Weekly",
+    "snippet": "Bourns has announced a new assembly option for its SSD-CANbus and SSD-RS485 Series digital current sensors, for AEC-Q requirements. The SSD Series sensors are digital DC shunt‑based current sensors that […] The post New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensor",
+    "published": "2026-12-29T06:01:11+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/new-assembly-options-on-bourns-ssd-canbus-and-ssd-rs485-series-digital-current-sensors-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "MO Valve to focus on solid state devices up to 6,000 Mc/s",
+    "source": "Electronics Weekly",
+    "snippet": "THE arrival of the solid state device on the domestic market has resulted in a concentration by the MO Valve Co. on industrial devices up to a present limit of […] The post MO Valve to focus on solid state devices up to 6,000 Mc/s appeared first on Electronics Weekly .",
+    "published": "2026-12-29T01:01:18+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/mo-valve-to-focus-on-solid-state-devices-up-to-6000-mc-s-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
     "source": "EE Times",
     "snippet": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
@@ -25,6 +124,15 @@
     "authors": "Dina Genkina",
     "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
     "category": "计算 / 通信系统"
+  },
+  {
+    "title": "Where Tourists Matter",
+    "source": "Electronics Weekly",
+    "snippet": "Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small […] The post Where Tourists Matter appeared first on Electronics Weekly .",
+    "published": "2026-12-28T14:25:24+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "The Top 5 Semiconductor Stories of 2026",
@@ -61,6 +169,24 @@
     "authors": "T.K. Hareendran",
     "link": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras/",
     "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "HBM4E moves into mass production early",
+    "source": "Electronics Weekly",
+    "snippet": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
+    "published": "2026-12-28T06:16:00+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Trump says he won’t sign tech export bill but it will become law",
+    "source": "Electronics Weekly",
+    "snippet": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
+    "published": "2026-12-28T06:15:50+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
@@ -198,24 +324,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "GNSS chip brings low-power positioning to wearables",
-    "source": "EDN",
-    "snippet": "Synaptics’ SYN4780 dual-frequency GNSS IC brings precise positioning to wearables and other battery-powered devices. The post GNSS chip brings low-power positioning to wearables appeared first on EDN .",
-    "published": "2026-12-23T19:54:17+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/gnss-chip-brings-low-power-positioning-to-wearables/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "SECO extends Linux support for industrial devices",
-    "source": "EDN",
-    "snippet": "SECO has announced Clea OS 3.0, describing it as a major release of its embedded Linux operating system for industrial connected devices. The post SECO extends Linux support for industrial devices appeared first on EDN .",
-    "published": "2026-12-23T19:52:55+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/seco-extends-linux-support-for-industrial-devices/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
     "source": "EE Times",
     "snippet": "Ever since Bluetooth® 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth® LE) has remained capped at 2 Mbps. After accounting for fixed overhead such as inter-frame space, packet headers, and acknowledgments, actual application throughput has hovered around 1.4 ",
@@ -259,24 +367,6 @@
     "authors": "The Lee Company",
     "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Four Giants and a Wedding",
-    "source": "EE Times",
-    "snippet": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Four Giants and a Wedding appeared first on EE Times .",
-    "published": "2026-12-23T01:00:00+00:00",
-    "authors": "Moshe Zalcberg",
-    "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
-    "source": "EE Times",
-    "snippet": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today. The post Vicfuse at electronica 2026: Powering the Future of Circuit Protection appeared first on EE Times .",
-    "published": "2026-12-22T20:02:17+00:00",
-    "authors": "EE Times",
-    "link": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "AI’s Next New Thing Could Be an Old Idea",
