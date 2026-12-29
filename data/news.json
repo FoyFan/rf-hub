@@ -27,15 +27,6 @@
     "category": "计算 / 通信系统"
   },
   {
-    "title": "Where Tourists Matter",
-    "source": "Electronics Weekly",
-    "snippet": "Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small […] The post Where Tourists Matter appeared first on Electronics Weekly .",
-    "published": "2026-12-28T14:25:24+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "The Top 5 Semiconductor Stories of 2026",
     "source": "IEEE Spectrum 半导体",
     "snippet": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting",
@@ -70,60 +61,6 @@
     "authors": "T.K. Hareendran",
     "link": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "HBM4E moves into mass production early",
-    "source": "Electronics Weekly",
-    "snippet": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
-    "published": "2026-12-28T06:16:00+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Trump says he won’t sign tech export bill but it will become law",
-    "source": "Electronics Weekly",
-    "snippet": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
-    "published": "2026-12-28T06:15:50+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "AI pushing network ICs towards chiplet architectures",
-    "source": "Electronics Weekly",
-    "snippet": "AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps […] The post AI pushing network ICs towards chiplet architectures appeared first on Electroni",
-    "published": "2026-12-28T06:09:27+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "SK Hynix to set up $10bn tech investment fund",
-    "source": "Electronics Weekly",
-    "snippet": "SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be […] The post SK Hynix to set up $10bn tech investment fund appeared first on Electronics Weekly .",
-    "published": "2026-12-28T06:09:03+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Samsung to retake DRAM crown",
-    "source": "Electronics Weekly",
-    "snippet": "Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung […] The post Samsung to retake DRAM crown appeared first on Electronics Weekly .",
-    "published": "2026-12-28T06:04:03+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Ed The Caribbean Grifter",
-    "source": "Electronics Weekly",
-    "snippet": "I am still in the Caribbean after spending Christmas at the Sandy Lane hotel in Barbados courtesy of one of HMG‘s AI software contractors – these guys have loads of […] The post Ed The Caribbean Grifter appeared first on Electronics Weekly .",
-    "published": "2026-12-28T01:01:39+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-goes-grifting-in-the-caribbean-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
@@ -189,15 +126,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Fable: Lincolnshire Logic",
-    "source": "Electronics Weekly",
-    "snippet": "179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass […] The post Fable: Lincolnshire Logic appeared first on Electronics Weekly .",
-    "published": "2026-12-24T14:05:45+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Humanoid Robots Take a Step Back From Legs",
     "source": "IEEE Spectrum",
     "snippet": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-sc",
@@ -225,15 +153,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Merry Christmas! But the Web never sleeps…",
-    "source": "Electronics Weekly",
-    "snippet": "A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. The post Merry Christmas! But the Web never sleeps… appeared first on Electronics Weekly .",
-    "published": "2026-12-24T12:00:00+00:00",
-    "authors": "Staff",
-    "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
     "source": "EE Times",
     "snippet": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
@@ -241,15 +160,6 @@
     "authors": "Microchip Technology Inc.",
     "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Renesas and Atom hook up for humanoid robot ICs",
-    "source": "Electronics Weekly",
-    "snippet": "Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom […] The post Renesas and Atom hook up for humanoid robot ICs appeared first on Electronics Wee",
-    "published": "2026-12-24T08:56:55+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
