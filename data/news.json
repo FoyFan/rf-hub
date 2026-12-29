@@ -1,5 +1,23 @@
 [
   {
+    "title": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee",
+    "source": "EE Times",
+    "snippet": "Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions. Environmental factors, system layout, speed of switching, power levels, parasitics, and unpredicted surge sources all affect protection effectiveness",
+    "published": "2026-12-29T20:37:53+00:00",
+    "authors": "Semtech",
+    "link": "https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Enabling Next-Generation Industrial Robotics",
+    "source": "EE Times",
+    "snippet": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management. Participants will gain insights into how advanced current and position sensors, motor drivers, and high-efficiency power solutions contribute to enhanced",
+    "published": "2026-12-29T20:15:18+00:00",
+    "authors": "Allegro",
+    "link": "https://www.eetimes.com/enabling-next-generation-industrial-robotics/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate?",
     "source": "EE Times",
     "snippet": "A Wells Fargo test showed how a certificate change can expose dependencies engineers hadn’t counted on. The post Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate? appeared first on EE Times .",
@@ -7,6 +25,15 @@
     "authors": "Pat Brans",
     "link": "https://www.eetimes.com/post-quantum-deadlines-are-moving-up-how-fast-can-systems-migrate/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Who Gets the Moon’s Radio Spectrum?",
+    "source": "IEEE Spectrum",
+    "snippet": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Confere",
+    "published": "2026-12-29T15:00:03+00:00",
+    "authors": "Margo Anderson",
+    "link": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "category": "IEEE 综合新闻"
   },
   {
     "title": "Kitchen Costs",
@@ -324,15 +351,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
-    "source": "EE Times",
-    "snippet": "Ever since Bluetooth® 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth® LE) has remained capped at 2 Mbps. After accounting for fixed overhead such as inter-frame space, packet headers, and acknowledgments, actual application throughput has hovered around 1.4 ",
-    "published": "2026-12-23T15:13:55+00:00",
-    "authors": "Telink",
-    "link": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Guarding the Planet from Solar Storms",
     "source": "IEEE Spectrum",
     "snippet": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be",
@@ -340,15 +358,6 @@
     "authors": "Tereza Pultarova",
     "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
-    "source": "EE Times",
-    "snippet": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication. The post Canada’s FABrIC Funding Pushes Projects from Prototype to Production appeared first on EE Times .",
-    "published": "2026-12-23T13:00:00+00:00",
-    "authors": "Gary Hilson",
-    "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
@@ -682,15 +691,6 @@
     "authors": "Edd Gent",
     "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
-    "source": "IEEE Spectrum",
-    "snippet": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that coul",
-    "published": "2026-12-01T15:00:01+00:00",
-    "authors": "Allison Marsh",
-    "link": "https://spectrum.ieee.org/erector-set-inventor",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
