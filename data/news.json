@@ -1,5 +1,122 @@
 [
   {
+    "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
+    "source": "EE Times",
+    "snippet": "FDX Fusion could find its first North American markets outside physical AI, while raising new questions about European value capture. The post Can GlobalFoundries Take European-Developed FDX to North America? appeared first on EE Times .",
+    "published": "2026-12-30T18:00:00+00:00",
+    "authors": "Pat Brans",
+    "link": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "SK hynix ramps up 32-GB HBM4E production",
+    "source": "EDN",
+    "snippet": "SK hynix has begun early mass production of a 32-GB 8-high HBM4E stack for AI accelerators and data center GPUs. The post SK hynix ramps up 32-GB HBM4E production appeared first on EDN .",
+    "published": "2026-12-30T17:52:27+00:00",
+    "authors": "Susan Nordyk",
+    "link": "https://www.edn.com/sk-hynix-ramps-up-32-gb-hbm4e-production/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "MCUs use layered defenses to protect software",
+    "source": "EDN",
+    "snippet": "Now entering mass production, Toshiba’s TXZ+ Series M4V Group of standard MCUs enables secure IoT and industrial system design. The post MCUs use layered defenses to protect software appeared first on EDN .",
+    "published": "2026-12-30T17:51:06+00:00",
+    "authors": "Susan Nordyk",
+    "link": "https://www.edn.com/mcus-use-layered-defenses-to-protect-software/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Memory module makes LPDDR RAM pluggable",
+    "source": "EDN",
+    "snippet": "Longsys’ LPDIMM is a pluggable LPDDR5/5X memory module in a SODIMM-like form factor for laptops, mini PCs, and edge AI inference devices. The post Memory module makes LPDDR RAM pluggable appeared first on EDN .",
+    "published": "2026-12-30T17:50:25+00:00",
+    "authors": "Susan Nordyk",
+    "link": "https://www.edn.com/memory-module-makes-lpddr-ram-pluggable/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Supermicro packs 20 PB of storage into 4U",
+    "source": "EDN",
+    "snippet": "Supermicro’s all-flash storage server supports up to 160 U.2 NVMe SSDs and 20 PB of raw storage capacity in a compact 4U form factor. The post Supermicro packs 20 PB of storage into 4U appeared first on EDN .",
+    "published": "2026-12-30T17:49:27+00:00",
+    "authors": "Susan Nordyk",
+    "link": "https://www.edn.com/supermicro-packs-20-pb-of-storage-into-4u/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "AI agent automates ZSP DSP code optimization",
+    "source": "EDN",
+    "snippet": "ZSPAgent, an AI agent from VeriSilicon, automatically generates optimized code for the company’s fifth-generation ZSP DSP IP. The post AI agent automates ZSP DSP code optimization appeared first on EDN .",
+    "published": "2026-12-30T17:48:31+00:00",
+    "authors": "Susan Nordyk",
+    "link": "https://www.edn.com/ai-agent-automates-zsp-dsp-code-optimization/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "11 Engineering Milestones to Expect in 2027",
+    "source": "IEEE Spectrum",
+    "snippet": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion",
+    "published": "2026-12-30T15:00:03+00:00",
+    "authors": "Gwendolyn Rak",
+    "link": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "11 Engineering Milestones to Expect in 2027",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion",
+    "published": "2026-12-30T15:00:03+00:00",
+    "authors": "Gwendolyn Rak",
+    "link": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
+    "title": "New Year’s Resolutions",
+    "source": "Electronics Weekly",
+    "snippet": "Saving more money tops the list of New Year Resolutions for Americans according to a Statista Consumer Survey. Saving more money – at 46% – is closely followed by eating […] The post New Year’s Resolutions appeared first on Electronics Weekly .",
+    "published": "2026-12-30T14:18:53+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/new-years-resolutions-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Top Tech 2027",
+    "source": "IEEE Spectrum",
+    "snippet": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and che",
+    "published": "2026-12-30T13:51:35+00:00",
+    "authors": "IEEE Spectrum",
+    "link": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "Top Tech 2027",
+    "source": "IEEE Spectrum 计算",
+    "snippet": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and che",
+    "published": "2026-12-30T13:51:35+00:00",
+    "authors": "IEEE Spectrum",
+    "link": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+    "category": "计算 / 通信系统"
+  },
+  {
+    "title": "Is “black pad” syndrome sabotaging your multi-die interconnects?",
+    "source": "EDN",
+    "snippet": "Electroless nickel immersion gold (ENIG) finishes for PCBs may be a threat to semiconductor innovation. The post Is “black pad” syndrome sabotaging your multi-die interconnects? appeared first on EDN .",
+    "published": "2026-12-30T13:35:33+00:00",
+    "authors": "Majeed Ahmad",
+    "link": "https://www.edn.com/is-black-pad-syndrome-sabotaging-your-multi-die-interconnects/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Quadruple digital pot control knob resolution",
+    "source": "EDN",
+    "snippet": "This cute chip compounds the incremental encoder resolution by a 4x factor. Take that, unnatural-feeling pushbuttons! The post Quadruple digital pot control knob resolution appeared first on EDN .",
+    "published": "2026-12-30T13:00:21+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/quadruple-digital-pot-control-knob-resolution/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
     "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
     "source": "EE Times",
     "snippet": "BSC researchers push for sovereign European RISC-V supercomputers, unveiling the Sargantana 4.0 processor and a silicon development pipeline. The post Barcelona Researchers Press for Sovereign RISC-V Supercomputers appeared first on EE Times .",
@@ -61,6 +178,15 @@
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-ceos-2026-12/",
     "category": "电子周刊"
+  },
+  {
+    "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+    "source": "IEEE Spectrum",
+    "snippet": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment",
+    "published": "2026-12-29T23:09:36+00:00",
+    "authors": "Spotfire",
+    "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+    "category": "IEEE 综合新闻"
   },
   {
     "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
@@ -171,15 +297,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "Elucidating how molecules are accommodated within disordered materials",
-    "source": "Electronics Weekly",
-    "snippet": "Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp […] The post Elucidating how molecules are accommodated within disordered materials appeared first o",
-    "published": "2026-12-29T06:05:21+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/elucidating-how-molecules-are-accommodated-within-disordered-materials-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
     "source": "EE Times",
     "snippet": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
@@ -234,15 +351,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Seeing sound: Demystifying the design of acoustic cameras",
-    "source": "EDN",
-    "snippet": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
-    "published": "2026-12-28T07:39:25+00:00",
-    "authors": "T.K. Hareendran",
-    "link": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
     "source": "IEEE Spectrum",
     "snippet": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end o",
@@ -270,15 +378,6 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
-    "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
-    "source": "EDN",
-    "snippet": "LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .",
-    "published": "2026-12-25T13:00:10+00:00",
-    "authors": "Benjamin Lough",
-    "link": "https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "IEEE Commemorates 150 Years of the Telephone",
     "source": "IEEE Spectrum",
     "snippet": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Grah",
@@ -297,15 +396,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "Post-quantum cryptography (PQC): A 2026 progress report",
-    "source": "EDN",
-    "snippet": "Hardware-based security chipmakers are accelerating the development of PQC-enabled silicon to counter AI-driven cybersecurity threats. The post Post-quantum cryptography (PQC): A 2026 progress report appeared first on EDN .",
-    "published": "2026-12-24T14:41:40+00:00",
-    "authors": "Majeed Ahmad",
-    "link": "https://www.edn.com/post-quantum-cryptography-pqc-a-2026-progress-report/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "Humanoid Robots Take a Step Back From Legs",
     "source": "IEEE Spectrum",
     "snippet": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-sc",
@@ -315,15 +405,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "AI training data “scraping” and service casualties: RSS",
-    "source": "EDN",
-    "snippet": "The “tragedy of the commons” has come for Internet-published content, and the inevitable depletion outcome will be to our joint detriment. The post AI training data “scraping” and service casualties: RSS appeared first on EDN .",
-    "published": "2026-12-24T13:00:29+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/ai-training-data-scraping-and-services-casualties-rss/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
     "source": "EE Times",
     "snippet": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared",
@@ -331,42 +412,6 @@
     "authors": "Pablo Valerio",
     "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
-    "source": "EE Times",
-    "snippet": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared firs",
-    "published": "2026-12-24T09:00:00+00:00",
-    "authors": "Microchip Technology Inc.",
-    "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "EVK explores programmable depth sensing in robots",
-    "source": "EDN",
-    "snippet": "A kit from Lumotive pairs optical beamforming with iToF depth sensing to evaluate programmable 3D sensing for autonomous robots. The post EVK explores programmable depth sensing in robots appeared first on EDN .",
-    "published": "2026-12-23T19:57:44+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/evk-explores-programmable-depth-sensing-in-robots/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Automotive detectors diagnose voltage faults",
-    "source": "EDN",
-    "snippet": "S-191F automotive voltage detectors from ABLIC monitor power-rail undervoltage and overvoltage conditions within defined voltage thresholds. The post Automotive detectors diagnose voltage faults appeared first on EDN .",
-    "published": "2026-12-23T19:57:06+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/automotive-detectors-diagnose-voltage-faults/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Four-channel IC consolidates power rail data",
-    "source": "EDN",
-    "snippet": "The AOZ73456QV four-channel IC from AOS simplifies power rail monitoring for AI servers, graphics cards, and notebooks. The post Four-channel IC consolidates power rail data appeared first on EDN .",
-    "published": "2026-12-23T19:54:58+00:00",
-    "authors": "Susan Nordyk",
-    "link": "https://www.edn.com/four-channel-ic-consolidates-power-rail-data/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "Guarding the Planet from Solar Storms",
@@ -657,15 +702,6 @@
     "category": "计算 / 通信系统"
   },
   {
-    "title": "The Ups and Downs of Robot Sounds",
-    "source": "IEEE Spectrum",
-    "snippet": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like ",
-    "published": "2026-12-05T14:00:01+00:00",
-    "authors": "Naomi Fitter",
-    "link": "https://spectrum.ieee.org/robot-sounds",
-    "category": "IEEE 综合新闻"
-  },
-  {
     "title": "The Future of Transistor Wires Is the Topological Conductor",
     "source": "IEEE Spectrum 半导体",
     "snippet": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
@@ -673,24 +709,6 @@
     "authors": "Katherine Bourzac",
     "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
-    "source": "IEEE Spectrum",
-    "snippet": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particu",
-    "published": "2026-12-04T14:00:01+00:00",
-    "authors": "David Kuszmar",
-    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
-    "source": "IEEE Spectrum",
-    "snippet": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes . Designed for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, ",
-    "published": "2026-12-03T19:00:01+00:00",
-    "authors": "Debra Gulick",
-    "link": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
@@ -909,15 +927,6 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
-    "title": "Compact Analog Signal Generators for Fast RF Testing",
-    "source": "IEEE Spectrum 计算",
-    "snippet": "This White Paper shows RF and microwave engineers and technicians how compact analog signal generators support core amplifier and receiver test tasks, from gain and distortion measurements to blocker rejection, power calibration, and local oscillator substitution. What you will learn about: How to m",
-    "published": "2026-10-15T10:00:04+00:00",
-    "authors": "Electro Rent",
-    "link": "https://content.knowledgehub.wiley.com/fast-rf-device-testing-with-analog-sources-a-practical-guide-to-amplifier-and-receiver-characterization/",
-    "category": "计算 / 通信系统"
-  },
-  {
     "title": "U.S. Chip Firms Bet Big on R&D",
     "source": "IEEE Spectrum 半导体",
     "snippet": "On 12 October, Applied Materials unveiled a multibillion-dollar research facility in Sunnyvale, Calif., in the heart of Silicon Valley . The company first announced in 2023 plans to invest US $4 billion in its Equipment and Process Innovation and Commercialization (EPIC) Center, but now says it will",
@@ -1041,15 +1050,6 @@
     "published": "2026-07-26T13:00:01+00:00",
     "authors": "Alex Music",
     "link": "https://spectrum.ieee.org/ai-in-robotics",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Sleep Patch Could Track Brain’s Nightly Cleansing Ritual",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "When you get a good night’s sleep, you aren’t just giving your brain a chance to rest. Sleep activates a system only discovered in 2012 that washes out brain waste. Called the glymphatic system, it’s comparable to the better-known lymphatic system that moves and filters fluids throughout your body. ",
-    "published": "2026-07-23T12:00:01+00:00",
-    "authors": "Alex Music",
-    "link": "https://spectrum.ieee.org/sleep-monitoring-device",
     "category": "半导体 / RFIC / 射频器件"
   },
   {

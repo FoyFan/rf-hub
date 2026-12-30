@@ -382,6 +382,69 @@
   ],
   "news": [
     {
+      "title": "SK hynix ramps up 32-GB HBM4E production",
+      "source": "EDN",
+      "snippet": "SK hynix has begun early mass production of a 32-GB 8-high HBM4E stack for AI accelerators and data center GPUs. The post SK hynix ramps up 32-GB HBM4E production appeared first on EDN .",
+      "published": "2026-12-30T17:52:27+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/sk-hynix-ramps-up-32-gb-hbm4e-production/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "MCUs use layered defenses to protect software",
+      "source": "EDN",
+      "snippet": "Now entering mass production, Toshiba’s TXZ+ Series M4V Group of standard MCUs enables secure IoT and industrial system design. The post MCUs use layered defenses to protect software appeared first on EDN .",
+      "published": "2026-12-30T17:51:06+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/mcus-use-layered-defenses-to-protect-software/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Memory module makes LPDDR RAM pluggable",
+      "source": "EDN",
+      "snippet": "Longsys’ LPDIMM is a pluggable LPDDR5/5X memory module in a SODIMM-like form factor for laptops, mini PCs, and edge AI inference devices. The post Memory module makes LPDDR RAM pluggable appeared first on EDN .",
+      "published": "2026-12-30T17:50:25+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/memory-module-makes-lpddr-ram-pluggable/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Supermicro packs 20 PB of storage into 4U",
+      "source": "EDN",
+      "snippet": "Supermicro’s all-flash storage server supports up to 160 U.2 NVMe SSDs and 20 PB of raw storage capacity in a compact 4U form factor. The post Supermicro packs 20 PB of storage into 4U appeared first on EDN .",
+      "published": "2026-12-30T17:49:27+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/supermicro-packs-20-pb-of-storage-into-4u/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "AI agent automates ZSP DSP code optimization",
+      "source": "EDN",
+      "snippet": "ZSPAgent, an AI agent from VeriSilicon, automatically generates optimized code for the company’s fifth-generation ZSP DSP IP. The post AI agent automates ZSP DSP code optimization appeared first on EDN .",
+      "published": "2026-12-30T17:48:31+00:00",
+      "authors": "Susan Nordyk",
+      "link": "https://www.edn.com/ai-agent-automates-zsp-dsp-code-optimization/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Is “black pad” syndrome sabotaging your multi-die interconnects?",
+      "source": "EDN",
+      "snippet": "Electroless nickel immersion gold (ENIG) finishes for PCBs may be a threat to semiconductor innovation. The post Is “black pad” syndrome sabotaging your multi-die interconnects? appeared first on EDN .",
+      "published": "2026-12-30T13:35:33+00:00",
+      "authors": "Majeed Ahmad",
+      "link": "https://www.edn.com/is-black-pad-syndrome-sabotaging-your-multi-die-interconnects/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "Quadruple digital pot control knob resolution",
+      "source": "EDN",
+      "snippet": "This cute chip compounds the incremental encoder resolution by a 4x factor. Take that, unnatural-feeling pushbuttons! The post Quadruple digital pot control knob resolution appeared first on EDN .",
+      "published": "2026-12-30T13:00:21+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/quadruple-digital-pot-control-knob-resolution/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "A Medieval Checksum",
       "source": "EDN",
       "snippet": "da Vinci's arithmetic checks out...like we had any doubt? This engineer did, or maybe his curiosity just got the better of him. The post A Medieval Checksum appeared first on EDN .",
@@ -406,69 +469,6 @@
       "published": "2026-12-28T13:00:28+00:00",
       "authors": "Brian Dipert",
       "link": "https://www.edn.com/disassembling-a-sfp-module-tailored-for-the-long-haul/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Seeing sound: Demystifying the design of acoustic cameras",
-      "source": "EDN",
-      "snippet": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
-      "published": "2026-12-28T07:39:25+00:00",
-      "authors": "T.K. Hareendran",
-      "link": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Power Tips #160: Considerations for adopting GaN in LLC converters",
-      "source": "EDN",
-      "snippet": "LLC converters can be a natural candidate to pair with GaN. Successful adoption requires careful attention. The post Power Tips #160: Considerations for adopting GaN in LLC converters appeared first on EDN .",
-      "published": "2026-12-25T13:00:10+00:00",
-      "authors": "Benjamin Lough",
-      "link": "https://www.edn.com/power-tips-160-considerations-for-adopting-gan-in-llc-converters/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Post-quantum cryptography (PQC): A 2026 progress report",
-      "source": "EDN",
-      "snippet": "Hardware-based security chipmakers are accelerating the development of PQC-enabled silicon to counter AI-driven cybersecurity threats. The post Post-quantum cryptography (PQC): A 2026 progress report appeared first on EDN .",
-      "published": "2026-12-24T14:41:40+00:00",
-      "authors": "Majeed Ahmad",
-      "link": "https://www.edn.com/post-quantum-cryptography-pqc-a-2026-progress-report/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "AI training data “scraping” and service casualties: RSS",
-      "source": "EDN",
-      "snippet": "The “tragedy of the commons” has come for Internet-published content, and the inevitable depletion outcome will be to our joint detriment. The post AI training data “scraping” and service casualties: RSS appeared first on EDN .",
-      "published": "2026-12-24T13:00:29+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/ai-training-data-scraping-and-services-casualties-rss/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "EVK explores programmable depth sensing in robots",
-      "source": "EDN",
-      "snippet": "A kit from Lumotive pairs optical beamforming with iToF depth sensing to evaluate programmable 3D sensing for autonomous robots. The post EVK explores programmable depth sensing in robots appeared first on EDN .",
-      "published": "2026-12-23T19:57:44+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/evk-explores-programmable-depth-sensing-in-robots/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Automotive detectors diagnose voltage faults",
-      "source": "EDN",
-      "snippet": "S-191F automotive voltage detectors from ABLIC monitor power-rail undervoltage and overvoltage conditions within defined voltage thresholds. The post Automotive detectors diagnose voltage faults appeared first on EDN .",
-      "published": "2026-12-23T19:57:06+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/automotive-detectors-diagnose-voltage-faults/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Four-channel IC consolidates power rail data",
-      "source": "EDN",
-      "snippet": "The AOZ73456QV four-channel IC from AOS simplifies power rail monitoring for AI servers, graphics cards, and notebooks. The post Four-channel IC consolidates power rail data appeared first on EDN .",
-      "published": "2026-12-23T19:54:58+00:00",
-      "authors": "Susan Nordyk",
-      "link": "https://www.edn.com/four-channel-ic-consolidates-power-rail-data/",
       "category": "EDN 电子设计新闻"
     }
   ]
