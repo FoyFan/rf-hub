@@ -1,5 +1,59 @@
 [
   {
+    "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
+    "source": "EE Times",
+    "snippet": "BSC researchers push for sovereign European RISC-V supercomputers, unveiling the Sargantana 4.0 processor and a silicon development pipeline. The post Barcelona Researchers Press for Sovereign RISC-V Supercomputers appeared first on EE Times .",
+    "published": "2026-12-30T11:03:30+00:00",
+    "authors": "Pablo Valerio",
+    "link": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "SpaceX plans 605 satellites for the Moon",
+    "source": "Electronics Weekly",
+    "snippet": "On Monday SpaceX filed an application with the US FCC for a licence to put a constellation of 288 orbiting satellites around the Moon. The purpose of the network is […] The post SpaceX plans 605 satellites for the Moon appeared first on Electronics Weekly .",
+    "published": "2026-12-30T06:16:57+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/spacex-files-for-605-satellites-to-orbit-the-moon-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Moore Threads presents ICs for AI training and inference",
+    "source": "Electronics Weekly",
+    "snippet": "Moore Threads, the Beijing AI fabless startup, presented new AI ICs at MDC 2026 in Beijing on Tuesday. One of the chips – the MTT S6000 for AI model training […] The post Moore Threads presents ICs for AI training and inference appeared first on Electronics Weekly .",
+    "published": "2026-12-30T06:14:44+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/moore-threads-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Italy passes on AI",
+    "source": "Electronics Weekly",
+    "snippet": "Italy will not bid for EU funding to build a datacentre because the consortium involved is not convinced there will be enough demand to make it profitable. The consortium involved, […] The post Italy passes on AI appeared first on Electronics Weekly .",
+    "published": "2026-12-30T06:13:31+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/italy-passes-on-ai-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Nvidia’s new sales strategy",
+    "source": "Electronics Weekly",
+    "snippet": "Nvidia is shifting from selling ICs outright to supplying complete computer systems while retaining ownership of them for their useful lifetime. This moves Nvidia towards a rental/lease model for certain […] The post Nvidia’s new sales strategy appeared first on Electronics Weekly .",
+    "published": "2026-12-30T06:12:03+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/nvidias-new-sales-strategy-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Q1 contract price price up 3-8% for DRAM down 3-8% for Flash",
+    "source": "Electronics Weekly",
+    "snippet": "Conventional DRAM contract prices are projected to rise by 3–8% QoQ in 1Q27, while overall NAND Flash contract prices are expected to decline by 3–8%, says TrendForce, Enterprise SSDs will […] The post Q1 contract price price up 3-8% for DRAM down 3-8% for Flash appeared first on Electronics Weekly ",
+    "published": "2026-12-30T06:08:09+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/dram-contract-price-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Top Ten CEOs 2026",
     "source": "Electronics Weekly",
     "snippet": "The top ten semiconductor CEOs in 2026 were: C. C. Wei Jensen Huang Lisa Su Hock Tan Rick Tsai Jochen Hanebeck Matt Murphy Rene Haas Haijun Zhao Jean-Marc Chery The post Top Ten CEOs 2026 appeared first on Electronics Weekly .",
@@ -117,39 +171,12 @@
     "category": "电子周刊"
   },
   {
-    "title": "Elucidating how molecules are accommodated within disordered materials.",
+    "title": "Elucidating how molecules are accommodated within disordered materials",
     "source": "Electronics Weekly",
-    "snippet": "Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp […] The post Elucidating how molecules are accommodated within disordered materials. appeared first ",
+    "snippet": "Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp […] The post Elucidating how molecules are accommodated within disordered materials appeared first o",
     "published": "2026-12-29T06:05:21+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/elucidating-how-molecules-are-accommodated-within-disordered-materials-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Gartner’s Tech Trends",
-    "source": "Electronics Weekly",
-    "snippet": "Organisations have spent the past several years experimenting with AI, deploying agents and modernizing digital capabilities. In 2027, the conversation shifts from adoption to governance. The Gartner Top 10 Strategic […] The post Gartner’s Tech Trends appeared first on Electronics Weekly .",
-    "published": "2026-12-29T06:01:18+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/gartners-tech-trends-for-cios-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensors",
-    "source": "Electronics Weekly",
-    "snippet": "Bourns has announced a new assembly option for its SSD-CANbus and SSD-RS485 Series digital current sensors, for AEC-Q requirements. The SSD Series sensors are digital DC shunt‑based current sensors that […] The post New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensor",
-    "published": "2026-12-29T06:01:11+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/new-assembly-options-on-bourns-ssd-canbus-and-ssd-rs485-series-digital-current-sensors-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "MO Valve to focus on solid state devices up to 6,000 Mc/s",
-    "source": "Electronics Weekly",
-    "snippet": "THE arrival of the solid state device on the domestic market has resulted in a concentration by the MO Valve Co. on industrial devices up to a present limit of […] The post MO Valve to focus on solid state devices up to 6,000 Mc/s appeared first on Electronics Weekly .",
-    "published": "2026-12-29T01:01:18+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/mo-valve-to-focus-on-solid-state-devices-up-to-6000-mc-s-2026-12/",
     "category": "电子周刊"
   },
   {
@@ -178,15 +205,6 @@
     "authors": "Dina Genkina",
     "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Where Tourists Matter",
-    "source": "Electronics Weekly",
-    "snippet": "Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small […] The post Where Tourists Matter appeared first on Electronics Weekly .",
-    "published": "2026-12-28T14:25:24+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "The Top 5 Semiconductor Stories of 2026",
@@ -223,15 +241,6 @@
     "authors": "T.K. Hareendran",
     "link": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "HBM4E moves into mass production early",
-    "source": "Electronics Weekly",
-    "snippet": "SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level […] The post HBM4E moves into mass production early appeared first on Electronics W",
-    "published": "2026-12-28T06:16:00+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
@@ -330,15 +339,6 @@
     "published": "2026-12-24T09:00:00+00:00",
     "authors": "Microchip Technology Inc.",
     "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
-    "source": "EE Times",
-    "snippet": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .",
-    "published": "2026-12-23T23:00:00+00:00",
-    "authors": "Pat Brans",
-    "link": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
     "category": "EE Times 行业新闻"
   },
   {
