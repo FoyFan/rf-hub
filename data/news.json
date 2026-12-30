@@ -1,5 +1,23 @@
 [
   {
+    "title": "Top Ten CEOs 2026",
+    "source": "Electronics Weekly",
+    "snippet": "The top ten semiconductor CEOs in 2026 were: C. C. Wei Jensen Huang Lisa Su Hock Tan Rick Tsai Jochen Hanebeck Matt Murphy Rene Haas Haijun Zhao Jean-Marc Chery The post Top Ten CEOs 2026 appeared first on Electronics Weekly .",
+    "published": "2026-12-30T01:01:16+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-ceos-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment",
+    "published": "2026-12-29T23:09:36+00:00",
+    "authors": "Spotfire",
+    "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
     "title": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee",
     "source": "EE Times",
     "snippet": "Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions. Environmental factors, system layout, speed of switching, power levels, parasitics, and unpredicted surge sources all affect protection effectiveness",
@@ -16,6 +34,15 @@
     "authors": "Allegro",
     "link": "https://www.eetimes.com/enabling-next-generation-industrial-robotics/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Teen Mentors Open the Door to STEM Research",
+    "source": "IEEE Spectrum",
+    "snippet": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The ",
+    "published": "2026-12-29T19:00:03+00:00",
+    "authors": "Liz Wegerer",
+    "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
+    "category": "IEEE 综合新闻"
   },
   {
     "title": "Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate?",
@@ -204,15 +231,6 @@
     "published": "2026-12-28T06:16:00+00:00",
     "authors": "David Manners",
     "link": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Trump says he won’t sign tech export bill but it will become law",
-    "source": "Electronics Weekly",
-    "snippet": "President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become […] The post Trump says he won’t sign tech export bill but it will become law appeared first on Electronics Weekly .",
-    "published": "2026-12-28T06:15:50+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
     "category": "电子周刊"
   },
   {
@@ -675,15 +693,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
-    "source": "IEEE Spectrum",
-    "snippet": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes. Serving as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full r",
-    "published": "2026-12-01T19:00:01+00:00",
-    "authors": "Mary Ellen Randall",
-    "link": "https://spectrum.ieee.org/ieee-president-note-december-2026",
-    "category": "IEEE 综合新闻"
-  },
-  {
     "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
     "source": "IEEE Spectrum 计算",
     "snippet": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that ",
@@ -1041,15 +1050,6 @@
     "published": "2026-07-23T12:00:01+00:00",
     "authors": "Alex Music",
     "link": "https://spectrum.ieee.org/sleep-monitoring-device",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "SEM-Guided Low-kV FIB Finishing for Leading-Edge Semiconductor Failure Analysis",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "Discover how the ZEISS Crossbeam 750 FIBSEM sets a new benchmark for precise TEM lamella prep, tomography, and advanced nanofabrication. This delivers better resolution, better SNR, larger usable FOV, and shorter acquisition times. Learn how uninterrupted FIB milling will reduce damage and rework, a",
-    "published": "2026-07-20T15:55:00+00:00",
-    "authors": "Zeiss",
-    "link": "https://event.on24.com/wcc/r/5418459/287E3D5B99470D34C830D69A24B3B207",
     "category": "半导体 / RFIC / 射频器件"
   },
   {
