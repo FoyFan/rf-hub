@@ -1,5 +1,68 @@
 [
   {
+    "title": "Electronics figures in New Year Honours",
+    "source": "Electronics Weekly",
+    "snippet": "The New Years Honours List includes a number of people from the electronics industry including: Professor Qammer Abbasi (OBE): Professor at the University of Glasgow, honoured for services to communication […] The post Electronics figures in New Year Honours appeared first on Electronics Weekly .",
+    "published": "2026-12-31T06:48:08+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/electronics-figures-in-new-year-honours-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
+    "source": "Electronics Weekly",
+    "snippet": "Six month-old Rosaic Labs is said to be in the acquisition sights of Intel, reports The Information. Its CEO is Amarjit Gill who has co-invested with Intel CEO Lip-Bu Tan. […] The post Intel said to be looking at buying CPU startup Rosaic Labs appeared first on Electronics Weekly .",
+    "published": "2026-12-31T06:16:13+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Huawei revenues hit $150bn",
+    "source": "Electronics Weekly",
+    "snippet": "Huawei had sales of $150 billion in 2026 and is “off to a good start” on AI, according to Rotating Chairman Eric Xu (pictured), “Geopolitical uncertainty will keep the supply […] The post Huawei revenues hit $150bn appeared first on Electronics Weekly .",
+    "published": "2026-12-31T06:14:15+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+    "source": "Electronics Weekly",
+    "snippet": "Of every $10 added to Q4 foundry market sales, this year, almost $9 will go to TSMC, says Counterpoint Research. 2026 foundry sales are estimated at $236 billion and TSMC’s […] The post TSMC bags up $9 of every $10 of 2026 foundry market growth appeared first on Electronics Weekly .",
+    "published": "2026-12-31T06:11:26+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Diamond interposers route heat away from processor hot spots",
+    "source": "Electronics Weekly",
+    "snippet": "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can […] The post Diamond interposers route heat away from processor hot spots appeared first on Electr",
+    "published": "2026-12-31T06:06:11+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "OWC preps innovations for CES",
+    "source": "Electronics Weekly",
+    "snippet": "Other World Computing (OWC) will present various innovations at the Pepcom Digital Experience! and/or ShowStoppers @CES events. OWC Atlas Dual Reader for CFexpress Type A & SD Card (pictured ) […] The post OWC preps innovations for CES appeared first on Electronics Weekly .",
+    "published": "2026-12-31T06:03:25+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/owc-preps-innovations-for-ces-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "A Kiss At Midnight",
+    "source": "Electronics Weekly",
+    "snippet": "Thanks to Statista Consumer Insights, we have a pretty good idea of what Americans have planned for New Year’s Eve. Wishing friends and family a Happy New Year is the […] The post A Kiss At Midnight appeared first on Electronics Weekly .",
+    "published": "2026-12-31T01:01:07+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/a-kiss-at-midnight-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
     "source": "EE Times",
     "snippet": "FDX Fusion could find its first North American markets outside physical AI, while raising new questions about European value capture. The post Can GlobalFoundries Take European-Developed FDX to North America? appeared first on EE Times .",
@@ -72,6 +135,15 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
+    "title": "New Year’s Resolutions",
+    "source": "Electronics Weekly",
+    "snippet": "Saving more money tops the list of New Year Resolutions for Americans according to a Statista Consumer Survey. Saving more money – at 46% – is closely followed by eating […] The post New Year’s Resolutions appeared first on Electronics Weekly .",
+    "published": "2026-12-30T14:18:53+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/new-years-resolutions-2026-12/",
+    "category": "电子周刊"
+  },
+  {
     "title": "Top Tech 2027",
     "source": "IEEE Spectrum",
     "snippet": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and che",
@@ -115,6 +187,24 @@
     "authors": "Pablo Valerio",
     "link": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "SpaceX plans 605 satellites for the Moon",
+    "source": "Electronics Weekly",
+    "snippet": "On Monday SpaceX filed an application with the US FCC for a licence to put a constellation of 288 orbiting satellites around the Moon. The purpose of the network is […] The post SpaceX plans 605 satellites for the Moon appeared first on Electronics Weekly .",
+    "published": "2026-12-30T06:16:57+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/spacex-files-for-605-satellites-to-orbit-the-moon-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Moore Threads presents ICs for AI training and inference",
+    "source": "Electronics Weekly",
+    "snippet": "Moore Threads, the Beijing AI fabless startup, presented new AI ICs at MDC 2026 in Beijing on Tuesday. One of the chips – the MTT S6000 for AI model training […] The post Moore Threads presents ICs for AI training and inference appeared first on Electronics Weekly .",
+    "published": "2026-12-30T06:14:44+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/moore-threads-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
