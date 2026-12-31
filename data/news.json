@@ -72,15 +72,6 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
-    "title": "New Year’s Resolutions",
-    "source": "Electronics Weekly",
-    "snippet": "Saving more money tops the list of New Year Resolutions for Americans according to a Statista Consumer Survey. Saving more money – at 46% – is closely followed by eating […] The post New Year’s Resolutions appeared first on Electronics Weekly .",
-    "published": "2026-12-30T14:18:53+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/new-years-resolutions-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "Top Tech 2027",
     "source": "IEEE Spectrum",
     "snippet": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and che",
@@ -124,60 +115,6 @@
     "authors": "Pablo Valerio",
     "link": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "SpaceX plans 605 satellites for the Moon",
-    "source": "Electronics Weekly",
-    "snippet": "On Monday SpaceX filed an application with the US FCC for a licence to put a constellation of 288 orbiting satellites around the Moon. The purpose of the network is […] The post SpaceX plans 605 satellites for the Moon appeared first on Electronics Weekly .",
-    "published": "2026-12-30T06:16:57+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/spacex-files-for-605-satellites-to-orbit-the-moon-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Moore Threads presents ICs for AI training and inference",
-    "source": "Electronics Weekly",
-    "snippet": "Moore Threads, the Beijing AI fabless startup, presented new AI ICs at MDC 2026 in Beijing on Tuesday. One of the chips – the MTT S6000 for AI model training […] The post Moore Threads presents ICs for AI training and inference appeared first on Electronics Weekly .",
-    "published": "2026-12-30T06:14:44+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/moore-threads-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Italy passes on AI",
-    "source": "Electronics Weekly",
-    "snippet": "Italy will not bid for EU funding to build a datacentre because the consortium involved is not convinced there will be enough demand to make it profitable. The consortium involved, […] The post Italy passes on AI appeared first on Electronics Weekly .",
-    "published": "2026-12-30T06:13:31+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/italy-passes-on-ai-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Nvidia’s new sales strategy",
-    "source": "Electronics Weekly",
-    "snippet": "Nvidia is shifting from selling ICs outright to supplying complete computer systems while retaining ownership of them for their useful lifetime. This moves Nvidia towards a rental/lease model for certain […] The post Nvidia’s new sales strategy appeared first on Electronics Weekly .",
-    "published": "2026-12-30T06:12:03+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/nvidias-new-sales-strategy-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Q1 contract price price up 3-8% for DRAM down 3-8% for Flash",
-    "source": "Electronics Weekly",
-    "snippet": "Conventional DRAM contract prices are projected to rise by 3–8% QoQ in 1Q27, while overall NAND Flash contract prices are expected to decline by 3–8%, says TrendForce, Enterprise SSDs will […] The post Q1 contract price price up 3-8% for DRAM down 3-8% for Flash appeared first on Electronics Weekly ",
-    "published": "2026-12-30T06:08:09+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/dram-contract-price-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Top Ten CEOs 2026",
-    "source": "Electronics Weekly",
-    "snippet": "The top ten semiconductor CEOs in 2026 were: C. C. Wei Jensen Huang Lisa Su Hock Tan Rick Tsai Jochen Hanebeck Matt Murphy Rene Haas Haijun Zhao Jean-Marc Chery The post Top Ten CEOs 2026 appeared first on Electronics Weekly .",
-    "published": "2026-12-30T01:01:16+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-ceos-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
@@ -243,15 +180,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "Kitchen Costs",
-    "source": "Electronics Weekly",
-    "snippet": "Over the next 12 months, rising energy prices are seen as the most important external economic factor affecting commercial kitchens. 67% of hotels and restaurants cite them. Inflation and the […] The post Kitchen Costs appeared first on Electronics Weekly .",
-    "published": "2026-12-29T14:20:13+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/kitchen-costs-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "A Medieval Checksum",
     "source": "EDN",
     "snippet": "da Vinci's arithmetic checks out...like we had any doubt? This engineer did, or maybe his curiosity just got the better of him. The post A Medieval Checksum appeared first on EDN .",
@@ -277,24 +205,6 @@
     "authors": "Yashasvini Razdan",
     "link": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
     "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "Pentagon takes CXMT off military list",
-    "source": "Electronics Weekly",
-    "snippet": "Yesterday the Pentagon took CXMT, the Chinese DRAM supplier, off its 1260H list of designated military suppliers. The main consequence is that US federal agencies and defence contractors can now […] The post Pentagon takes CXMT off military list appeared first on Electronics Weekly .",
-    "published": "2026-12-29T06:14:00+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/pentagon-takes-cxmt-off-military-list-2026-12/",
-    "category": "电子周刊"
-  },
-  {
-    "title": "Samsung mass producing ISOCELL HPU",
-    "source": "Electronics Weekly",
-    "snippet": "Samsung is in mass production of its largest 200MP mobile camera sensor to date – the ISOCELL HPU. Measuring nearly 1-inch, it is designed to capture substantially more light and […] The post Samsung mass producing ISOCELL HPU appeared first on Electronics Weekly .",
-    "published": "2026-12-29T06:11:37+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/samsung-mass-producing-isocell-hpu-2026-12/",
-    "category": "电子周刊"
   },
   {
     "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
