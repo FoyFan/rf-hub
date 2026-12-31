@@ -382,6 +382,24 @@
   ],
   "news": [
     {
+      "title": "High-stakes electronics behind commercial aircraft squib firing circuits",
+      "source": "EDN",
+      "snippet": "Aircraft squib reliability depends on controlled firing circuits, application-specific qualification, and traceable components. The post High-stakes electronics behind commercial aircraft squib firing circuits appeared first on EDN .",
+      "published": "2026-12-31T13:36:54+00:00",
+      "authors": "Majeed Ahmad",
+      "link": "https://www.edn.com/high-stakes-electronics-behind-commercial-aircraft-squib-firing-circuits/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
+      "title": "2027: Will AI’s deception endgame be a “meatbag” Armageddon?",
+      "source": "EDN",
+      "snippet": "Read on for this intrepid engineer’s latest set of predictions for the year(s) to come, many (but not all) of which involve AI. The post 2027: Will AI’s deception endgame be a “meatbag” Armageddon? appeared first on EDN .",
+      "published": "2026-12-31T13:00:53+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/2027-will-ais-deception-endgame-be-a-meatbag-armageddon/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "SK hynix ramps up 32-GB HBM4E production",
       "source": "EDN",
       "snippet": "SK hynix has begun early mass production of a 32-GB 8-high HBM4E stack for AI accelerators and data center GPUs. The post SK hynix ramps up 32-GB HBM4E production appeared first on EDN .",
@@ -451,24 +469,6 @@
       "published": "2026-12-29T13:00:03+00:00",
       "authors": "Brian Dipert",
       "link": "https://www.edn.com/a-medieval-checksum/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Where waveguides and their designs stand in 2026",
-      "source": "EDN",
-      "snippet": "Although less well known than coaxial cables, waveguides are energy-transfer conduits with a long track record and very attractive attributes. The post Where waveguides and their designs stand in 2026 appeared first on EDN .",
-      "published": "2026-12-29T09:08:10+00:00",
-      "authors": "C aliou cisse",
-      "link": "https://www.edn.com/where-waveguides-and-their-designs-stand-in-2026/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Disassembling an SFP module tailored for long haul",
-      "source": "EDN",
-      "snippet": "Multi-Gbps data transmission as far as 120 km. “Boggles the mind,” so says this engineer. What say the readers? The post Disassembling an SFP module tailored for long haul appeared first on EDN .",
-      "published": "2026-12-28T13:00:28+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/disassembling-a-sfp-module-tailored-for-the-long-haul/",
       "category": "EDN 电子设计新闻"
     }
   ]

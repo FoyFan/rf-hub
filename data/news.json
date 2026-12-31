@@ -1,5 +1,59 @@
 [
   {
+    "title": "2026 in Review: Readers’ Top 10 Articles",
+    "source": "EE Times",
+    "snippet": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition. The post 2026 in Review: Readers’ Top 10 Articles appeared first on EE Times .",
+    "published": "2026-12-31T15:39:42+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/2026-in-review-readers-top-10-articles/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Fable: An Egg Boiled By A Genius",
+    "source": "Electronics Weekly",
+    "snippet": "One of the greatest mathematicians of all time and a foundational pioneer of computing was famously absent minded. When his wife was ill in bed, she asked him for a […] The post Fable: An Egg Boiled By A Genius appeared first on Electronics Weekly .",
+    "published": "2026-12-31T14:11:36+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-an-egg-boiled-by-a-genius-2026-12/",
+    "category": "电子周刊"
+  },
+  {
+    "title": "Here’s to a Year of Innovating Interestingly",
+    "source": "IEEE Spectrum",
+    "snippet": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever. At l",
+    "published": "2026-12-31T14:00:03+00:00",
+    "authors": "Jean Kumagai",
+    "link": "https://spectrum.ieee.org/weird-times-in-tech",
+    "category": "IEEE 综合新闻"
+  },
+  {
+    "title": "High-stakes electronics behind commercial aircraft squib firing circuits",
+    "source": "EDN",
+    "snippet": "Aircraft squib reliability depends on controlled firing circuits, application-specific qualification, and traceable components. The post High-stakes electronics behind commercial aircraft squib firing circuits appeared first on EDN .",
+    "published": "2026-12-31T13:36:54+00:00",
+    "authors": "Majeed Ahmad",
+    "link": "https://www.edn.com/high-stakes-electronics-behind-commercial-aircraft-squib-firing-circuits/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "2027: Will AI’s deception endgame be a “meatbag” Armageddon?",
+    "source": "EDN",
+    "snippet": "Read on for this intrepid engineer’s latest set of predictions for the year(s) to come, many (but not all) of which involve AI. The post 2027: Will AI’s deception endgame be a “meatbag” Armageddon? appeared first on EDN .",
+    "published": "2026-12-31T13:00:53+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/2027-will-ais-deception-endgame-be-a-meatbag-armageddon/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
+    "source": "EE Times",
+    "snippet": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth. The post Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth appeared first on EE Times .",
+    "published": "2026-12-31T09:30:00+00:00",
+    "authors": "Yashasvini Razdan",
+    "link": "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "Electronics figures in New Year Honours",
     "source": "Electronics Weekly",
     "snippet": "The New Years Honours List includes a number of people from the electronics industry including: Professor Qammer Abbasi (OBE): Professor at the University of Glasgow, honoured for services to communication […] The post Electronics figures in New Year Honours appeared first on Electronics Weekly .",
@@ -198,15 +252,6 @@
     "category": "电子周刊"
   },
   {
-    "title": "Moore Threads presents ICs for AI training and inference",
-    "source": "Electronics Weekly",
-    "snippet": "Moore Threads, the Beijing AI fabless startup, presented new AI ICs at MDC 2026 in Beijing on Tuesday. One of the chips – the MTT S6000 for AI model training […] The post Moore Threads presents ICs for AI training and inference appeared first on Electronics Weekly .",
-    "published": "2026-12-30T06:14:44+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/moore-threads-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
     "source": "IEEE Spectrum",
     "snippet": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment",
@@ -279,15 +324,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Where waveguides and their designs stand in 2026",
-    "source": "EDN",
-    "snippet": "Although less well known than coaxial cables, waveguides are energy-transfer conduits with a long track record and very attractive attributes. The post Where waveguides and their designs stand in 2026 appeared first on EDN .",
-    "published": "2026-12-29T09:08:10+00:00",
-    "authors": "C aliou cisse",
-    "link": "https://www.edn.com/where-waveguides-and-their-designs-stand-in-2026/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
     "source": "EE Times",
     "snippet": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers. The post AI Demand Pushes Lead Times for Motion Control Components to 12 Months appeared first on EE Times .",
@@ -331,15 +367,6 @@
     "authors": "Samuel K. Moore",
     "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
     "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Disassembling an SFP module tailored for long haul",
-    "source": "EDN",
-    "snippet": "Multi-Gbps data transmission as far as 120 km. “Boggles the mind,” so says this engineer. What say the readers? The post Disassembling an SFP module tailored for long haul appeared first on EDN .",
-    "published": "2026-12-28T13:00:28+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/disassembling-a-sfp-module-tailored-for-the-long-haul/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
@@ -387,15 +414,6 @@
     "category": "IEEE 综合新闻"
   },
   {
-    "title": "What Do You Want to Build This Holiday?",
-    "source": "EE Times",
-    "snippet": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This Holiday? appeared first on EE Times .",
-    "published": "2026-12-24T17:16:22+00:00",
-    "authors": "Moshe Zalcberg",
-    "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "Humanoid Robots Take a Step Back From Legs",
     "source": "IEEE Spectrum",
     "snippet": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-sc",
@@ -403,15 +421,6 @@
     "authors": "Evan Ackerman",
     "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-    "source": "EE Times",
-    "snippet": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared",
-    "published": "2026-12-24T12:05:53+00:00",
-    "authors": "Pablo Valerio",
-    "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Guarding the Planet from Solar Storms",
@@ -673,15 +682,6 @@
     "authors": "Dina Genkina",
     "link": "https://spectrum.ieee.org/rsa-cryptography-ai-nsa",
     "category": "计算 / 通信系统"
-  },
-  {
-    "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
-    "source": "IEEE Spectrum",
-    "snippet": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems ? That’s a question the 2026 GenAI for Good Challenge seeks to answer. The competition, created by IEEE and the International Telecommunicat",
-    "published": "2026-12-07T19:00:01+00:00",
-    "authors": "Julianne Pepitone",
-    "link": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
-    "category": "IEEE 综合新闻"
   },
   {
     "title": "Brazil Bets on Building Its Own AI Capabilities",
