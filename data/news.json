@@ -1,5 +1,23 @@
 [
   {
+    "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+    "source": "EE Times",
+    "snippet": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on EE Times .",
+    "published": "2026-12-31T20:00:00+00:00",
+    "authors": "EE Times",
+    "link": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+    "source": "IEEE Spectrum",
+    "snippet": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRA",
+    "published": "2026-12-31T19:00:02+00:00",
+    "authors": "Willie D. Jones",
+    "link": "https://spectrum.ieee.org/computer-science-board-game",
+    "category": "IEEE 综合新闻"
+  },
+  {
     "title": "2026 in Review: Readers’ Top 10 Articles",
     "source": "EE Times",
     "snippet": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition. The post 2026 in Review: Readers’ Top 10 Articles appeared first on EE Times .",
@@ -369,15 +387,6 @@
     "category": "半导体 / RFIC / 射频器件"
   },
   {
-    "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
-    "source": "EE Times",
-    "snippet": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement appeared first on EE Times .",
-    "published": "2026-12-28T09:15:42+00:00",
-    "authors": "Ron Honig",
-    "link": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
-    "category": "EE Times 行业新闻"
-  },
-  {
     "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
     "source": "IEEE Spectrum",
     "snippet": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end o",
@@ -654,15 +663,6 @@
     "published": "2026-12-09T19:00:02+00:00",
     "authors": "Alexander Brem",
     "link": "https://spectrum.ieee.org/future-proof-careers-ai",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "New Data Center Demos an Energy-Saving Mode",
-    "source": "IEEE Spectrum",
-    "snippet": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when",
-    "published": "2026-12-09T14:00:01+00:00",
-    "authors": "Emily Waltz",
-    "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
     "category": "IEEE 综合新闻"
   },
   {
