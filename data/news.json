@@ -1,5 +1,41 @@
 [
   {
+    "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+    "source": "IEEE Spectrum 半导体",
+    "snippet": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two spent almost the exact same amount on R&D in 2024, if you corre",
+    "published": "2027-01-01T14:00:02+00:00",
+    "authors": "Glenn Zorpette",
+    "link": "https://spectrum.ieee.org/rd-spending",
+    "category": "半导体 / RFIC / 射频器件"
+  },
+  {
+    "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
+    "source": "EE Times",
+    "snippet": "Connected systems now outlast the chips inside them. Why obsolescence planning starts at design. The post Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap appeared first on EE Times .",
+    "published": "2027-01-01T14:00:00+00:00",
+    "authors": "Rochester Electronics",
+    "link": "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/",
+    "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "2026: A look back at AI’s mix of treats and tricks",
+    "source": "EDN",
+    "snippet": "A year ago, this engineer focused his 2026 forecast piece on “AI’s ever-evolving bag of tricks.” Pretty much nailed that one, didn’t he, eh? The post 2026: A look back at AI’s mix of treats and tricks appeared first on EDN .",
+    "published": "2027-01-01T13:00:33+00:00",
+    "authors": "Brian Dipert",
+    "link": "https://www.edn.com/2026-a-look-back-at-ais-mix-of-treats-and-tricks/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control",
+    "source": "EE Times",
+    "snippet": "When Oxford Optronix hit a wall with its legacy ERP, the team found a user-friendly, flexible, and affordable alternative The post Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control appeared first on EE Times .",
+    "published": "2027-01-01T13:00:00+00:00",
+    "authors": "MRPeasy",
+    "link": "https://www.eetimes.com/lab-device-manufacturer-replaces-outdated-erp-gains-better-control/",
+    "category": "EE Times 行业新闻"
+  },
+  {
     "title": "When should AI compute with light?",
     "source": "EDN",
     "snippet": "Here is a sneak peek at the technological journey from optical communication to optical computation. The post When should AI compute with light? appeared first on EDN .",
@@ -261,15 +297,6 @@
     "category": "EDN 电子设计新闻"
   },
   {
-    "title": "Quadruple digital pot control knob resolution",
-    "source": "EDN",
-    "snippet": "This cute chip compounds the incremental encoder resolution by a 4x factor. Take that, unnatural-feeling pushbuttons! The post Quadruple digital pot control knob resolution appeared first on EDN .",
-    "published": "2026-12-30T13:00:21+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/quadruple-digital-pot-control-knob-resolution/",
-    "category": "EDN 电子设计新闻"
-  },
-  {
     "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
     "source": "EE Times",
     "snippet": "BSC researchers push for sovereign European RISC-V supercomputers, unveiling the Sargantana 4.0 processor and a silicon development pipeline. The post Barcelona Researchers Press for Sovereign RISC-V Supercomputers appeared first on EE Times .",
@@ -340,24 +367,6 @@
     "authors": "Margo Anderson",
     "link": "https://spectrum.ieee.org/moon-radio-spectrum",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
-    "source": "EE Times",
-    "snippet": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers. The post AI Demand Pushes Lead Times for Motion Control Components to 12 Months appeared first on EE Times .",
-    "published": "2026-12-29T09:00:00+00:00",
-    "authors": "Yashasvini Razdan",
-    "link": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
-    "category": "EE Times 行业新闻"
-  },
-  {
-    "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
-    "source": "EE Times",
-    "snippet": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times .",
-    "published": "2026-12-28T16:00:00+00:00",
-    "authors": "Yashasvini Razdan",
-    "link": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
-    "category": "EE Times 行业新闻"
   },
   {
     "title": "Brain-Like Computing Is Coming to Consumers in 2027",
@@ -1041,15 +1050,6 @@
     "published": "2026-07-27T11:00:01+00:00",
     "authors": "Charles Q. Choi",
     "link": "https://spectrum.ieee.org/topological-material-nanowire-interconnect",
-    "category": "半导体 / RFIC / 射频器件"
-  },
-  {
-    "title": "Optical Tech Would Update a Robot’s AI on the Fly",
-    "source": "IEEE Spectrum 半导体",
-    "snippet": "Atop a lab bench, Cornell Tech postdoctoral researcher Yifan He positions the lens of an optical receiver almost a meter away from an LED emitting a beam of red light. The computer monitor attached to the receiver takes a beat to refresh, then displays an array of squares that resemble a QR code. Wh",
-    "published": "2026-07-26T13:00:01+00:00",
-    "authors": "Alex Music",
-    "link": "https://spectrum.ieee.org/ai-in-robotics",
     "category": "半导体 / RFIC / 射频器件"
   },
   {

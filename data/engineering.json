@@ -382,6 +382,15 @@
   ],
   "news": [
     {
+      "title": "2026: A look back at AI’s mix of treats and tricks",
+      "source": "EDN",
+      "snippet": "A year ago, this engineer focused his 2026 forecast piece on “AI’s ever-evolving bag of tricks.” Pretty much nailed that one, didn’t he, eh? The post 2026: A look back at AI’s mix of treats and tricks appeared first on EDN .",
+      "published": "2027-01-01T13:00:33+00:00",
+      "authors": "Brian Dipert",
+      "link": "https://www.edn.com/2026-a-look-back-at-ais-mix-of-treats-and-tricks/",
+      "category": "EDN 电子设计新闻"
+    },
+    {
       "title": "When should AI compute with light?",
       "source": "EDN",
       "snippet": "Here is a sneak peek at the technological journey from optical communication to optical computation. The post When should AI compute with light? appeared first on EDN .",
@@ -460,15 +469,6 @@
       "published": "2026-12-30T13:35:33+00:00",
       "authors": "Majeed Ahmad",
       "link": "https://www.edn.com/is-black-pad-syndrome-sabotaging-your-multi-die-interconnects/",
-      "category": "EDN 电子设计新闻"
-    },
-    {
-      "title": "Quadruple digital pot control knob resolution",
-      "source": "EDN",
-      "snippet": "This cute chip compounds the incremental encoder resolution by a 4x factor. Take that, unnatural-feeling pushbuttons! The post Quadruple digital pot control knob resolution appeared first on EDN .",
-      "published": "2026-12-30T13:00:21+00:00",
-      "authors": "Brian Dipert",
-      "link": "https://www.edn.com/quadruple-digital-pot-control-knob-resolution/",
       "category": "EDN 电子设计新闻"
     }
   ]
