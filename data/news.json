@@ -1,5 +1,23 @@
 [
   {
+    "title": "When should AI compute with light?",
+    "source": "EDN",
+    "snippet": "Here is a sneak peek at the technological journey from optical communication to optical computation. The post When should AI compute with light? appeared first on EDN .",
+    "published": "2027-01-01T12:09:44+00:00",
+    "authors": "Dr. Moh Kolbehdari",
+    "link": "https://www.edn.com/when-should-ai-compute-with-light/",
+    "category": "EDN 电子设计新闻"
+  },
+  {
+    "title": "Opto shortages driving 1.6T transceiver prices higher",
+    "source": "Electronics Weekly",
+    "snippet": "Shortages of indium phosphide (InP) substrates and lasers, DSP chips, and mSAP PCBs for high-speed optical transceivers are driving up the cost of 1.6T optical transceivers used in AI optical […] The post Opto shortages driving 1.6T transceiver prices higher appeared first on Electronics Weekly .",
+    "published": "2027-01-01T06:05:57+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01/",
+    "category": "电子周刊"
+  },
+  {
     "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
     "source": "EE Times",
     "snippet": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Review: 10 Major Semiconductor and Electronics Acquisitions appeared first on EE Times .",
@@ -261,15 +279,6 @@
     "category": "EE Times 行业新闻"
   },
   {
-    "title": "SpaceX plans 605 satellites for the Moon",
-    "source": "Electronics Weekly",
-    "snippet": "On Monday SpaceX filed an application with the US FCC for a licence to put a constellation of 288 orbiting satellites around the Moon. The purpose of the network is […] The post SpaceX plans 605 satellites for the Moon appeared first on Electronics Weekly .",
-    "published": "2026-12-30T06:16:57+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/spacex-files-for-605-satellites-to-orbit-the-moon-2026-12/",
-    "category": "电子周刊"
-  },
-  {
     "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
     "source": "IEEE Spectrum",
     "snippet": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment",
@@ -331,15 +340,6 @@
     "authors": "Margo Anderson",
     "link": "https://spectrum.ieee.org/moon-radio-spectrum",
     "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "A Medieval Checksum",
-    "source": "EDN",
-    "snippet": "da Vinci's arithmetic checks out...like we had any doubt? This engineer did, or maybe his curiosity just got the better of him. The post A Medieval Checksum appeared first on EDN .",
-    "published": "2026-12-29T13:00:03+00:00",
-    "authors": "Brian Dipert",
-    "link": "https://www.edn.com/a-medieval-checksum/",
-    "category": "EDN 电子设计新闻"
   },
   {
     "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
