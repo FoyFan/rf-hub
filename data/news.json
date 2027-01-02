@@ -1,5 +1,14 @@
 [
   {
+    "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+    "source": "IEEE Spectrum",
+    "snippet": "The week of his 96th birthday he fell in the unfamiliar hallway of his new wife’s home. From his sunlit bed, he told me about the Able Mouse he was developing for arthritic hands, how it could register a single pixel, how slowly the patent process went. He explained how his new software responded to",
+    "published": "2027-01-02T13:00:02+00:00",
+    "authors": "Ralph Earle",
+    "link": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
+    "category": "IEEE 综合新闻"
+  },
+  {
     "title": "The Trillion-Dollar Dead Heat in R&D Spending",
     "source": "IEEE Spectrum",
     "snippet": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two spent almost the exact same amount on R&D in 2024, if you corre",
@@ -52,15 +61,6 @@
     "authors": "Dr. Moh Kolbehdari",
     "link": "https://www.edn.com/when-should-ai-compute-with-light/",
     "category": "EDN 电子设计新闻"
-  },
-  {
-    "title": "Opto shortages driving 1.6T transceiver prices higher",
-    "source": "Electronics Weekly",
-    "snippet": "Shortages of indium phosphide (InP) substrates and lasers, DSP chips, and mSAP PCBs for high-speed optical transceivers are driving up the cost of 1.6T optical transceivers used in AI optical […] The post Opto shortages driving 1.6T transceiver prices higher appeared first on Electronics Weekly .",
-    "published": "2027-01-01T06:05:57+00:00",
-    "authors": "David Manners",
-    "link": "https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01/",
-    "category": "电子周刊"
   },
   {
     "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
@@ -313,6 +313,15 @@
     "authors": "Pablo Valerio",
     "link": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/",
     "category": "EE Times 行业新闻"
+  },
+  {
+    "title": "SpaceX plans 605 satellites for the Moon",
+    "source": "Electronics Weekly",
+    "snippet": "On Monday SpaceX filed an application with the US FCC for a licence to put a constellation of 288 orbiting satellites around the Moon. The purpose of the network is […] The post SpaceX plans 605 satellites for the Moon appeared first on Electronics Weekly .",
+    "published": "2026-12-30T06:16:57+00:00",
+    "authors": "David Manners",
+    "link": "https://www.electronicsweekly.com/news/business/spacex-files-for-605-satellites-to-orbit-the-moon-2026-12/",
+    "category": "电子周刊"
   },
   {
     "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
@@ -663,15 +672,6 @@
     "published": "2026-12-11T19:00:01+00:00",
     "authors": "Natalie Zundel",
     "link": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-    "category": "IEEE 综合新闻"
-  },
-  {
-    "title": "Humans Have Rights. Machines Do Not.",
-    "source": "IEEE Spectrum",
-    "snippet": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a 14-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, ",
-    "published": "2026-12-11T13:06:01+00:00",
-    "authors": "Allison Stanger",
-    "link": "https://spectrum.ieee.org/human-vs-machine-rights",
     "category": "IEEE 综合新闻"
   },
   {
